@@ -4565,5 +4565,82 @@
     "image_url": "https://www.apilaediciones.com/wp-content/uploads/2026/06/BASES-CONCURSO-SPANISH-27-INSTAGRAM.jpg",
     "source": "https://www.apilaediciones.com/wp-content/uploads/2026/06/BASES-CONCURSO-ENGLISH-27-INSTAGRAM_00.pdf",
     "added": "2026-11-28"
+  },
+  {
+    "id": "spector-craft-prize-emerging-artists-2027",
+    "title": "Spector Craft Prize for Emerging Artists 2026–27",
+    "organiser": "Spector Craft Prize (Spector Family Foundation)",
+    "type": "Prize",
+    "disciplines": [
+      "Craft",
+      "Ceramics",
+      "Textiles"
+    ],
+    "format": "Online",
+    "timezone": "America/New_York",
+    "city": "",
+    "country": "United States",
+    "region": "North America",
+    "deadline": "2027-02-15",
+    "eligibility": "Artists aged 21+ living and working in the United States with 7 years or less of dedicated studio craft practice (ceramics, textiles, woodworking, glass, metalwork, basketry, paper)",
+    "open_to": "Restricted",
+    "open_to_where": "USA only",
+    "open_to_who": "Ages 21+",
+    "entry_fee": "Free",
+    "fee_details": "The official FAQ says the application has no fee",
+    "selected_fee": "None",
+    "selected_fee_details": "Travel and accommodation for the Spector Craft Summit and awards ceremony are covered by the prize",
+    "prizes": [
+      "US$10,000 award for each of five recipients",
+      "Mentorship and professional development",
+      "Participation in the Spector Craft Summit (travel and accommodation covered)"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Mentoring"
+    ],
+    "prize_value": 10000,
+    "currency": "USD",
+    "apply_url": "https://www.spectorcraftprize.org/emerging-artists-prize",
+    "image_url": "https://pub-270b3167890f4f1e8971396e5507f07a.r2.dev/SCP-FINAL-CHRISTIANCARGILL-25-960x1176.jpg",
+    "source": "https://pub-270b3167890f4f1e8971396e5507f07a.r2.dev/documents/SpectorCraftPrize2627FAQ.pdf",
+    "added": "2026-11-29"
+  },
+  {
+    "id": "fronteer-postcards-exhibition-2027",
+    "title": "Postcards 2027 (postcard-sized work), Fronteer Gallery",
+    "organiser": "Fronteer Gallery",
+    "type": "Open call",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "In person",
+    "timezone": "Europe/London",
+    "city": "Sheffield",
+    "country": "United Kingdom",
+    "region": "UK",
+    "venue": "Fronteer Gallery",
+    "lat": 53.3811,
+    "lng": -1.4701,
+    "deadline": "2026-12-14",
+    "start_date": "2027-01-12",
+    "end_date": "2027-01-21",
+    "eligibility": "UK-based artists; up to 3 postcard-sized (A6) works on paper or card, or small 3D pieces; no theme",
+    "open_to": "Restricted",
+    "open_to_where": "UK only",
+    "entry_fee": "Free",
+    "fee_details": "Free to apply, up to 3 works",
+    "selected_fee": "Yes",
+    "selected_fee_details": "£12 hanging fee for each piece selected, due by 4 January 2027; gallery takes 10% commission on sales; artists cover postage of work",
+    "selected_fee_amount": 12,
+    "commercial": true,
+    "commission": "10% on sales",
+    "currency": "GBP",
+    "prizes": [],
+    "prize_kinds": [],
+    "apply_url": "https://www.curatorspace.com/opportunities/detail/postcards-exhibition---open-call/11313",
+    "image_url": "https://s3.eu-west-1.amazonaws.com/curatorspace.com/29087/opportunity/11313/image/16ba27b5e7ab2e8828a678.png",
+    "source": "https://www.curatorspace.com/opportunities/detail/postcards-exhibition---open-call/11313",
+    "added": "2026-11-29"
   }
 ]
