@@ -10,6 +10,11 @@ on:
     - cron: '37 9 * * 1'   # the script makes only one email a week, so extra runs just skip
     - cron: '57 10 * * 1'
     - cron: '27 12 * * 1'
+  # GitHub dropped every Monday schedule on 23 and 30 Nov 2026, but pushes always fire. The scout pushes new
+  # listings every morning around 07:15 UTC, so on Mondays that push makes the email too (other days it skips).
+  push:
+    branches: [main]
+    paths: [src/data/listings.json]
   workflow_dispatch:
     inputs:
       mode:
@@ -21,17 +26,30 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: weekly-email
+  cancel-in-progress: false
+
 jobs:
   weekly:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      # A push only counts on a Monday (UTC); the script itself also makes just one email a day
+      - name: Is it email day?
+        id: day
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = push ] && [ "$(date -u +%u)" != 1 ]; then echo "go=false" >> "$GITHUB_OUTPUT"; echo "Not Monday, skipping."; else echo "go=true" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.day.outputs.go == 'true'
+        uses: actions/checkout@v4
+      - if: steps.day.outputs.go == 'true'
+        uses: actions/setup-node@v4
         with:
           node-version: 24
           cache: npm
-      - run: npm ci
+      - if: steps.day.outputs.go == 'true'
+        run: npm ci
       - name: Make the weekly email
+        if: steps.day.outputs.go == 'true'
         env:
           BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
           BREVO_LIST_ID: ${{ secrets.BREVO_LIST_ID || vars.BREVO_LIST_ID }}
