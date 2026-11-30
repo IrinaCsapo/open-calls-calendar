@@ -21,4 +21,5 @@ jobs:
       - name: Ask Brevo what happened
         env:
           BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          BREVO_TEST_EMAILS: ${{ secrets.BREVO_TEST_EMAILS || vars.BREVO_TEST_EMAILS }}
         run: npx tsx scripts/brevo-check.ts

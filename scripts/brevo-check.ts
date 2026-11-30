@@ -46,3 +46,13 @@ for (const c of contacts.body.contacts ?? []) console.log(`${mask(c.email)} crea
 console.log('\n== Lists');
 const lists = await get('/contacts/lists?limit=20');
 for (const l of lists.body.lists ?? []) console.log(`#${l.id} "${l.name}" subscribers=${l.uniqueSubscribers ?? l.totalSubscribers}`);
+
+// Brevo only sends a campaign's test copy to addresses that are contacts and not blocked (blacklisted)
+console.log('\n== Test addresses (BREVO_TEST_EMAILS)');
+const testTo = (process.env.BREVO_TEST_EMAILS ?? '').split(',').map((s) => s.trim()).filter(Boolean);
+if (!testTo.length) console.log('(none set)');
+for (const t of testTo) {
+  const c = await get(`/contacts/${encodeURIComponent(t)}`);
+  if (!c.ok) console.log(`${mask(t)} NOT A CONTACT (${c.status})`);
+  else console.log(`${mask(t)} lists=${JSON.stringify(c.body.listIds)} blockedFromCampaigns=${c.body.emailBlacklisted} blockedFromSms=${c.body.smsBlacklisted} unsubscribedFrom=${JSON.stringify(c.body.listUnsubscribed ?? [])}`);
+}
