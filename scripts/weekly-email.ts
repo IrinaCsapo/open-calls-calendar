@@ -1,6 +1,6 @@
 // The weekly Magpie email, sent through Brevo by .github/workflows/weekly-email.yml (adapted from BuilderBee):
-// free calls with no fees if selected, new on Magpie, closing this week, near you (per subscriber's place) and
-// events coming up. Commercial operators are left out.
+// free calls with no fees if selected, near you (per subscriber's place), closing this week, events coming up,
+// and new on Magpie. Commercial operators are left out.
 //
 //   npx tsx scripts/weekly-email.ts --preview [file]   writes the email to a file (default email-preview/weekly.html)
 //   npx tsx scripts/weekly-email.ts                     creates it in Brevo as a DRAFT campaign and sends a test to
@@ -29,11 +29,11 @@ const take = (list: Listing[], max: number) => {
   out.forEach((l) => shown.add(l.id));
   return out;
 };
-// Free calls lead (most useful), then what's new, then what's closing; each takes its picks in that order
+// Same order as the email: free calls, closing, events, then what's new; each takes its picks in that order
 const free = take(OPEN.filter((l) => isOpportunity(l) && l.entry_fee === 'Free' && l.selected_fee === 'None' && closesAt(l) - now < 60 * DAY), 6);
-const fresh = take(OPEN.filter((l) => now - Date.parse(`${l.added}T00:00:00Z`) < 7 * DAY), 6);
 const closing = take(OPEN.filter((l) => isOpportunity(l) && closesAt(l) - now < 7 * DAY), 6);
 const events = take(OPEN.filter((l) => !isOpportunity(l) && closesAt(l) - now < 21 * DAY), 4);
+const fresh = take(OPEN.filter((l) => now - Date.parse(`${l.added}T00:00:00Z`) < 7 * DAY), 6);
 
 const section = (badge: string, title: string, list: Listing[], note = '') => list.length
   ? `<tr><td class="mp-pad" style="padding:22px 32px 4px">${badge}${h2(title)}${note ? p(note, `font-size:15px;color:${MUTED}`) : ''}${list.map((l) => card(l, C)).join('')}</td></tr>`
@@ -60,7 +60,7 @@ const sponsored = (s: Sponsor) => `<tr><td class="mp-pad" style="padding:22px 32
 const sponsorBlock = sponsor ? sponsored(sponsor) : '';
 
 const total = closing.length + fresh.length + events.length + free.length;
-const bits = [free.length && `${free.length} free ${free.length === 1 ? 'call' : 'calls'}`, fresh.length && `${fresh.length} new`, closing.length && `${closing.length} closing this week`].filter(Boolean);
+const bits = [free.length && `${free.length} free ${free.length === 1 ? 'call' : 'calls'}`, closing.length && `${closing.length} closing this week`, fresh.length && `${fresh.length} new`].filter(Boolean);
 const subject = `Magpie weekly: ${bits.length ? bits.join(', ') : 'open calls for artists'}`;
 
 const html = layout(
@@ -71,10 +71,10 @@ const html = layout(
   </td></tr>
   ${section(eyebrow('Free', '#d4f7ee', '#0b4f42'), 'Free to enter, no fees if selected', free)}
   ${sponsorBlock}
-  ${section(eyebrow('New on Magpie'), 'Just added', fresh)}
-  ${section(eyebrow('Closing this week', '#fde2c2', '#6e3300'), 'Last chance', closing, 'Deadlines are at the end of the day in the organiser’s time zone.')}
   ${near}
+  ${section(eyebrow('Closing this week', '#fde2c2', '#6e3300'), 'Last chance', closing, 'Deadlines are at the end of the day in the organiser’s time zone.')}
   ${section(eyebrow('Events', '#efe8f6', '#3f2f57'), 'Coming up', events)}
+  ${section(eyebrow('New on Magpie'), 'Just added', fresh)}
   <tr><td class="mp-pad" style="padding:10px 32px 0">${button(track(`${SITE}/`, C), `See all ${OPEN.length} open calls`)}</td></tr>
   ${SUBMIT_BOX(C)}
   ${COFFEE_NOTE(C)}`,
