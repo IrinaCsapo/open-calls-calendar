@@ -60,7 +60,7 @@ const sponsored = (s: Sponsor) => `<tr><td class="mp-pad" style="padding:22px 32
 const sponsorBlock = sponsor ? sponsored(sponsor) : '';
 
 const total = closing.length + fresh.length + events.length + free.length;
-const bits = [fresh.length && `${fresh.length} new`, closing.length && `${closing.length} closing this week`].filter(Boolean);
+const bits = [free.length && `${free.length} free ${free.length === 1 ? 'call' : 'calls'}`, fresh.length && `${fresh.length} new`, closing.length && `${closing.length} closing this week`].filter(Boolean);
 const subject = `Magpie weekly: ${bits.length ? bits.join(', ') : 'open calls for artists'}`;
 
 const html = layout(
