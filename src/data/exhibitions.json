@@ -1392,5 +1392,68 @@
     "fee_details": "Free entry",
     "apply_url": "https://www.artgallery.nsw.gov.au/whats-on/exhibitions/dobell-australian-drawing-biennial-2026",
     "source": "https://www.artgallery.nsw.gov.au/whats-on/exhibitions/dobell-australian-drawing-biennial-2026"
+  },
+  {
+    "type": "Exhibition",
+    "format": "In person",
+    "selected_fee": "None",
+    "prizes": [],
+    "prize_kinds": [],
+    "added": "2026-12-01",
+    "id": "paloma-contreras-lomas-disco-inferno-gasworks",
+    "title": "Paloma Contreras Lomas: Disco Inferno",
+    "organiser": "Gasworks",
+    "disciplines": [
+      "Painting",
+      "Sculpture",
+      "Film & video"
+    ],
+    "timezone": "Europe/London",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "UK",
+    "venue": "Gasworks, 155 Vauxhall Street",
+    "lat": 51.4856,
+    "lng": -0.1226,
+    "start_date": "2026-10-01",
+    "end_date": "2026-12-13",
+    "eligibility": "A Gasworks-commissioned solo show of paintings, ceramics and video exploring representations of Mexico and its historic and contemporary violence.",
+    "entry_fee": "Free",
+    "fee_details": "Free admission; open Wed–Sun 12–6pm during exhibitions",
+    "apply_url": "https://www.gasworks.org.uk/exhibitions/paloma-contreras-lomas-exhibition/",
+    "source": "https://www.gasworks.org.uk/exhibitions/paloma-contreras-lomas-exhibition/"
+  },
+  {
+    "type": "Exhibition",
+    "format": "In person",
+    "selected_fee": "None",
+    "prizes": [],
+    "prize_kinds": [],
+    "added": "2026-12-01",
+    "id": "kang-seung-lee-weeds-of-cultivation-south-london-gallery",
+    "title": "Kang Seung Lee: Weeds of Cultivation",
+    "organiser": "South London Gallery",
+    "disciplines": [
+      "Any medium"
+    ],
+    "timezone": "Europe/London",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "UK",
+    "venue": "South London Gallery, Main Gallery and Fire Station Galleries",
+    "lat": 51.4735,
+    "lng": -0.0688,
+    "start_date": "2026-12-11",
+    "end_date": "2027-03-28",
+    "eligibility": "Solo exhibition by Korean artist Kang Seung Lee, with a free talk on opening night.",
+    "entry_fee": "Free",
+    "fee_details": "Free, no booking required (suggested donation £5)",
+    "apply_url": "https://www.southlondongallery.org/exhibitions/kang-seung-lee-weeds-of-cultivation/",
+    "image_url": "https://www.southlondongallery.org/wp-content/uploads/2026/12/8_KSL@SLG-1.jpg",
+    "highlights": [
+      "Free talk: Weeds of Cultivation, Fri 11 Dec 2026, 6:30–8pm",
+      "Free BSL tour, Sun 10 Jan 2027, 1–2pm"
+    ],
+    "source": "https://www.southlondongallery.org/exhibitions/kang-seung-lee-weeds-of-cultivation/"
   }
 ]
