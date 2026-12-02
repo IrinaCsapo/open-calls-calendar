@@ -5018,7 +5018,7 @@
     "entry_fee": "Free",
     "fee_details": "Free to apply",
     "selected_fee": "Yes",
-    "selected_fee_details": "€100 participation fee (VAT included) if accepted; your place is confirmed once you pay. The amount comes from the organiser by email: their site says to check the price before paying",
+    "selected_fee_details": "€100 participation fee (VAT included) if accepted. Applications are reviewed first, and your place is confirmed once you pay",
     "selected_fee_amount": 100,
     "currency": "EUR",
     "commercial": true,
