@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { IconMail } from './Icons';
 import { NEWSLETTER_FORM_URL } from '../lib/site';
 import { guessPlace, loadPlaceSetting } from '../lib/location';
+import { track } from '../lib/track';
 
 /**
  * Signing up for the weekly email: sends the address straight to Magpie's Brevo sign-up form (double opt-in: Brevo
@@ -25,6 +26,7 @@ function useSubscribe() {
       // Brevo doesn't let another site read its reply, so a sent request counts as success
       await fetch(NEWSLETTER_FORM_URL, { method: 'POST', body, mode: 'no-cors' });
       setState('done');
+      track('Subscribe', { page: window.location.pathname });   // counted, never the address
     } catch {
       setState('error');
     }

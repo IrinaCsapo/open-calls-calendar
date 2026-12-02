@@ -11,6 +11,7 @@ import { OpenToFacts, Placeholder, isNew, place, useListingImage, wash } from '.
 import { ListingRow } from '../components/ListingRow';
 import { ShareLink } from '../components/ShareLink';
 import { ReminderBox } from '../components/ReminderBox';
+import { umamiEvent } from '../lib/track';
 import { NotFoundPage } from './NotFoundPage';
 import { FormatIcon, IconFlag, IconBuilding, IconCalendar, IconCheck, IconClock, IconGlobe, IconMoney, IconPin, IconSwatch, IconTicket, IconUnknown, IconUsers, IconWarn } from '../components/Icons';
 import { perks } from '../lib/perks';
@@ -91,12 +92,14 @@ export function ListingPage({ id }: { id: string }) {
     href: `/cal/${l.id}.ics`,
     onClick: import.meta.env.DEV ? (e: MouseEvent) => { e.preventDefault(); downloadIcs(l, window.location.href); } : undefined,
   };
+  // Umami counts which calendar people pick, per listing
+  const calEvent = (calendar: string) => umamiEvent('Add to calendar', { calendar, listing: l.id });
   const calLinks = (
     <ul className="save-card__cal-list">
-      <li><a href={cal.google} target="_blank" rel="noopener noreferrer">Google Calendar</a></li>
-      <li><a {...appleCal}>Apple Calendar</a></li>
-      <li><a href={cal.outlook} target="_blank" rel="noopener noreferrer">Outlook</a></li>
-      <li><a href={cal.office} target="_blank" rel="noopener noreferrer">Microsoft 365</a></li>
+      <li><a href={cal.google} target="_blank" rel="noopener noreferrer" {...calEvent('Google')}>Google Calendar</a></li>
+      <li><a {...appleCal} {...calEvent('Apple')}>Apple Calendar</a></li>
+      <li><a href={cal.outlook} target="_blank" rel="noopener noreferrer" {...calEvent('Outlook')}>Outlook</a></li>
+      <li><a href={cal.office} target="_blank" rel="noopener noreferrer" {...calEvent('Microsoft 365')}>Microsoft 365</a></li>
     </ul>
   );
   const feeTone = fee.tone === 'free' ? 'free' : fee.tone === 'caution' ? 'caution' : fee.tone === 'paid' ? 'paid' : 'unknown';
@@ -250,7 +253,8 @@ export function ListingPage({ id }: { id: string }) {
                 {phone ? (
                   <>
                     {/* On a phone, one button that opens the phone's own calendar app */}
-                    <a className="button button--secondary" {...(phone === 'apple' ? appleCal : { href: cal.google, target: '_blank', rel: 'noopener noreferrer' })}>
+                    <a className="button button--secondary" {...(phone === 'apple' ? appleCal : { href: cal.google, target: '_blank', rel: 'noopener noreferrer' })}
+                      {...calEvent(phone === 'apple' ? 'Apple' : 'Google')}>
                       <IconCalendar />Add to calendar
                     </a>
                     <details className="save-card__more">

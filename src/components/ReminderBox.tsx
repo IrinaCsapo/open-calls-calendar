@@ -3,6 +3,7 @@ import type { Listing } from '../types/listing';
 import { REMINDER_FORM_URL } from '../lib/site';
 import { addDaysISO, closesAt, formatFull } from '../lib/dates';
 import { IconBell } from './Icons';
+import { track } from '../lib/track';
 
 const DAYS_BEFORE = 3;
 
@@ -31,6 +32,7 @@ export function ReminderBox({ l, now }: { l: Listing; now: number }) {
       // Brevo doesn't let another site read its reply, so a sent request counts as success
       await fetch(REMINDER_FORM_URL, { method: 'POST', body, mode: 'no-cors' });
       setState('done');
+      track('Reminder sign-up', { listing: l.id });   // counted, never the address
     } catch {
       setState('error');
     }
