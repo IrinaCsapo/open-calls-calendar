@@ -4858,5 +4858,46 @@
     "image_url": "https://www.nart.ee/wp-content/uploads/2026/11/opencall_hor_3-scaled.jpg",
     "source": "https://www.nart.ee/en/open-call-tallinn-university-artistic-research-fellowship-at-nart/",
     "added": "2026-12-01"
+  },
+  {
+    "id": "delete-tv-2027-open-call-experimental-film-video-art",
+    "title": "DELETE TV 2027: open call for experimental film and video art",
+    "organiser": "DELETE TV",
+    "type": "Open call",
+    "disciplines": [
+      "Film & video",
+      "Digital art",
+      "Performance"
+    ],
+    "format": "Online",
+    "timezone": "Europe/Vienna",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "deadline": "2026-12-31",
+    "start_date": "2027-04-18",
+    "end_date": "2027-08-31",
+    "eligibility": "Artists and filmmakers worldwide working in experimental film, video art, animation, digital art and AI-assisted or AI-generated cinema. Films up to 10 minutes, in English or with English subtitles",
+    "open_to": "Worldwide",
+    "entry_fee": "Paid",
+    "fee_amount": 20,
+    "currency": "USD",
+    "fee_details": "US$20 per film by 31 December 2026; US$35 per film by the extended deadline, 17 February 2027. Fees are non-refundable",
+    "selected_fee": "None",
+    "prizes": [
+      "Every selected film is broadcast on TV in Austria and livestreamed worldwide (April to August 2027)",
+      "DELETE TV Award for the overall winner"
+    ],
+    "prize_kinds": [
+      "Exhibition",
+      "Other"
+    ],
+    "apply_url": "https://filmfreeway.com/DeleteTV",
+    "image_url": "https://filmfreeway-production-storage-01-connector.filmfreeway.com/festivals/cover_photos/000/003/595/original/cover_photo.jpg",
+    "source": "https://filmfreeway.com/DeleteTV",
+    "added": "2026-12-02",
+    "highlights": [
+      "Extended deadline 17 February 2027, at US$35 per film"
+    ]
   }
 ]
