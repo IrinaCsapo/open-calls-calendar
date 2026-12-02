@@ -19,6 +19,46 @@ print(len(d),'listings'); [print(l['id'], l.get('deadline') or l.get('start_date
 
 Check every candidate against `/tmp/known.txt` **as soon as you find it**, before verifying it.
 
+## 0b. Submissions from the Tally form: do these FIRST
+
+People send calls through magpie.cool/submit. `scripts/submissions.ts` saves each one as
+`docs/submissions/<id>.json` with `"status": "new"`. After you decide, a robot emails the submitter a thank-you
+**from Irina, saying it's live**, so a wrong "added" puts Irina's name on a promise. Be stricter here than anywhere else.
+
+```bash
+grep -l '"status": "new"' docs/submissions/*.json 2>/dev/null
+```
+
+For each file listed, read its `answers`, then **check everything on the organiser's own page** (never trust the
+form: fees, deadline, dates, who can apply, what selected artists get or pay), exactly as for any listing
+(sections 1, 3, 4 and 5). Then set `status` in that file, plus `note` (one line: what you checked and where):
+
+- **`"added"`** + `"listing_id"`: only when **all** of these are true. Add the listing to `src/data/listings.json`
+  as usual (it counts towards the day's total).
+  - It passes every rule in section 1 (for artists, open now, public, confirmed on an official page for this edition,
+    not a scam).
+  - It's an **opportunity or event for artists**: artists are selected for something (a show, prize, residency,
+    fee, publication, funding) or it's an event for artists. Not a product, app, community map, crowd-sourced
+    project, course you buy, or anything where nobody is selected and nothing is offered.
+  - **Every fee is clear** on the official page: the entry fee and whether selected artists pay anything.
+    `entry_fee: "Unknown"` or `selected_fee: "Unknown"` means it is **not** clear.
+  - It is **not commercial** (section 1: not pay-to-exhibit, no fee if selected to show, no entry fee above
+    about US$50, not a business selling paid shows, books or awards). Commercial calls from the form are never
+    added by you, even though the site has a row for them: Irina decides.
+  - Nothing on their page contradicts the form (different fee, deadline or eligibility). If it does, the page wins,
+    and if the difference is about money, use `needs-irina`.
+- **`"already-listed"`** + `"listing_id"`: we already have it (same call and edition). Correct the listing if their
+  page now says something different.
+- **`"needs-irina"`**: everything else, and **whenever in doubt**. `note` says why in plain words (e.g. "Not an
+  opportunity: a community photo map, nobody is selected", "Pay-to-exhibit: €150 hanging fee if selected",
+  "Fee not stated on their page", "Deadline passed", "Only on Instagram, no official page"). Also add
+  `"suggested_reply"`: two or three friendly sentences Irina could send (thank them; say kindly why it isn't on
+  Magpie; for a call that may fit later, what would help, e.g. "a page that lists every fee").
+
+Never edit the other fields, never delete a submission file, and never put an email address in any file.
+Commit the submission files with your listings, and mention them in the log line (`submissions: 2 added,
+1 needs Irina`).
+
 ## 1. What counts
 
 Include a listing only if **all** of these are true:
@@ -231,7 +271,7 @@ exhibitions that are on now or open within the next 8 weeks and aren't in the fi
 6. Commit to `main`: `Scout: add N listings (YYYY-MM-DD)` with a body listing each (title, deadline,
    fee label, source URL). Then `git push origin main`. If rejected, `git pull --rebase origin main`, build, push.
 7. **Every run leaves a commit.** Add one line to the top of the list in `docs/scout-log.md`:
-   `- YYYY-MM-DD: added N (searches: S; watchlist: <sites opened, e.g. CuratorSpace 3, CaFÉ 1, Kolaj 0, On the Move 2, LensCulture 0…>; no image: <ids and why, or none>). Skipped: <short reasons>`. If nothing new, commit only the log as
+   `- YYYY-MM-DD: added N (submissions: <added / already listed / needs Irina, or none>; searches: S; watchlist: <sites opened, e.g. CuratorSpace 3, CaFÉ 1, Kolaj 0, On the Move 2, LensCulture 0…>; no image: <ids and why, or none>). Skipped: <short reasons>`. If nothing new, commit only the log as
    `Scout: no new listings (YYYY-MM-DD)` and push.
 8. Finish with a short summary: what you added (with links), what you skipped and why, and any suspected
    pay-to-exhibit operations you saw (so they can be noted).
