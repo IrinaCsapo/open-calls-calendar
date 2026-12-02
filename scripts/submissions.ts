@@ -70,7 +70,8 @@ export function thankYou(s: Submission, l: Listing) {
         : `Thank you so much for submitting <strong>${esc(l.title)}</strong>. We’ve checked the details on your page, and it’s now live:`)}
       ${card(l, 'thank-you')}
       <p style="margin:4px 0 18px">${button(listingUrl(l.id), 'See it on Magpie')}</p>
-      ${p('If anything needs changing, just reply to this email. New calls also go out in our Monday email to subscribers.')}
+      ${l.commercial ? p('Because selected artists pay a fee, it’s listed in our Commercial opportunities section, with the fee shown on the listing so artists know the cost up front.') : ''}
+      ${p(l.commercial ? 'If anything needs changing, just reply to this email.' : 'If anything needs changing, just reply to this email. New calls also go out in our Monday email to subscribers.')}
       ${p('I’d love to hear how you’re finding Magpie, and any feedback you have. We’ve only just launched, so it really helps. And you’re always welcome to send future calls and events through <a href="https://magpie.cool/submit" style="color:#1f3456;font-weight:700">magpie.cool/submit</a>.')}
       ${p('Warm wishes,<br>Irina<br><span style="color:' + MUTED + '">Magpie · magpie.cool</span>')}
     </td></tr>`,
@@ -102,8 +103,9 @@ function summary(thanked: { s: Submission; l: Listing; html: string }[], needs: 
 
 // ---- Samples: --preview writes them to files, --test emails them to NOTIFY_EMAIL (nobody else) ----
 function samples() {
-  const l = LISTINGS.find((x) => x.id.startsWith('delete-tv')) ?? LISTINGS[0];
-  const s: Submission = { id: 'sample', submitted_at: now, title: l.title, organiser: l.organiser, link: l.apply_url, answers: {}, status: 'added', listing_id: l.id, note: 'Checked on FilmFreeway: US$20, nothing if selected.' };
+  const want = (process.env.TEST_LISTING ?? '').trim();   // any listing id, for a test thank-you about it
+  const l = (want && LISTINGS.find((x) => x.id === want)) || LISTINGS.find((x) => x.id.startsWith('delete-tv')) || LISTINGS[0];
+  const s: Submission = { id: 'sample', submitted_at: now, title: l.title, organiser: l.organiser, link: l.apply_url, answers: {}, status: 'added', listing_id: l.id, note: want ? 'Test' : 'Checked on FilmFreeway: US$20, nothing if selected.' };
   const t = thankYou(s, l);
   const n: Submission = { ...s, id: 'sample2', title: 'Screen showcase, Athens (January 2027)', organiser: 'A screen network', link: SITE, status: 'needs-irina',
     note: 'Pay-to-exhibit: free to apply, but accepted artists pay a €100 participation fee, and the place is only confirmed once they pay.',

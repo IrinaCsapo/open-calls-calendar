@@ -20,6 +20,10 @@ on:
         description: 'Only email me (NOTIFY_EMAIL) a sample thank-you and a sample summary'
         type: boolean
         default: false
+      listing:
+        description: 'For the test: which listing the sample thank-you is about (its id); blank = DELETE TV'
+        type: string
+        default: ''
 
 permissions:
   contents: write
@@ -35,6 +39,7 @@ jobs:
       TALLY_API_KEY: ${{ secrets.TALLY_API_KEY }}
       BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
       NOTIFY_EMAIL: ${{ secrets.NOTIFY_EMAIL }}
+      TEST_LISTING: ${{ inputs.listing }}
     steps:
       - name: Is it set up?
         id: ready
