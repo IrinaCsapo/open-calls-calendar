@@ -11,6 +11,11 @@ on:
     branches: [main]
     paths: ['docs/submissions/**', 'src/data/listings.json']
   workflow_dispatch:
+    inputs:
+      inspect:
+        description: 'Only check that Tally is read right (prints question names, never answers)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -42,7 +47,7 @@ jobs:
         run: npm ci
       - if: steps.ready.outputs.ok == '1'
         name: Save new submissions, thank submitters, tell Irina
-        run: npx tsx scripts/submissions.ts
+        run: npx tsx scripts/submissions.ts ${{ inputs.inspect && '--inspect' || '' }}
       - if: always() && steps.ready.outputs.ok == '1'
         name: Save the submission files
         run: |

@@ -131,7 +131,7 @@ async function tallyPage(page: number): Promise<{ questions: TallyQuestion[]; su
 }
 
 /** All completed submissions since SINCE, newest first, as { id, submittedAt, answers by question title }. */
-async function tallySubmissions() {
+async function tallySubmissionsFrom(since: string) {
   const out: { id: string; submittedAt: string; answers: Record<string, string> }[] = [];
   for (let page = 1; page <= 10; page++) {
     const { questions, submissions, hasMore } = await tallyPage(page);
@@ -150,7 +150,7 @@ async function tallySubmissions() {
     };
     let older = false;
     for (const sub of submissions) {
-      if (sub.submittedAt < SINCE) { older = true; continue; }
+      if (sub.submittedAt < since) { older = true; continue; }
       if (sub.isCompleted === false) continue;
       const answers: Record<string, string> = {};
       for (const r of sub.responses) {
@@ -166,15 +166,37 @@ async function tallySubmissions() {
   return out;
 }
 
+
 const pick = (a: Record<string, string>, re: RegExp) => Object.entries(a).find(([k]) => re.test(k))?.[1] ?? '';
 const emailOf = (a: Record<string, string>) => {
   const v = pick(a, /email/i).trim();
   return isEmail(v) ? v : Object.values(a).find(isEmail)?.trim() ?? '';
 };
 
+// ---- --inspect: is Tally's format read right? Prints question names and answer shapes only, never answers ----
+if (args.includes('--inspect')) {
+  const { questions, submissions } = await tallyPage(1);
+  const last = submissions[0];
+  console.log(`Tally: ${submissions.length} on page 1, ${questions.length} questions. Latest: ${last?.submittedAt ?? 'none'}`);
+  if (last) {
+    const raw = new Map(last.responses.map((r) => [r.questionId, r] as const));
+    const parsed = (await (async () => { const all = await tallySubmissionsFrom(last.submittedAt); return all.find((x) => x.id === last.id)?.answers ?? {}; })());
+    for (const q of questions) {
+      const r = raw.get(q.id);
+      const v = r ? (r.answer ?? r.value ?? r.formattedAnswer) : undefined;
+      const shape = v == null ? 'empty' : Array.isArray(v) ? `list of ${v.length} ${typeof v[0]}` : typeof v;
+      const title = (q.title ?? q.fields?.[0]?.title ?? q.fields?.[0]?.label ?? q.id).trim();
+      const got = parsed[title];
+      console.log(`- ${title} [${q.type}] raw: ${shape}; read as: ${got ? (isEmail(got) ? 'an email address' : `text, ${got.length} chars`) : 'nothing'}`);
+    }
+    console.log(`Submitter email found: ${emailOf(parsed) ? 'yes' : 'NO'}; response keys: ${Object.keys(last.responses[0] ?? {}).join(', ')}`);
+  }
+  process.exit(0);
+}
+
 // ---- 1. Fetch ----
 const saved = new Map(load().map((s) => [s.id, s]));
-const fromTally = await tallySubmissions();
+const fromTally = await tallySubmissionsFrom(SINCE);
 let added = 0;
 for (const t of fromTally) {
   if (saved.has(t.id)) continue;
