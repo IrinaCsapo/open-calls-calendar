@@ -1455,5 +1455,67 @@
       "Free BSL tour, Sun 10 Jan 2027, 1–2pm"
     ],
     "source": "https://www.southlondongallery.org/exhibitions/kang-seung-lee-weeds-of-cultivation/"
+  },
+  {
+    "type": "Exhibition",
+    "format": "In person",
+    "selected_fee": "None",
+    "prizes": [],
+    "prize_kinds": [],
+    "added": "2026-12-02",
+    "disciplines": [
+      "Any medium"
+    ],
+    "timezone": "Europe/London",
+    "city": "Wakefield",
+    "country": "United Kingdom",
+    "region": "UK",
+    "venue": "The Hepworth Wakefield",
+    "lat": 53.6823,
+    "lng": -1.4933,
+    "entry_fee": "Paid",
+    "fee_amount": 14,
+    "currency": "GBP",
+    "fee_details": "£14 / £12 as shown on the exhibition page; free for Members, Wakefield District residents and under 18s",
+    "id": "marc-chagall-the-circus-hepworth-wakefield",
+    "title": "Marc Chagall: The Circus",
+    "organiser": "The Hepworth Wakefield",
+    "start_date": "2026-11-21",
+    "end_date": "2027-04-25",
+    "eligibility": "Exhibition at The Hepworth Wakefield on Marc Chagall's circus theme.",
+    "apply_url": "https://hepworthwakefield.org/whats-on/marc-chagall-the-circus/",
+    "image_url": "https://hepworth-wakefield-live.s3.amazonaws.com/wp-content/uploads/2025/09/Cirque_10-crop-796x1024.jpg",
+    "source": "https://hepworthwakefield.org/whats-on/marc-chagall-the-circus/"
+  },
+  {
+    "type": "Exhibition",
+    "format": "In person",
+    "selected_fee": "None",
+    "prizes": [],
+    "prize_kinds": [],
+    "added": "2026-12-02",
+    "disciplines": [
+      "Any medium"
+    ],
+    "timezone": "Europe/London",
+    "city": "Wakefield",
+    "country": "United Kingdom",
+    "region": "UK",
+    "venue": "The Hepworth Wakefield",
+    "lat": 53.6823,
+    "lng": -1.4933,
+    "entry_fee": "Paid",
+    "fee_amount": 14,
+    "currency": "GBP",
+    "fee_details": "£14 / £12 as shown on the exhibition page; free for Members, Wakefield District residents and under 18s",
+    "id": "ida-ekblad-worlds-largest-metaphor-hepworth-wakefield",
+    "title": "Ida Ekblad: WORLD'S LARGEST METAPHOR",
+    "organiser": "The Hepworth Wakefield",
+    "start_date": "2026-11-21",
+    "end_date": "2027-05-03",
+    "eligibility": "Solo exhibition by Oslo-born artist Ida Ekblad (b. 1980) at The Hepworth Wakefield.",
+    "apply_url": "https://hepworthwakefield.org/whats-on/ida-ekblad-worlds-largest-metaphor/",
+    "image_url": "https://hepworth-wakefield-live.s3.amazonaws.com/wp-content/uploads/2025/09/karmainternational-ida-ekblad-septic-sun-2025-1280x800.jpg",
+    "source": "https://hepworthwakefield.org/whats-on/ida-ekblad-worlds-largest-metaphor/"
   }
 ]

@@ -4899,5 +4899,100 @@
     "highlights": [
       "Extended deadline 17 February 2027, at US$35 per film"
     ]
+  },
+  {
+    "id": "haystack-open-studio-residency-2027",
+    "title": "Haystack Open Studio Residency 2027",
+    "organiser": "Haystack Mountain School of Crafts",
+    "type": "Residency",
+    "disciplines": [
+      "Craft",
+      "Ceramics",
+      "Textiles",
+      "Sculpture",
+      "Design",
+      "Writing",
+      "Any medium"
+    ],
+    "format": "In person",
+    "timezone": "America/New_York",
+    "city": "Deer Isle",
+    "country": "United States",
+    "region": "North America",
+    "venue": "Haystack Mountain School of Crafts, Maine",
+    "lat": 44.229,
+    "lng": -68.673,
+    "deadline": "2026-12-09",
+    "start_date": "2027-05-23",
+    "end_date": "2027-06-04",
+    "eligibility": "National and international artists, makers and writers across creative disciplines, 21+, self-directed; students may apply if available for the full two weeks. Limited to the first 1,000 applications",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "fee_details": "No application fee (confirmed in the programme FAQ). Applications through SlideRoom, up to four images or a writing sample",
+    "selected_fee": "None",
+    "selected_fee_details": "Selected residents attend for free. They pay for their own materials (e.g. glass is charged by weight at the end), travel and optional travel insurance; gas, studio consumables and kiln firings are covered by Haystack",
+    "prizes": [
+      "Two-week residency with studio access (ceramics, fiber, glass, graphics, metals, wood, Fab Lab), free participation, room and board"
+    ],
+    "prize_kinds": [
+      "Residency"
+    ],
+    "apply_url": "https://www.haystack-mtn.org/open-studio-residency",
+    "image_url": "https://images.squarespace-cdn.com/content/v1/5bf31fb8b98a78a56c5bf68a/1790877513136-E0XA7ZS06A54TP6S9KGW/2026+Open+Studio+Residency_Image+of+person+standing+a+wooden+work+bench+in+front+of+windows+with+trees+surrounding+many+wood+working+tools.png",
+    "source": "https://www.haystack-mtn.org/open-studio-residency",
+    "added": "2026-12-02",
+    "highlights": [
+      "Residency runs 23 May to 4 June 2027; notifications by 5 March 2027"
+    ]
+  },
+  {
+    "id": "charles-allis-artist-in-residence-2027",
+    "title": "Charles Allis Art Museum Artist in Residence 2027",
+    "organiser": "Charles Allis Art Museum",
+    "type": "Residency",
+    "disciplines": [
+      "Sculpture",
+      "Painting",
+      "Drawing",
+      "Textiles",
+      "Mixed media",
+      "Digital art"
+    ],
+    "format": "In person",
+    "timezone": "America/Chicago",
+    "city": "Milwaukee",
+    "country": "United States",
+    "region": "North America",
+    "venue": "Charles Allis Art Museum, 1801 N. Prospect Ave",
+    "lat": 43.0531,
+    "lng": -87.8826,
+    "deadline": "2026-12-04",
+    "start_date": "2027-01-01",
+    "end_date": "2027-10-31",
+    "eligibility": "One artist working in sculpture/3D, painting and drawing, fibre and textiles, mixed media, digital and new media; performance and interdisciplinary artists considered case by case. No couples or groups",
+    "entry_fee": "Free",
+    "fee_details": "No fee mentioned: apply by emailing one PDF (CV, statement, community engagement proposal, work samples, 3 references) to residency@cavtmuseums.org",
+    "selected_fee": "None",
+    "selected_fee_details": "Furnished studio apartment and most meals provided; artist covers own materials beyond light tools supplied",
+    "prizes": [
+      "US$1,800 artist honorarium",
+      "Up to US$400 travel stipend",
+      "Furnished apartment and studio",
+      "Solo exhibition in the historic Allis mansion (24 Jun to 26 Sep 2027)"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Exhibition",
+      "Residency"
+    ],
+    "prize_value": 1800,
+    "currency": "USD",
+    "apply_url": "https://www.charlesallis.org/learn_about/artist_in_residence_/",
+    "image_url": "https://www.charlesallis.org/content/buckets/11/buckets_11_museum_image.png",
+    "source": "https://www.charlesallis.org/learn_about/artist_in_residence_/",
+    "added": "2026-12-02",
+    "highlights": [
+      "Artists notified by 23 December 2026; exhibition opens 24 June 2027"
+    ]
   }
 ]
