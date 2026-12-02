@@ -120,6 +120,22 @@ if (args.includes('--preview')) {
   console.log('Wrote email-preview/thank-you.html and email-preview/submissions-summary.html');
   process.exit(0);
 }
+// --thank: a one-off thank-you about TEST_LISTING to SEND_TO (a call that came by email, not Tally), copy to Irina
+if (args.includes('--thank')) {
+  const to = (process.env.SEND_TO ?? '').trim();
+  const l = LISTINGS.find((x) => x.id === (process.env.TEST_LISTING ?? '').trim());
+  if (!isEmail(to) || !l || !process.env.BREVO_API_KEY) { console.error('--thank needs SEND_TO (an email), TEST_LISTING (a listing id) and BREVO_API_KEY.'); process.exit(1); }
+  const t = thankYou({ id: 'email', submitted_at: now, title: l.title, organiser: l.organiser, link: l.apply_url, answers: {}, status: 'added', listing_id: l.id }, l);
+  const copy = (process.env.NOTIFY_EMAIL ?? '').trim();
+  const res = await fetch('https://api.brevo.com/v3/smtp/email', {
+    method: 'POST',
+    headers: { 'api-key': process.env.BREVO_API_KEY, 'content-type': 'application/json', accept: 'application/json' },
+    body: JSON.stringify({ sender: SENDER, replyTo: { email: SENDER.email }, to: [{ email: to }], ...(isEmail(copy) ? { bcc: [{ email: copy }] } : {}), subject: t.subject, htmlContent: t.html, tags: ['submission-thanks'] }),
+  });
+  if (!res.ok) throw new Error(`Brevo said ${res.status}: ${mask((await res.text()).slice(0, 300))}`);
+  console.log(`Thank-you about ${l.id} sent to ${mask(to)}${isEmail(copy) ? ', with a copy to Irina' : ''}.`);
+  process.exit(0);
+}
 if (args.includes('--test')) {
   const to = (process.env.NOTIFY_EMAIL ?? '').trim();
   if (!to || !process.env.BREVO_API_KEY) { console.error('--test needs NOTIFY_EMAIL and BREVO_API_KEY.'); process.exit(1); }
