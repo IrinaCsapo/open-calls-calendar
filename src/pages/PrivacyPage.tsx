@@ -39,7 +39,8 @@ export function PrivacyPage() {
         <ul>
           <li><strong>Visit counts:</strong> we use <a href="https://umami.is" target="_blank" rel="noopener noreferrer">Umami</a>,
             run on our own account, to count visits and see which pages are read. It uses no cookies and stores no personal data:
-            we see totals like "120 visits from the UK today", never who you are.</li>
+            we see totals like "120 visits from the UK today", never who you are. It also counts clicks on the Apply and Register
+            buttons, so we know which calls are useful.</li>
           <li><strong>Your settings stay on your device:</strong> the disciplines you pick and your "Near you" place are saved in
             your browser only. We never see them.</li>
           <li><strong>Near you:</strong> we guess your country from your device's time zone, inside your browser. If you click

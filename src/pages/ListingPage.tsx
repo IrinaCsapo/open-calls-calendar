@@ -137,7 +137,10 @@ export function ListingPage({ id }: { id: string }) {
               <li><IconTicket />{fee.headline}</li>
             </ul>
             {live && (
-              <a className="button lhero__apply" href={l.apply_url} target="_blank" rel="noopener noreferrer">
+              <a className="button lhero__apply" href={l.apply_url} target="_blank" rel="noopener noreferrer"
+                /* Umami counts these clicks (no personal data): event "Apply click" etc., with the listing and its type */
+                data-umami-event={`${opp ? 'Apply' : show ? 'Plan your visit' : 'Register'} click`}
+                data-umami-event-listing={l.id} data-umami-event-type={l.type}>
                 {opp ? 'Apply' : show ? 'Plan your visit' : 'Register'} <span aria-hidden="true">↗</span><span className="sr-only"> on the organiser's site (opens in a new tab)</span>
               </a>
             )}
