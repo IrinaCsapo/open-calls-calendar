@@ -4882,7 +4882,7 @@
     "entry_fee": "Paid",
     "fee_amount": 20,
     "currency": "USD",
-    "fee_details": "US$20 per film by 31 December 2026; US$35 per film by the extended deadline, 17 February 2027. Fees are non-refundable",
+    "fee_details": "Every film pays the submission fee, unless DELETE TV grants a fee waiver: US$20 per film by 31 December 2026, US$35 by the extended deadline (17 February 2027). Non-refundable. No further fees if selected",
     "selected_fee": "None",
     "prizes": [
       "Every selected film is broadcast on TV in Austria and livestreamed worldwide (April to August 2027)",
