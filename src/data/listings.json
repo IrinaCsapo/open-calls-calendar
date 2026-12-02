@@ -4994,5 +4994,43 @@
     "highlights": [
       "Artists notified by 23 December 2026; exhibition opens 24 June 2027"
     ]
+  },
+  {
+    "id": "art-on-loop-athens-screen-showcase-january-2027",
+    "title": "ART ON LOOP Athens: January 2027 screen showcase",
+    "organiser": "ART ON LOOP",
+    "type": "Open call",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "In person",
+    "timezone": "Europe/Athens",
+    "city": "Athens",
+    "country": "Greece",
+    "region": "Europe",
+    "lat": 37.9838,
+    "lng": 23.7275,
+    "deadline": "2026-12-27",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-31",
+    "eligibility": "Artists anywhere; every application is reviewed before acceptance",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "fee_details": "Free to apply",
+    "selected_fee": "Yes",
+    "selected_fee_details": "€100 participation fee (VAT included) if accepted; your place is confirmed once you pay. The amount comes from the organiser by email: their site says to check the price before paying",
+    "selected_fee_amount": 100,
+    "currency": "EUR",
+    "commercial": true,
+    "prizes": [
+      "Your work shown on 12 screens around Athens for the month (in rotation, a minute at a time), with photo documentation"
+    ],
+    "prize_kinds": [
+      "Exhibition"
+    ],
+    "apply_url": "https://artonloop.club/cities/athens/",
+    "image_url": "https://artonloop.club/assets/media/art-on-loop-photo-3.webp",
+    "source": "https://artonloop.club/for-artists/",
+    "added": "2026-12-02"
   }
 ]
