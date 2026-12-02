@@ -100,15 +100,37 @@ function summary(thanked: { s: Submission; l: Listing; html: string }[], needs: 
   return { subject, html };
 }
 
-if (args.includes('--preview')) {
+// ---- Samples: --preview writes them to files, --test emails them to NOTIFY_EMAIL (nobody else) ----
+function samples() {
   const l = LISTINGS.find((x) => x.id.startsWith('delete-tv')) ?? LISTINGS[0];
   const s: Submission = { id: 'sample', submitted_at: now, title: l.title, organiser: l.organiser, link: l.apply_url, answers: {}, status: 'added', listing_id: l.id, note: 'Checked on FilmFreeway: US$20, nothing if selected.' };
   const t = thankYou(s, l);
-  const n: Submission = { ...s, id: 'sample2', title: 'Christmas tree photo map', organiser: 'Pin One Photo', status: 'needs-irina', note: 'Not an opportunity: nobody is selected and nothing is offered.', suggested_reply: 'Thanks for thinking of Magpie! We list calls where artists are selected for something, so this one doesn’t fit.' };
+  const n: Submission = { ...s, id: 'sample2', title: 'Screen showcase, Athens (January 2027)', organiser: 'A screen network', link: SITE, status: 'needs-irina',
+    note: 'Pay-to-exhibit: free to apply, but accepted artists pay a €100 participation fee, and the place is only confirmed once they pay.',
+    suggested_reply: 'Thank you for thinking of Magpie! We don’t list calls where selected artists pay to take part, as Magpie is about calls that don’t charge artists to show. If a future edition is free for selected artists, we’d be glad to hear about it.' };
+  return { thanks: t, summary: summary([{ s, l, html: t.html }], [n], []) };
+}
+if (args.includes('--preview')) {
+  const x = samples();
   mkdirSync(new URL('../email-preview/', import.meta.url), { recursive: true });
-  writeFileSync(new URL('../email-preview/thank-you.html', import.meta.url), t.html);
-  writeFileSync(new URL('../email-preview/submissions-summary.html', import.meta.url), summary([{ s, l, html: t.html }], [n], []).html);
+  writeFileSync(new URL('../email-preview/thank-you.html', import.meta.url), x.thanks.html);
+  writeFileSync(new URL('../email-preview/submissions-summary.html', import.meta.url), x.summary.html);
   console.log('Wrote email-preview/thank-you.html and email-preview/submissions-summary.html');
+  process.exit(0);
+}
+if (args.includes('--test')) {
+  const to = (process.env.NOTIFY_EMAIL ?? '').trim();
+  if (!to || !process.env.BREVO_API_KEY) { console.error('--test needs NOTIFY_EMAIL and BREVO_API_KEY.'); process.exit(1); }
+  const x = samples();
+  for (const m of [x.thanks, x.summary]) {
+    const res = await fetch('https://api.brevo.com/v3/smtp/email', {
+      method: 'POST',
+      headers: { 'api-key': process.env.BREVO_API_KEY, 'content-type': 'application/json', accept: 'application/json' },
+      body: JSON.stringify({ sender: SENDER, replyTo: { email: SENDER.email }, to: [{ email: to }], subject: `[Test] ${m.subject}`, htmlContent: m.html, tags: ['submission-test'] }),
+    });
+    if (!res.ok) throw new Error(`Brevo said ${res.status}: ${mask((await res.text()).slice(0, 300))}`);
+    console.log(`Test sent to NOTIFY_EMAIL: [Test] ${m.subject}`);
+  }
   process.exit(0);
 }
 
