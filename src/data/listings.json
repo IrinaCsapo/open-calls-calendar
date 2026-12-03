@@ -5032,5 +5032,128 @@
     "image_url": "https://artonloop.club/assets/media/art-on-loop-photo-3.webp",
     "source": "https://artonloop.club/for-artists/",
     "added": "2026-12-02"
+  },
+  {
+    "id": "idea-vila-damer-international-visual-arts-prize-2027",
+    "title": "IDEA – Vila d'Amer International Visual Arts Prize (1st edition)",
+    "organiser": "IDEA Associació Cultural",
+    "type": "Prize",
+    "disciplines": [
+      "Painting",
+      "Drawing",
+      "Photography",
+      "Printmaking",
+      "Collage",
+      "Mixed media"
+    ],
+    "format": "In person",
+    "timezone": "Europe/Madrid",
+    "city": "Amer",
+    "country": "Spain",
+    "region": "Europe",
+    "venue": "Ca les Hermanes d'Amer",
+    "lat": 41.9533,
+    "lng": 2.7433,
+    "deadline": "2027-01-10",
+    "start_date": "2027-03-01",
+    "end_date": "2027-03-31",
+    "eligibility": "Artists over 18 of any nationality; one original, non-editioned work per artist (painting, drawing, photography, printmaking, collage, mixed media or other contemporary visual art)",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "fee_details": "Entry is free of charge; apply through the MundoArti platform",
+    "selected_fee": "None",
+    "selected_fee_details": "No fee to finalists, but finalists pay all packaging, transport and customs to deliver the work to Amer (1–22 Feb 2027) and to collect non-winning works (by 30 Apr 2027). Framed or glazed work is not accepted",
+    "prizes": [
+      "€3,500 first prize (acquisition)",
+      "€1,500 second prize (acquisition)",
+      "Exhibition of 20 finalist works in March 2027 with catalogue"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Exhibition",
+      "Publication"
+    ],
+    "prize_value": 3500,
+    "currency": "EUR",
+    "apply_url": "https://www.ideagc.com/en/idea-mundoarti/",
+    "image_url": "https://www.ideagc.com/wp-content/uploads/2026/11/CARTELL2027comp-724x1024.jpg",
+    "source": "https://www.ideagc.com/wp-content/uploads/2026/11/BASES-INGLES-IDEA.pdf",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "cairdeas-kinship-residency-an-talla-solais-2027",
+    "title": "Càirdeas / The Kinship Residency (Ullapool, Scottish Highlands)",
+    "organiser": "An Talla Solais with Afro Art Lab",
+    "type": "Residency",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "In person",
+    "timezone": "Europe/London",
+    "city": "Ullapool",
+    "country": "United Kingdom",
+    "region": "UK",
+    "venue": "An Talla Solais",
+    "lat": 57.8956,
+    "lng": -5.1606,
+    "deadline": "2026-12-14",
+    "eligibility": "Visual artists who are Black and People of Colour (BPOC), working in any medium and looking to develop their practice; one artist selected for a 3-week winter residency (Jan–Mar 2027)",
+    "open_to_who": "BPOC artists only",
+    "entry_fee": "Free",
+    "fee_details": "No application fee stated; apply by email with statement, proposal, portfolio and CV (video or audio accepted instead of text)",
+    "selected_fee": "None",
+    "selected_fee_details": "Studio, accommodation, mentoring and exhibition costs are covered; the artist pays their own day-to-day living costs and travel to Ullapool",
+    "prizes": [
+      "£750 per week residency fee for 3 weeks",
+      "Free studio and self-catering accommodation",
+      "One-day 1-to-1 mentorship with an industry professional",
+      "Produced solo exhibition at An Talla Solais"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Residency",
+      "Mentoring",
+      "Exhibition"
+    ],
+    "apply_url": "https://www.antallasolais.org/opencall",
+    "image_url": "https://images.squarespace-cdn.com/content/v1/62839d06e1b48230b6c33849/50730bf4-5c9a-47e2-8f85-87cff0057e2d/Your+paragraph+text+%28Instagram+Post%29-2.jpg",
+    "source": "https://www.antallasolais.org/opencall",
+    "added": "2026-12-03"
+  },
+  {
+    "id": "dyski-sound-maps-cornwall-residency-funded-places-2027",
+    "title": "Sound Maps residency with Tom Whitwell: funded places (Cornwall)",
+    "organiser": "Dyski",
+    "type": "Residency",
+    "disciplines": [
+      "Music",
+      "Sound"
+    ],
+    "format": "In person",
+    "timezone": "Europe/London",
+    "city": "Port Navas",
+    "country": "United Kingdom",
+    "region": "UK",
+    "venue": "Port Navas, Falmouth",
+    "lat": 50.1131,
+    "lng": -5.1186,
+    "deadline": "2027-01-24",
+    "start_date": "2027-04-17",
+    "end_date": "2027-04-22",
+    "eligibility": "Musicians and sound artists, beginners to experienced; funded places are for people who need financial assistance, applied for with a statement of up to 300 words",
+    "entry_fee": "Free",
+    "fee_details": "Applying for a funded place is free (follow Dyski on Instagram or join the mailing list, then send a 300-word statement)",
+    "selected_fee": "Yes",
+    "selected_fee_details": "Standard places cost £1,260 (shared room) to £1,695 (private en suite), £900 non-residential. A funded place covers accommodation and meals for the week but not travel",
+    "prizes": [
+      "Funded place worth £1,260: accommodation and all meals for a 5-night residency (travel not included)"
+    ],
+    "prize_kinds": [
+      "Residency"
+    ],
+    "apply_url": "https://dyski.co/Sound-Maps-Residency",
+    "image_url": "https://dyski.co/images/sound-maps-cornwall-2027-c.jpg",
+    "source": "https://dyski.co/Sound-Maps-Residency",
+    "added": "2026-12-03"
   }
 ]
