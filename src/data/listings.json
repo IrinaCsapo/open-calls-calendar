@@ -5155,5 +5155,164 @@
     "image_url": "https://dyski.co/images/sound-maps-cornwall-2027-c.jpg",
     "source": "https://dyski.co/Sound-Maps-Residency",
     "added": "2026-12-03"
+  },
+  {
+    "id": "wow-world-of-wearableart-competition-2027",
+    "title": "World of WearableArt (WOW) Competition 2027",
+    "organiser": "World of WearableArt",
+    "type": "Prize",
+    "disciplines": [
+      "Design",
+      "Textiles",
+      "Craft"
+    ],
+    "format": "In person",
+    "timezone": "Pacific/Auckland",
+    "city": "Wellington",
+    "country": "New Zealand",
+    "region": "Oceania",
+    "venue": "WOW Show, Wellington (garments delivered to WOW HQ, Wellington)",
+    "lat": -41.2866,
+    "lng": 174.7756,
+    "deadline": "2027-02-25",
+    "eligibility": "Designers and creators worldwide, 18+ by 26 Feb 2027; enter under your own name (teams of up to three designers); garment must be real, complete and owned by you",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "fee_details": "No entry fee (stated in WOW's designer FAQ). Step 1 'intention to enter' closes 11 Feb 2027, step 2 (full entry) closes 25 Feb 2027 for international designers (NZ designers later)",
+    "selected_fee": "None",
+    "selected_fee_details": "No organiser fee. You pay freight to and from Wellington unless you use Mainfreight's sponsored freighting (UK, Europe, USA, Australia and some Asian depots), which has a subsidised handling/customs fee for international designers (amount not stated; Taiwan one-way freight is a one-off USD 250). Entries are returned at your cost if you ship at your own cost",
+    "prizes": [
+      "Supreme WOW Award: NZ$30,000 (runner-up NZ$15,000)",
+      "Section awards: NZ$8,000 winner / NZ$4,000 runner-up",
+      "Wētā Workshop Outstanding Design Award: NZ$6,000 plus flights and up to 4 weeks' accommodation in Wellington",
+      "25 awards in total, over NZ$200,000"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Residency"
+    ],
+    "prize_value": 30000,
+    "currency": "NZD",
+    "apply_url": "https://www.worldofwearableart.com/competition/entry-information",
+    "image_url": "https://cdn.prod.website-files.com/6435cb23bd73ef569eff9d56/64915d20181cdaa42e33e67d_OG-Image-About-Competition.jpg",
+    "source": "https://www.worldofwearableart.com/competition/key-dates-and-deadlines",
+    "added": "2026-12-04"
+  },
+  {
+    "id": "grid-next-2027-emerging-artists-showcase-biscuit-gallery",
+    "title": "grid next : 2027 Emerging Artists Showcase (biscuit gallery × THEO)",
+    "organiser": "biscuit gallery (Tokyo) with THEO (Seoul)",
+    "type": "Open call",
+    "disciplines": [
+      "Painting",
+      "Sculpture",
+      "Film & video"
+    ],
+    "format": "In person",
+    "timezone": "Asia/Tokyo",
+    "city": "Tokyo",
+    "country": "Japan",
+    "region": "Asia",
+    "venue": "biscuit gallery, Shinjuku",
+    "lat": 35.6896,
+    "lng": 139.7006,
+    "deadline": "2027-01-31",
+    "start_date": "2027-04-24",
+    "end_date": "2027-05-09",
+    "eligibility": "Emerging artists of any nationality working mainly in 2D or 3D work (video also shown), students or up to about 40 years old; about 10 artists selected",
+    "open_to": "Worldwide",
+    "open_to_who": "Ages up to 40",
+    "entry_fee": "Free",
+    "fee_details": "Application and exhibition fees are free (stated on the call page)",
+    "selected_fee": "None",
+    "selected_fee_details": "No exhibition fee. Selected artists pay for producing the work, delivery to and from the gallery, and installation (if living in Japan, you or a representative install and collect)",
+    "commission": "50% of the sale price goes to the gallery",
+    "prizes": [
+      "Future exhibition (solo, group or art fair) with biscuit gallery",
+      "Invited residency of up to 2 weeks at biscuit gallery karuizawa, travel and accommodation covered",
+      "Possible future exhibition at THEO, Seoul"
+    ],
+    "prize_kinds": [
+      "Exhibition",
+      "Residency"
+    ],
+    "apply_url": "https://biscuitgallery.com/gridnext-2027/",
+    "image_url": "https://biscuitgallery.com/wp-content/uploads/2026/11/gridnext2027_SNS-800x600.jpeg",
+    "source": "https://biscuitgallery.com/gridnext-2027/",
+    "added": "2026-12-04"
+  },
+  {
+    "id": "mississauga-public-art-banners-2027-urban-agriculture",
+    "title": "Mississauga Public Art Banner Program 2027: call to emerging artists",
+    "organiser": "City of Mississauga Public Art Program",
+    "type": "Commission",
+    "disciplines": [
+      "Illustration",
+      "Digital art",
+      "Design"
+    ],
+    "format": "Online",
+    "timezone": "America/Toronto",
+    "city": "",
+    "country": "Canada",
+    "region": "North America",
+    "deadline": "2027-01-11",
+    "eligibility": "Emerging artists, illustrators and artist teams residing in Canada; students welcome",
+    "open_to": "Restricted",
+    "open_to_where": "Canada only",
+    "entry_fee": "Unknown",
+    "fee_details": "The call page and guidelines mention no application fee; applications go through the city's online portal. Virtual office hours with the curator on 7 Dec 2026",
+    "selected_fee": "None",
+    "selected_fee_details": "Commissioned artist receives a fee; the City pays a contractor for fabrication and installation",
+    "prizes": [
+      "Artist fee of CA$10,250 + HST to create six digital banner designs (installed summer 2027 to early 2028)"
+    ],
+    "prize_kinds": [
+      "Commission",
+      "Cash"
+    ],
+    "prize_value": 10250,
+    "currency": "CAD",
+    "apply_url": "https://mississaugapublicart.smapply.ca/prog/2027_public_art_banners/",
+    "image_url": "https://www.mississauga.ca/wp-content/uploads/sites/10/2026/08/28152314/Banners-Gallery-1.jpg",
+    "source": "https://www.mississauga.ca/arts-and-culture/arts/calls-for-submission/call-to-emerging-artists-public-art-banner-program/",
+    "added": "2026-12-04"
+  },
+  {
+    "id": "surrey-citywide-banners-2027",
+    "title": "Surrey Citywide Banners 2027: call for artists (British Columbia)",
+    "organiser": "City of Surrey Public Art Program",
+    "type": "Commission",
+    "disciplines": [
+      "Illustration",
+      "Design",
+      "Painting"
+    ],
+    "format": "Online",
+    "timezone": "America/Vancouver",
+    "city": "",
+    "country": "Canada",
+    "region": "North America",
+    "deadline": "2027-01-11",
+    "eligibility": "Artists residing in British Columbia; original image that works on three banner formats",
+    "open_to": "Restricted",
+    "open_to_where": "British Columbia only",
+    "entry_fee": "Free",
+    "fee_details": "Apply by emailing a concept proposal, CV and up to 10 portfolio images to the Public Art team; no fee mentioned or collected",
+    "selected_fee": "None",
+    "selected_fee_details": "None: the City covers fabrication and installation",
+    "prizes": [
+      "Design fee of CA$3,500 for the selected banner artwork (about 100 street-pole banners, installed May 2027)"
+    ],
+    "prize_kinds": [
+      "Commission",
+      "Cash"
+    ],
+    "prize_value": 3500,
+    "currency": "CAD",
+    "apply_url": "https://www.surrey.ca/arts-culture/public-art/artist-calls-project-updates/citywide-banners-2027",
+    "image_url": "https://www.surrey.ca/sites/default/files/styles/16x9_1100w/public/2026-10/Crombach_DancingBetweenWorlds_PublicArt_3.jpg",
+    "source": "https://www.surrey.ca/arts-culture/public-art/artist-calls-project-updates/citywide-banners-2027",
+    "added": "2026-12-04"
   }
 ]
