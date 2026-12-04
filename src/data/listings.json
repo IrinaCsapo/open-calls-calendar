@@ -5314,5 +5314,128 @@
     "image_url": "https://www.surrey.ca/sites/default/files/styles/16x9_1100w/public/2026-10/Crombach_DancingBetweenWorlds_PublicArt_3.jpg",
     "source": "https://www.surrey.ca/arts-culture/public-art/artist-calls-project-updates/citywide-banners-2027",
     "added": "2026-12-04"
+  },
+  {
+    "type": "Open call",
+    "format": "In person",
+    "open_to": "Worldwide",
+    "entry_fee": "Paid",
+    "selected_fee": "None",
+    "commercial": true,
+    "prize_kinds": [
+      "Exhibition"
+    ],
+    "added": "2026-12-04",
+    "id": "minoria-latent-a-space-gallery-venice-2027",
+    "title": "MINORIA — LATENT: photography and digital art open call, Venice",
+    "organiser": "A Space Gallery (curator Monika Turczyńska)",
+    "disciplines": [
+      "Photography",
+      "Collage",
+      "Digital art"
+    ],
+    "timezone": "Europe/Rome",
+    "city": "Venice",
+    "country": "Italy",
+    "region": "Europe",
+    "lat": 45.4408,
+    "lng": 12.3155,
+    "deadline": "2026-12-20",
+    "start_date": "2027-01-09",
+    "end_date": "2027-01-10",
+    "eligibility": "Artists 18+ anywhere. Photography, photomontage, digital collage and still digital work. Fully AI-generated images aren't eligible. Up to 200 applications",
+    "currency": "EUR",
+    "fee_details": "€35 per application of up to three works. Paying doesn't guarantee selection",
+    "selected_fee_details": "No extra fee if selected: the gallery prints and hangs one work. No shipping or travel needed",
+    "prizes": [
+      "Up to 12 artists: one work printed at 30×40 cm and shown for two days in Venice, plus the online show and PDF catalogue"
+    ],
+    "apply_url": "https://www.castelloart.com/latent-apply",
+    "image_url": "https://static.wixstatic.com/media/5ee2ba_d357e6325b2f481f9f5414d925a1c461~mv2.png/v1/fill/w_1122,h_1402,al_c,q_90/5ee2ba_d357e6325b2f481f9f5414d925a1c461~mv2.png",
+    "source": "https://www.castelloart.com/post/minoria-latent-photography-and-digital-art-open-call",
+    "fee_amount": 35
+  },
+  {
+    "type": "Open call",
+    "format": "In person",
+    "open_to": "Worldwide",
+    "entry_fee": "Paid",
+    "selected_fee": "None",
+    "commercial": true,
+    "prize_kinds": [
+      "Exhibition"
+    ],
+    "added": "2026-12-04",
+    "id": "minoria-open-field-orac-gallery-warsaw-2027",
+    "title": "MINORIA — OPEN FIELD: group show open call, Warsaw",
+    "organiser": "ORAC Gallery (curator Monika Turczyńska)",
+    "disciplines": [
+      "Any medium"
+    ],
+    "timezone": "Europe/Warsaw",
+    "city": "Warsaw",
+    "country": "Poland",
+    "region": "Europe",
+    "lat": 52.2464,
+    "lng": 20.9963,
+    "deadline": "2026-12-31",
+    "start_date": "2027-01-22",
+    "end_date": "2027-01-31",
+    "eligibility": "Artists 18+ anywhere, any contemporary visual media. No theme to fit, statement optional",
+    "currency": "EUR",
+    "fee_details": "€35 per application of up to three works. 14-day refund window. Paying doesn't guarantee selection",
+    "selected_fee_details": "No exhibition fee if selected, but you pay for delivery, packaging, shipping, customs and collection",
+    "prizes": [
+      "A place in a 10-day group show at ORAC Gallery, Nowolipki 27, Warsaw, with labels and photo documentation"
+    ],
+    "apply_url": "https://www.oracgallery.com/open-field-apply",
+    "image_url": "https://static.wixstatic.com/media/5ee2ba_809c16b87ff2425b8fbf9d031379f4e0~mv2.png/v1/fill/w_1024,h_1536,al_c,q_90/5ee2ba_809c16b87ff2425b8fbf9d031379f4e0~mv2.png",
+    "source": "https://www.oracgallery.com/post/minoria-open-field-warsaw-2027-open-call",
+    "fee_amount": 35
+  },
+  {
+    "type": "Open call",
+    "format": "In person",
+    "open_to": "Worldwide",
+    "entry_fee": "Paid",
+    "selected_fee": "None",
+    "commercial": true,
+    "prize_kinds": [
+      "Exhibition",
+      "Sales"
+    ],
+    "added": "2026-12-04",
+    "id": "orac-gallery-artexpo-new-york-2027-open-call",
+    "title": "ORAC Gallery at Artexpo New York 2027: open call",
+    "organiser": "ORAC Gallery",
+    "disciplines": [
+      "Painting",
+      "Drawing",
+      "Photography",
+      "Printmaking",
+      "Sculpture",
+      "Digital art",
+      "Mixed media"
+    ],
+    "timezone": "America/New_York",
+    "city": "New York",
+    "country": "United States",
+    "region": "North America",
+    "lat": 40.7101,
+    "lng": -73.9849,
+    "deadline": "2027-03-10",
+    "start_date": "2027-04-08",
+    "end_date": "2027-04-11",
+    "eligibility": "Artists 18+ anywhere. Up to four works, with CV, portfolio and retail prices",
+    "currency": "USD",
+    "fee_details": "US$30 per application of up to four works until 31 December 2026, then US$35. Paying doesn't guarantee selection",
+    "selected_fee_details": "No booth or exhibition fee if selected, but you pay to ship your work there and back, and the gallery takes 40% of any sale",
+    "prizes": [
+      "Your work in ORAC Gallery's booth at Artexpo New York, Pier 36, 8–11 April 2027"
+    ],
+    "apply_url": "https://monaturczynska.wixforms.com/f/7534400960060195906",
+    "image_url": "https://static.wixstatic.com/media/5b7e139d046c40c1a1acde7162607721.jpg/v1/fill/w_2000,h_1320,al_c,q_90,usm_0.66_1.00_0.01/5b7e139d046c40c1a1acde7162607721.jpg",
+    "source": "https://www.oracgallery.com/post/artexpo-new-york-2027-international-curatorial-open-call",
+    "fee_amount": 30
   }
 ]
