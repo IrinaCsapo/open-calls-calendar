@@ -66,7 +66,7 @@ function eventData(l: Listing) {
     '@type': l.type === 'Exhibition' ? 'ExhibitionEvent' : 'Event',
     name: l.title,
     startDate: l.start_date,
-    ...(l.end_date ? { endDate: l.end_date } : {}),
+    endDate: l.end_date ?? l.start_date,   // one-day events end the day they start (Google asks for endDate)
     eventAttendanceMode: `https://schema.org/${online ? 'Online' : l.format === 'Hybrid' ? 'Mixed' : 'Offline'}EventAttendanceMode`,
     eventStatus: 'https://schema.org/EventScheduled',
     location: online ? { '@type': 'VirtualLocation', url: l.apply_url } : l.format === 'Hybrid' ? [place, { '@type': 'VirtualLocation', url: l.apply_url }] : place,
