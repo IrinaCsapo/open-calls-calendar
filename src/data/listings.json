@@ -5437,5 +5437,243 @@
     "image_url": "https://static.wixstatic.com/media/5b7e139d046c40c1a1acde7162607721.jpg/v1/fill/w_2000,h_1320,al_c,q_90,usm_0.66_1.00_0.01/5b7e139d046c40c1a1acde7162607721.jpg",
     "source": "https://www.oracgallery.com/post/artexpo-new-york-2027-international-curatorial-open-call",
     "fee_amount": 30
+  },
+  {
+    "type": "Prize",
+    "format": "Online",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "selected_fee": "None",
+    "prize_kinds": [
+      "Cash",
+      "Exhibition",
+      "Residency"
+    ],
+    "prizes": [
+      "SOKOL Honorary Award €11,000",
+      "SOKOL Main Prize for Digital Caricature €11,000",
+      "SOKOL Advancement Award €4,000",
+      "Two AIR Lower Austria residency scholarships worth €1,950 each, with five weeks of free accommodation in Krems (non-Austrian artists)",
+      "Winning works shown at Karikaturmuseum Krems, July 2027 to July 2028"
+    ],
+    "added": "2026-12-05",
+    "city": "",
+    "country": "Austria",
+    "region": "Europe",
+    "id": "sokol-prize-erich-sokol-caricature-2027",
+    "title": "SOKOL Prize 2027/2028 (Erich Sokol Prize for caricature and satirical drawing)",
+    "organiser": "Karikaturmuseum Krems",
+    "disciplines": [
+      "Drawing",
+      "Illustration",
+      "Digital art"
+    ],
+    "timezone": "Europe/Vienna",
+    "deadline": "2026-12-31",
+    "start_date": "2027-07-01",
+    "eligibility": "Artists, students and graduates of art or graphic design, aged 18+, worldwide. Portfolio of 4–10 works and CV as PDFs",
+    "fee_details": "No entry fee is mentioned in the call or on the online submission form (portfolio and CV upload only, no payment step)",
+    "selected_fee_details": "No fee for prize winners. Two international participants get AIR Lower Austria residency scholarships in Krems (5 weeks free accommodation). No originals are sent for judging",
+    "prize_value": 11000,
+    "currency": "EUR",
+    "apply_url": "https://www.kunstmeile.at/en/forms/submission-for-the-sokol-prize/914",
+    "image_url": "https://noeku.on.damlivery.com/s/7b58d1e2f9f0ff224d85c6be4470711e/noeku/809386/rm:fit/h:500/w:600/q:90/rs:originalSizePng/f:webp/g:fp:0.5:0.5",
+    "source": "https://www.kunstmeile.at/en/institutions/karikaturmuseum/erich-sokol-prize/open-call-2027"
+  },
+  {
+    "type": "Prize",
+    "format": "Online",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "selected_fee": "None",
+    "prize_kinds": [
+      "Cash",
+      "Other"
+    ],
+    "prizes": [
+      "€500 gross and your poster becomes the official image of Animayo Gran Canaria 2027",
+      "Possible €250 runner-up prize",
+      "Certificate and promotion through the festival website, social channels and press"
+    ],
+    "added": "2026-12-05",
+    "city": "",
+    "country": "Spain",
+    "region": "Europe",
+    "id": "animayo-gran-canaria-2027-poster-contest",
+    "title": "Animayo Gran Canaria 2027 international poster contest",
+    "organiser": "Animayo",
+    "disciplines": [
+      "Design",
+      "Illustration",
+      "Digital art"
+    ],
+    "timezone": "Atlantic/Canary",
+    "deadline": "2026-12-31",
+    "eligibility": "Individuals or groups of up to five, any nationality or residence, aged 16+. Original unpublished poster in two formats; no generative AI",
+    "fee_details": "Registration is completely free (the festival says so on the call page)",
+    "selected_fee_details": "No fee. Finalists must supply editable source files and a large-format adaptation within five days of selection",
+    "prize_value": 500,
+    "currency": "EUR",
+    "apply_url": "https://www.animayo.com/?accion=concurso_carteles",
+    "image_url": "https://www.animayo.com/img/CARTELESBANNER_ES.jpg",
+    "source": "https://www.animayo.com/?accion=concurso_carteles"
+  },
+  {
+    "type": "Prize",
+    "format": "Online",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "selected_fee": "Unknown",
+    "prize_kinds": [
+      "Cash",
+      "Exhibition",
+      "Publication"
+    ],
+    "prizes": [
+      "€10,000 first prize",
+      "€4,000 second prize",
+      "€1,500 photographic equipment voucher (third prize)",
+      "Separate €1,500 equipment voucher for a Portuguese emerging photographer",
+      "Exhibition and publication, July 2027"
+    ],
+    "added": "2026-12-05",
+    "city": "",
+    "country": "Portugal",
+    "region": "Europe",
+    "id": "luis-ferreira-alves-photography-award-2026",
+    "title": "Luis Ferreira Alves Photography Award (2nd edition): A Contemporary Look at Architecture",
+    "organiser": "Porto City Council and Cityscopio",
+    "disciplines": [
+      "Photography"
+    ],
+    "timezone": "Europe/Lisbon",
+    "deadline": "2027-01-01",
+    "start_date": "2027-07-01",
+    "eligibility": "Photographers worldwide, individuals or collectives. One series of 9–11 photographs on a building or group of buildings. No substantial alteration or generative AI",
+    "fee_details": "Free: the entry page on Picter, the submission platform, is marked Free",
+    "selected_fee_details": "Finalists and winners appear in an exhibition and publication in July 2027; the official page doesn’t say whether they pay any production or printing costs",
+    "prize_value": 10000,
+    "currency": "EUR",
+    "apply_url": "https://site.picter.com/luis-ferreira-alves-photoaward-2026",
+    "image_url": "https://assets.picter.com/common/79c1f8d1-ae10-4535-861a-5f4ad4026066/picter-imagem-principal-2026-wIRmC3.jpg",
+    "source": "https://luisferreiraalvesphotoaward.com/en/edition/"
+  },
+  {
+    "type": "Prize",
+    "format": "Online",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "selected_fee": "None",
+    "prize_kinds": [
+      "Cash",
+      "Publication",
+      "Mentoring",
+      "Exhibition",
+      "Other"
+    ],
+    "prizes": [
+      "£3,000 for the winner",
+      "Fully funded creative trip to Anxi County, China",
+      "Portfolio review and detailed feedback from Post Wave Publishing",
+      "Winning art shown at Post Wave’s Bologna Children’s Book Fair 2027 stand; may be developed into a book (not guaranteed)"
+    ],
+    "added": "2026-12-05",
+    "city": "",
+    "country": "United Kingdom",
+    "region": "UK",
+    "id": "post-wave-prize-for-illustration-2027",
+    "title": "Post Wave Prize for Illustration 2027: A Bridge to Another World",
+    "organiser": "Post Wave Publishing UK",
+    "disciplines": [
+      "Illustration"
+    ],
+    "timezone": "Europe/London",
+    "deadline": "2027-01-04",
+    "eligibility": "Illustrators aged 18+ worldwide with no commercially published children’s books (self-published is fine). One entry: a cover plus a double-page spread",
+    "fee_details": "No fee to enter, per the competition terms and conditions",
+    "selected_fee_details": "No fee. Winner and highly commended entrants may be asked to supply artwork or a printed version for exhibition at their own cost",
+    "prize_value": 3000,
+    "currency": "GBP",
+    "apply_url": "https://postwavepublishing.com/about/post-wave-prize-for-illustration/",
+    "image_url": "https://postwavepublishing.com/wp-content/uploads/2026/09/PW_Promo_Slides_1560x430px_PW_Illustration_Prize_General_UK-scaled.jpg",
+    "source": "https://postwavepublishing.com/about/post-wave-prize-for-illustration/post-wave-prize-for-illustration-terms-and-conditions/"
+  },
+  {
+    "type": "Prize",
+    "format": "Online",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "selected_fee": "None",
+    "prize_kinds": [
+      "Cash",
+      "Exhibition",
+      "Other"
+    ],
+    "prizes": [
+      "€800 each for the Scientific, Naturalist and Conceptual categories",
+      "Illustration materials for the Young Illustrators winner",
+      "Twelve works printed and exhibited at FIO, Monfragüe National Park, 26–28 February 2027"
+    ],
+    "added": "2026-12-05",
+    "city": "",
+    "country": "Spain",
+    "region": "Europe",
+    "id": "fio-bird-illustration-competition-2027",
+    "title": "1st Bird Illustration Competition (Extremadura Birdwatching Fair, FIO 2027)",
+    "organiser": "Dirección General de Turismo, Junta de Extremadura (FIO)",
+    "disciplines": [
+      "Illustration",
+      "Drawing",
+      "Digital art"
+    ],
+    "timezone": "Europe/Madrid",
+    "deadline": "2027-01-08",
+    "start_date": "2027-02-26",
+    "end_date": "2027-02-28",
+    "eligibility": "Illustrators and amateur artists aged 12+, any nationality or residence. Scientific, naturalist, conceptual and young (12–18) categories",
+    "fee_details": "The rules list no entry fee and the online entry form has no payment step",
+    "selected_fee_details": "No fee. The organisers print the twelve selected illustrations for the exhibition at the fair. Winners who can’t attend pay to ship their prize",
+    "prize_value": 800,
+    "currency": "EUR",
+    "apply_url": "https://fioextremadura.es/concurso-ilustracion-fio/",
+    "image_url": "https://fioextremadura.es/wp-content/uploads/Cab_2027.jpg",
+    "source": "https://fioextremadura.es/wp-content/uploads/Rules2027_Ilustration.pdf"
+  },
+  {
+    "type": "Open call",
+    "format": "In person",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "selected_fee": "None",
+    "prize_kinds": [
+      "Exhibition",
+      "Other"
+    ],
+    "prizes": [
+      "Selected works played in listening spaces at the workshops (16–18 Feb 2027) and in the Relatos del Ruido series at Cineteca Matadero Madrid, 18 Feb; possible Ars Sonora (Radio Clásica) broadcast"
+    ],
+    "added": "2026-12-05",
+    "city": "Madrid",
+    "country": "Spain",
+    "region": "Europe",
+    "id": "rebecca-collins-sound-art-call-madrid-2027",
+    "title": "Sound Art Call, III Jornadas sobre Arte Sonoro \"Rebecca Collins\"",
+    "organiser": "IFT-UAM/CSIC, IH-CSIC and Universidad Autónoma de Madrid",
+    "disciplines": [
+      "Sound",
+      "Music"
+    ],
+    "timezone": "Europe/Madrid",
+    "deadline": "2027-01-15",
+    "start_date": "2027-02-16",
+    "end_date": "2027-02-18",
+    "eligibility": "Sound artists, composers, researchers and creators. Stereo fixed-media works up to 7 minutes (WAV/AIFF), up to three works each",
+    "fee_details": "No fee: the FAQ says the call is free, with no registration or participation fee",
+    "selected_fee_details": "No fee to take part. Selected artists are not paid (\"this call does not include artist fees\")",
+    "apply_url": "https://projects.ift.uam-csic.es/jas_rebeccacollins/en/sound-art-call/",
+    "image_url": "https://projects.ift.uam-csic.es/jas_rebeccacollins/wp-content/uploads/2026/11/Screenshot-2026-11-13-at-17.33.05.png",
+    "source": "https://projects.ift.uam-csic.es/jas_rebeccacollins/en/sound-art-call/",
+    "lat": 40.4168,
+    "lng": -3.7038
   }
 ]
