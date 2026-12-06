@@ -5675,5 +5675,202 @@
     "source": "https://projects.ift.uam-csic.es/jas_rebeccacollins/en/sound-art-call/",
     "lat": 40.4168,
     "lng": -3.7038
+  },
+  {
+    "id": "hong-kong-photobook-dummy-photozine-award-2027",
+    "title": "Photobook Dummy Award & Photozine Award 2027",
+    "organiser": "Hong Kong Photobook Festival",
+    "type": "Prize",
+    "disciplines": [
+      "Photography",
+      "Design"
+    ],
+    "format": "In person",
+    "timezone": "Asia/Hong_Kong",
+    "city": "Hong Kong",
+    "country": "Hong Kong",
+    "region": "Asia",
+    "lat": 22.3193,
+    "lng": 114.1694,
+    "deadline": "2027-01-31",
+    "eligibility": "Photographers, artists, designers and creatives worldwide, no age or nationality limit. Self-published or unpublished photobook dummies (made on or after 1 Jan 2024) or photozines (max 32 pages, theme 'Hong Kong', Open or Student category)",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "fee_details": "Application fee waived this year. Applicants pay their own shipping (non-refundable); the physical copy must arrive in Hong Kong by 31 Jan 2027, 18:00 HKT",
+    "currency": "HKD",
+    "selected_fee": "None",
+    "selected_fee_details": "No fee if shortlisted. Shortlisted applicants must send a second physical copy to the organiser within 21 days of the shortlist announcement at their own cost",
+    "prizes": [
+      "Photobook Dummy first prize: subsidy of up to HKD 20,000 to attend an international photobook festival or self-publish",
+      "Photozine first prize: subsidy of up to HKD 3,000 per category (Open and Student)",
+      "Winners and shortlisted dummies/zines exhibited at the Hong Kong Photobook Festival 2027"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Exhibition"
+    ],
+    "prize_value": 20000,
+    "apply_url": "https://hkphotobookfest.org/?p=2790",
+    "image_url": "https://hkphotobookfest.org/wp-content/uploads/2026/09/hkpb27_fb_banner.jpg",
+    "source": "https://hkphotobookfest.org/?p=2790",
+    "added": "2026-12-06"
+  },
+  {
+    "id": "gasworks-residency-baltics-2027",
+    "title": "Gasworks Residency Open Call for Artists Based in the Baltics",
+    "organiser": "Gasworks (with Upė Foundation)",
+    "type": "Residency",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "In person",
+    "timezone": "Europe/London",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "UK",
+    "lat": 51.4846,
+    "lng": -0.1128,
+    "deadline": "2027-02-02",
+    "start_date": "2027-07-07",
+    "end_date": "2027-09-21",
+    "eligibility": "Contemporary visual artists at a pivotal stage in their career, based in Lithuania, Latvia or Estonia (individuals only, not duos or collectives). Moderate spoken English needed",
+    "open_to": "Restricted",
+    "open_to_where": "Lithuania, Latvia and Estonia only",
+    "entry_fee": "Free",
+    "fee_details": "No application fee mentioned on the call page, application guidelines or FAQ (online form with a PDF application)",
+    "selected_fee": "None",
+    "selected_fee_details": "Fully funded: 11-week residency with private studio, accommodation, return travel, visa costs, £175 weekly stipend and up to £800 materials budget",
+    "prizes": [
+      "Fully funded 11-week residency at Gasworks, London (7 Jul–21 Sep 2027)",
+      "£175 weekly stipend and up to £800 materials budget",
+      "Solo exhibition at Gasworks, July–September 2028"
+    ],
+    "prize_kinds": [
+      "Residency",
+      "Exhibition",
+      "Cash"
+    ],
+    "currency": "GBP",
+    "apply_url": "https://www.gasworks.org.uk/opportunities/residency-open-call-for-artists-based-in-the-baltics-2027",
+    "image_url": "https://www.gasworks.org.uk/CACHE/images/2026/08/10/_DSC5099_copy_edit/21c2dca8ce78197e60c69c7d5a9728f4.jpg",
+    "source": "https://www.gasworks.org.uk/opportunities/residency-open-call-for-artists-based-in-the-baltics-2027",
+    "added": "2026-12-06"
+  },
+  {
+    "id": "vene-re-artist-residency-performing-arts-2027",
+    "title": "Vene.Re Artist Residency Open Call 2027 (performing arts)",
+    "organiser": "Centro di Residenza del Veneto (Vene.Re)",
+    "type": "Residency",
+    "disciplines": [
+      "Performance",
+      "Music"
+    ],
+    "format": "In person",
+    "timezone": "Europe/Rome",
+    "city": "Rovigo",
+    "country": "Italy",
+    "region": "Europe",
+    "lat": 45.0698,
+    "lng": 11.7903,
+    "deadline": "2026-12-15",
+    "eligibility": "Individual artists, companies or collectives with at least 2 years of professional experience in theatre, dance, music and performing arts. Regional, national and European categories; at least one residency for artists under 35",
+    "entry_fee": "Free",
+    "fee_details": "No application fee in the call text; apply through a Google Form by 15 Dec 2026",
+    "selected_fee": "None",
+    "selected_fee_details": "Paid residency: accommodation is covered by the Centre; travel and meals must come out of the fee. Residencies and public sharings must finish by 31 Dec 2027",
+    "prizes": [
+      "€2,000 grant for an individual or company of up to 2 people (€3,000 for 3–5 people), including taxes",
+      "15-day residency across venues in Rovigo, Bassano del Grappa and Vicenza with at least two public sharings",
+      "Accommodation covered"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Residency"
+    ],
+    "prize_value": 3000,
+    "currency": "EUR",
+    "apply_url": "https://www.centroresidenzaveneto.it/images/bandi/call_residenze_venere_2027.pdf",
+    "image_url": "https://www.centroresidenzaveneto.it/images/residenze/Daniela_Vitale_rovesciata.jpg",
+    "source": "https://www.centroresidenzaveneto.it/images/bandi/call_residenze_venere_2027.pdf",
+    "added": "2026-12-06"
+  },
+  {
+    "id": "totally-thames-seed-funder-programme-2027",
+    "title": "Totally Thames Seed Funder Programme 2027",
+    "organiser": "Thames Festival Trust",
+    "type": "Grant",
+    "disciplines": [
+      "Any medium",
+      "Performance",
+      "Music"
+    ],
+    "format": "In person",
+    "timezone": "Europe/London",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "UK",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "deadline": "2026-12-16",
+    "start_date": "2027-09-01",
+    "end_date": "2027-09-30",
+    "eligibility": "Artists, performers and makers (all art forms) with a fully formed project linked to the Thames, waterways or sustainability, at least one previous project produced, able to present it on or near the Thames in London in September 2027",
+    "entry_fee": "Free",
+    "fee_details": "No application fee on the call page; apply via the online form or a video of up to 5 minutes",
+    "selected_fee": "None",
+    "selected_fee_details": "No fee to take part. Ticketed events must use the festival's ticketing platform (10% + VAT admin fee on sales)",
+    "commission": "10% + VAT admin fee on ticket sales through the festival platform",
+    "prizes": [
+      "Up to £1,000 towards project development",
+      "Marketing package worth £2,000 (PR campaign inclusion and bespoke video content)",
+      "Mentoring and networking, help securing a riverside location"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Mentoring",
+      "Other"
+    ],
+    "prize_value": 1000,
+    "currency": "GBP",
+    "apply_url": "https://thamesfestivaltrust.org/artistic-programme/seed-funders/apply-seed-funder-programme",
+    "image_url": "https://thamesfestivaltrust.org/images/uploads/946d18906513ae7b09971251e6b95d2a.jpg",
+    "source": "https://thamesfestivaltrust.org/artistic-programme/seed-funders/apply-seed-funder-programme",
+    "added": "2026-12-06"
+  },
+  {
+    "id": "kolaj-collage-illustration-residency-alice-in-wonderland-2027",
+    "title": "Collage & Illustration Residency: Alice in Wonderland (online)",
+    "organiser": "Kolaj Institute",
+    "type": "Residency",
+    "disciplines": [
+      "Collage",
+      "Illustration"
+    ],
+    "format": "Online",
+    "timezone": "America/Chicago",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "deadline": "2027-01-17",
+    "start_date": "2027-02-06",
+    "end_date": "2027-03-06",
+    "eligibility": "Artists working in collage and illustration; virtual residency with four Saturday sessions (1–3 pm EST). Illustrations are published in a new edition of the book and a folio of prints",
+    "entry_fee": "Free",
+    "fee_details": "No application fee listed. Early deadline 27 Dec 2026, final deadline 17 Jan 2027",
+    "selected_fee": "Yes",
+    "selected_fee_details": "Residency cost is $600 USD per artist. Kolaj Institute has a limited number of donor-funded grants to offset the cost",
+    "selected_fee_amount": 600,
+    "currency": "USD",
+    "prizes": [
+      "Illustrations published in a new edition of Alice in Wonderland and as a folio of prints available for exhibition"
+    ],
+    "prize_kinds": [
+      "Publication",
+      "Exhibition"
+    ],
+    "apply_url": "https://kolajmagazine.com/content/content/calls-for-artists/call-to-artists-collage-illustration-residency-alice-in-wonderland/",
+    "image_url": "https://kolajmagazine.com/content/wp-content/uploads/Alice-in-Wonderland-16X9-web.jpg",
+    "source": "https://kolajmagazine.com/content/content/calls-for-artists/call-to-artists-collage-illustration-residency-alice-in-wonderland/",
+    "added": "2026-12-06"
   }
 ]
