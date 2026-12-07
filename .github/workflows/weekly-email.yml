@@ -1,8 +1,8 @@
 name: Weekly email
 
-# Mondays 07:17 UTC (after the 07:00 scout): writes the weekly Magpie email and saves it in Brevo as a DRAFT
-# campaign, sending a test copy to BREVO_TEST_EMAILS. Check it in Brevo → Campaigns and press send.
-# Run it by hand from the Actions tab: "draft" (the default) or "send" (straight to everyone on the list).
+# Mondays (after the 07:00 scout): writes the weekly Magpie email and SENDS it to everyone on the list, once a week.
+# Run it by hand from the Actions tab: "draft" (the default: save in Brevo and send a test to BREVO_TEST_EMAILS)
+# or "send" (straight to everyone on the list; if today's draft exists, that draft is what goes out).
 on:
   schedule:
     - cron: '17 7 * * 1'   # off the hour on purpose: GitHub delays or drops busy :00 runs
@@ -54,7 +54,7 @@ jobs:
           BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
           BREVO_LIST_ID: ${{ secrets.BREVO_LIST_ID || vars.BREVO_LIST_ID }}
           BREVO_TEST_EMAILS: ${{ secrets.BREVO_TEST_EMAILS || vars.BREVO_TEST_EMAILS }}
-          MODE: ${{ inputs.mode }}
+          MODE: ${{ inputs.mode || 'send' }}   # automatic Monday runs send; by hand defaults to draft
         run: |
           if [ -z "$BREVO_API_KEY" ] || [ -z "$BREVO_LIST_ID" ]; then
             echo "Brevo isn't set up yet, so this only prints the email's subject."
