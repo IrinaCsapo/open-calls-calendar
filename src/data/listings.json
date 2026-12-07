@@ -5872,5 +5872,115 @@
     "image_url": "https://kolajmagazine.com/content/wp-content/uploads/Alice-in-Wonderland-16X9-web.jpg",
     "source": "https://kolajmagazine.com/content/content/calls-for-artists/call-to-artists-collage-illustration-residency-alice-in-wonderland/",
     "added": "2026-12-06"
+  },
+  {
+    "id": "jam-on-the-marsh-call-for-artists-2027",
+    "title": "JAM on the Marsh 2027: Call for Artists",
+    "organiser": "JAM (John Armitage Memorial Trust)",
+    "type": "Open call",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "In person",
+    "timezone": "Europe/London",
+    "city": "New Romney",
+    "country": "United Kingdom",
+    "region": "UK",
+    "venue": "Venues across Romney Marsh, Kent",
+    "lat": 50.9857,
+    "lng": 0.94,
+    "deadline": "2027-01-04",
+    "start_date": "2027-07-14",
+    "end_date": "2027-07-18",
+    "eligibility": "UK artists aged 18+, any career stage, any artform; exhibitions, installations and events with 'a reason to be here'",
+    "open_to": "Restricted",
+    "open_to_where": "UK only",
+    "entry_fee": "Free",
+    "fee_details": "Free to apply; no participation fee",
+    "selected_fee": "None",
+    "selected_fee_details": "No fees. Artists set up, staff and take down their own show or event and arrange their own insurance",
+    "commission": "None: JAM takes no percentage of sales; artists keep everything they sell",
+    "prizes": [
+      "Place in the festival programme, a matched Marsh venue and publicity (brochure, website, press, social media)"
+    ],
+    "prize_kinds": [
+      "Exhibition"
+    ],
+    "apply_url": "https://jamconcert.org/call-for-artists",
+    "image_url": "https://cdn.prod.website-files.com/68d58913775ea9737d0431f4/6af472951ddc4e33635fd357_cfa-hero-night-owl-susan-pilcher.jpg",
+    "source": "https://jamconcert.org/call-for-artists",
+    "added": "2026-12-07"
+  },
+  {
+    "id": "viewpoint-international-video-art-open-call-2027",
+    "title": "VIEW:POINT: International Video Art Open Call (U:TOPOS Biennale 2027)",
+    "organiser": "U:TOPOS : Biennale",
+    "type": "Open call",
+    "disciplines": [
+      "Film & video"
+    ],
+    "format": "Online",
+    "timezone": "Europe/Paris",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "deadline": "2027-03-15",
+    "eligibility": "Video artists of any country with lived experience of migration, exile, displacement or living between cultures (self-identified); new 30 sec to 3 min video made for one of 20 locations in Avallon, France; remote participation",
+    "open_to": "Worldwide",
+    "open_to_who": "Lived experience of migration",
+    "entry_fee": "Free",
+    "fee_details": "Applying and participating are free",
+    "selected_fee": "None",
+    "selected_fee_details": "No fees; participation is fully remote. No honoraria or production funding are provided",
+    "prizes": [
+      "Work shown at its location during U:TOPOS : Biennale 2027 in Avallon, France (via the biennale's digital map/app); artists keep copyright"
+    ],
+    "prize_kinds": [
+      "Exhibition"
+    ],
+    "apply_url": "https://utopos-biennale.net/viewpoint.html",
+    "image_url": "https://utopos-biennale.net/media/posts/27/viewpoint.jpg",
+    "source": "https://utopos-biennale.net/viewpoint.html",
+    "added": "2026-12-07"
+  },
+  {
+    "id": "maxis-2027-symposium-performance-residency",
+    "title": "MAXIS 2027: Symposium, Performance and Residency (Call for Submissions)",
+    "organiser": "MAXIS (Music Alternative & Cross-disciplinary Approaches in Sound)",
+    "type": "Open call",
+    "disciplines": [
+      "Sound",
+      "Music",
+      "Performance"
+    ],
+    "format": "In person",
+    "timezone": "Europe/London",
+    "city": "Moffat",
+    "country": "United Kingdom",
+    "region": "UK",
+    "venue": "The Well Road Centre, Moffat, Scottish Borders",
+    "lat": 55.3333,
+    "lng": -3.441,
+    "deadline": "2026-12-21",
+    "start_date": "2027-07-15",
+    "end_date": "2027-07-19",
+    "eligibility": "Papers, live electronic or acoustic performances, workshops, spatial audio presentations and site-specific installations on ritual and somatic sound, alternative intelligences, or eco-somatic practices; postgraduate researchers, independent sound artists and practitioners welcome",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "fee_details": "No submission fee is listed (abstract of 200 words or portfolio link via CuratorSpace); only accepted participants pay",
+    "selected_fee": "Yes",
+    "selected_fee_details": "£250 from accepted participants: includes 4 nights' accommodation, venue access, a presentation slot and a printed ISBN proceedings. Bring your own food and bedding",
+    "selected_fee_amount": 250,
+    "prizes": [
+      "Presentation or performance slot at a 40-person residential symposium; publication in ISBN conference proceedings"
+    ],
+    "prize_kinds": [
+      "Publication"
+    ],
+    "apply_url": "https://www.curatorspace.com/opportunities/detail/m-a-x-i-s/11173",
+    "image_url": "https://s3.eu-west-1.amazonaws.com/curatorspace.com/17856/opportunity_update/1017/image/f387787356fbe9df3be356b9f1ee1bdfd7bd79a79ef5ceb98e97a0.jpeg",
+    "source": "https://www.curatorspace.com/opportunities/detail/m-a-x-i-s/11173",
+    "added": "2026-12-07",
+    "currency": "GBP"
   }
 ]
