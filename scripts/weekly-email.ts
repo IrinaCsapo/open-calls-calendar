@@ -134,6 +134,14 @@ if (args.includes('--send')) {
   console.log(`Sent to list ${listId} (campaign ${campaign.id}).`);
 } else {
   const emailTo = (process.env.BREVO_TEST_EMAILS ?? '').split(',').map((s) => s.trim()).filter(Boolean);
-  if (emailTo.length) await brevo(`/emailCampaigns/${campaign.id}/sendTest`, { emailTo });
+  if (emailTo.length) {
+    // Brevo only sends tests to existing contacts. If a test address isn't one (e.g. hello@magpie.cool), add it as a
+    // contact on no list, so it never gets the real email, and try again. A failed test never stops the draft.
+    const test = () => brevo(`/emailCampaigns/${campaign.id}/sendTest`, { emailTo });
+    try { await test(); } catch {
+      for (const email of emailTo) await brevo('/contacts', { email, updateEnabled: true }).catch(() => {});
+      try { await test(); } catch (e) { console.warn(`Couldn't send the test email: ${(e as Error).message.replace(/[\w.+-]+@[\w.-]+/g, '***')}`); }
+    }
+  }
   console.log(`Saved as a draft (campaign ${campaign.id})${emailTo.length ? ' and sent a test to the test addresses' : ''}. Open Brevo → Campaigns to check it and press send.`);
 }
