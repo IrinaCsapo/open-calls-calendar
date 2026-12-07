@@ -11,7 +11,7 @@ import { PLACES, type Place } from '../src/lib/filters';
 import { nearYou } from '../src/lib/location';
 
 export const SITE = 'https://magpie.cool';
-export const SENDER = { name: 'Magpie', email: 'hello@magpie.cool' };
+export const SENDER = { name: 'Magpie Open Calls', email: 'hello@magpie.cool' };
 export const LINKEDIN = 'https://www.linkedin.com/in/irinacsapo/';
 export const PORTFOLIO = 'https://irinacsapo.co.uk';
 export const INSTAGRAM = 'https://www.instagram.com/irina_csapo_art';
