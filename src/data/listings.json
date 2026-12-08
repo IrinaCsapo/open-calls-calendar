@@ -5982,5 +5982,197 @@
     "source": "https://www.curatorspace.com/opportunities/detail/m-a-x-i-s/11173",
     "added": "2026-12-07",
     "currency": "GBP"
+  },
+  {
+    "id": "virginia-a-groot-foundation-sculpture-grant-2027",
+    "title": "Virginia A. Groot Foundation Grant for Sculptors 2027",
+    "organiser": "Virginia A. Groot Foundation",
+    "type": "Grant",
+    "disciplines": [
+      "Sculpture",
+      "Ceramics"
+    ],
+    "format": "Online",
+    "timezone": "America/Chicago",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "deadline": "2027-01-09",
+    "eligibility": "Ceramic sculptors and sculptors in any three-dimensional medium, 21+; not students (work made as a student is not eligible). Emerging to mature artists",
+    "open_to": "Worldwide",
+    "entry_fee": "Unknown",
+    "fee_details": "The foundation's grants page does not state an application fee (Hyperallergic's December 2026 list says $7); the SlideRoom form needs JavaScript so the fee could not be confirmed",
+    "selected_fee": "None",
+    "selected_fee_details": "Unrestricted grant for living, travel and making work; no costs to winners are listed",
+    "prizes": [
+      "$60,000 first place",
+      "$30,000 second place",
+      "$20,000 third place"
+    ],
+    "prize_kinds": [
+      "Cash"
+    ],
+    "prize_value": 60000,
+    "currency": "USD",
+    "apply_url": "https://www.virginiaagrootfoundation.org/grants/",
+    "image_url": "https://virginiaagroot.wpenginepowered.com/wp-content/uploads/2026/06/Jason-Taylor-1st-place-2026-Featured-uai-1369x1027.jpg",
+    "source": "https://www.virginiaagrootfoundation.org/grants/",
+    "added": "2026-12-08"
+  },
+  {
+    "id": "folger-artistic-research-fellowships-2027-2028",
+    "title": "Folger Artistic Research Fellowships 2027-28",
+    "organiser": "Folger Institute, Folger Shakespeare Library",
+    "type": "Fellowship",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "Hybrid",
+    "timezone": "America/New_York",
+    "city": "Washington, DC",
+    "country": "United States",
+    "region": "North America",
+    "venue": "Folger Shakespeare Library (onsite, virtual or a mix)",
+    "lat": 38.8897,
+    "lng": -77.003,
+    "deadline": "2027-01-15",
+    "start_date": "2027-07-01",
+    "end_date": "2028-06-30",
+    "eligibility": "Open to all artists whose work would benefit from primary research on the early modern world (c.1400-1800) and its legacies; no formal degree required",
+    "open_to": "Worldwide",
+    "entry_fee": "Unknown",
+    "fee_details": "No application fee is mentioned on the Folger fellowship pages, but the application portal was not checked",
+    "selected_fee": "None",
+    "selected_fee_details": "Awards cover the artist's time; onsite fellowships do not include studio space, so artists arrange their own. Awards can be taken any time between 1 July 2027 and 30 June 2028",
+    "prizes": [
+      "$5,000 per onsite month",
+      "$4,000 per virtual month (1 to 3 months)"
+    ],
+    "prize_kinds": [
+      "Cash"
+    ],
+    "prize_value": 15000,
+    "currency": "USD",
+    "apply_url": "https://www.folger.edu/institute/artist-research-fellowship",
+    "image_url": "https://images.folger.edu/uploads/2026/09/2025-09-29-Exhibition-Contemporary-Art-036-scaled-aspect-ratio-1800-600-scaled.jpg",
+    "source": "https://www.folger.edu/institute/artist-research-fellowship",
+    "added": "2026-12-08"
+  },
+  {
+    "id": "sharpe-walentas-studio-program-2027-2028",
+    "title": "Sharpe-Walentas Studio Program 2027-28 (rent-free studio, Brooklyn)",
+    "organiser": "Sharpe-Walentas Studio Program",
+    "type": "Residency",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "In person",
+    "timezone": "America/New_York",
+    "city": "Brooklyn, New York",
+    "country": "United States",
+    "region": "North America",
+    "venue": "DUMBO, Brooklyn",
+    "lat": 40.7033,
+    "lng": -73.9881,
+    "deadline": "2027-01-14",
+    "start_date": "2027-09-01",
+    "end_date": "2028-08-31",
+    "eligibility": "Professional visual artists aged 21+ who live in the US (also US citizens or permanent residents abroad); not in a degree programme or another residency",
+    "open_to": "Restricted",
+    "open_to_where": "US only",
+    "entry_fee": "Unknown",
+    "fee_details": "The programme page lists no application fee; the SlideRoom application only opens on 15 December 2026, so the fee could not be checked",
+    "selected_fee": "None",
+    "selected_fee_details": "Rent-free studio, but no stipend, materials or housing; at least 20 hours a week in the studio and help with the spring open studios",
+    "prizes": [
+      "Rent-free non-living studio space in DUMBO for 17 artists, Sept 2027 to Aug 2028"
+    ],
+    "prize_kinds": [
+      "Residency"
+    ],
+    "apply_url": "https://www.thestudioprogram.com/apply",
+    "source": "https://www.thestudioprogram.com/apply",
+    "added": "2026-12-08"
+  },
+  {
+    "id": "hccc-artist-residency-2027-2028",
+    "title": "Houston Center for Contemporary Craft Artist Residency 2027-28",
+    "organiser": "Houston Center for Contemporary Craft",
+    "type": "Residency",
+    "disciplines": [
+      "Craft",
+      "Ceramics",
+      "Textiles",
+      "Sculpture"
+    ],
+    "format": "In person",
+    "timezone": "America/Chicago",
+    "city": "Houston",
+    "country": "United States",
+    "region": "North America",
+    "venue": "Houston Center for Contemporary Craft",
+    "lat": 29.7604,
+    "lng": -95.3698,
+    "deadline": "2027-02-01",
+    "eligibility": "Artists working in wood, glass, metal, fibre or clay at any career stage; international applicants need proof of US work eligibility and a tax processing number",
+    "open_to": "Restricted",
+    "open_to_where": "US work-eligible artists only",
+    "entry_fee": "Unknown",
+    "fee_details": "The application page lists no application fee but does not say there is none",
+    "selected_fee": "None",
+    "selected_fee_details": "Residents work in their studio two days a week during public hours and open it to visitors on Saturdays and at some events; no studio or housing fees are listed",
+    "prizes": [
+      "$1,000 monthly stipend (includes a small housing/materials allowance)",
+      "24/7 access to a 200 sq ft studio",
+      "Optional show in the annual In Residence exhibition"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Residency",
+      "Exhibition"
+    ],
+    "prize_value": 1000,
+    "currency": "USD",
+    "apply_url": "https://crafthouston.org/artist-residency/apply-to-program/",
+    "image_url": "https://crafthouston.org/wp-content/uploads/2024/02/Craft-Garden-HCCC-1-copy-1024x576.webp",
+    "source": "https://crafthouston.org/artist-residency/apply-to-program/",
+    "added": "2026-12-08"
+  },
+  {
+    "id": "oberhausen-international-short-film-festival-call-for-entries-2027",
+    "title": "73rd International Short Film Festival Oberhausen: Call for Entries 2027",
+    "organiser": "Internationale Kurzfilmtage Oberhausen",
+    "type": "Prize",
+    "disciplines": [
+      "Film & video"
+    ],
+    "format": "In person",
+    "timezone": "Europe/Berlin",
+    "city": "Oberhausen",
+    "country": "Germany",
+    "region": "Europe",
+    "venue": "Oberhausen (festival 27 April to 2 May 2027)",
+    "lat": 51.4696,
+    "lng": 6.8514,
+    "deadline": "2027-01-18",
+    "start_date": "2027-04-27",
+    "end_date": "2027-05-02",
+    "eligibility": "Short films up to 35 minutes made after 1 January 2026 for the International, German, NRW and Children's and Youth competitions (music videos for the MuVi Prize close 22 Feb 2027)",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "currency": "EUR",
+    "fee_details": "The first five submissions per person are free; from the sixth, a EUR 20 handling fee per film",
+    "selected_fee": "Unknown",
+    "selected_fee_details": "Screening formats accepted: 35 mm, 16 mm, Super 8 and DCP; costs for selected filmmakers are not stated on the call page",
+    "prizes": [
+      "Almost EUR 45,000 in prize money across the five competitions"
+    ],
+    "prize_kinds": [
+      "Cash"
+    ],
+    "apply_url": "https://www.kurzfilmtage.de/de/festival/einreichung/",
+    "image_url": "https://www.kurzfilmtage.de/fileadmin/_processed_/5/b/csm_20190501Kurzfilmtage_Daniel_Gasenzer_20190501Kurzfilmtage_DSC_0407ikf_4ad2f1c14c.jpg",
+    "source": "https://www.kurzfilmtage.de/de/presse/detail/call-for-entries-73-kurzfilmtage/",
+    "added": "2026-12-08"
   }
 ]
