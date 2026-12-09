@@ -6174,5 +6174,162 @@
     "image_url": "https://www.kurzfilmtage.de/fileadmin/_processed_/5/b/csm_20190501Kurzfilmtage_Daniel_Gasenzer_20190501Kurzfilmtage_DSC_0407ikf_4ad2f1c14c.jpg",
     "source": "https://www.kurzfilmtage.de/de/presse/detail/call-for-entries-73-kurzfilmtage/",
     "added": "2026-12-08"
+  },
+  {
+    "id": "telstra-natsiaa-2027",
+    "title": "Telstra National Aboriginal & Torres Strait Islander Art Awards (NATSIAA) 2027",
+    "organiser": "Museum and Art Gallery of the Northern Territory (MAGNT)",
+    "type": "Prize",
+    "disciplines": [
+      "Painting",
+      "Drawing",
+      "Sculpture",
+      "Film & video",
+      "Mixed media",
+      "Digital art",
+      "Craft"
+    ],
+    "format": "Online",
+    "timezone": "Australia/Darwin",
+    "city": "",
+    "country": "Australia",
+    "region": "Oceania",
+    "deadline": "2027-02-22",
+    "eligibility": "Aboriginal and Torres Strait Islander artists from across Australia",
+    "open_to": "Restricted",
+    "open_to_where": "Australia only",
+    "open_to_who": "Aboriginal and Torres Strait Islander artists",
+    "entry_fee": "Free",
+    "fee_details": "No entry fee: MAGNT's director describes artists entering 'for free' (NIT, 17 Nov 2026); the entry guidelines list no fee",
+    "selected_fee": "None",
+    "selected_fee_details": "No fee to exhibit. Finalists organise and pay for delivery, insurance and packing of their work to MAGNT (MAGNT can support independent artists with some freight costs)",
+    "prizes": [
+      "A$100,000 Telstra Art Award",
+      "Six A$15,000 category awards (Bark Painting, General Painting, Work on Paper, Wandjuk Marika Memorial 3D, Multimedia, Emerging Artist)",
+      "People's Choice award (non-cash)"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Exhibition"
+    ],
+    "prize_value": 100000,
+    "currency": "AUD",
+    "apply_url": "https://www.natsiaa.com.au/enter",
+    "image_url": "https://static.wixstatic.com/media/c2bb08_d27c8751cfe24c74b2443d57844142e9~mv2.jpg/v1/fill/w_1113,h_943,al_c/c2bb08_d27c8751cfe24c74b2443d57844142e9~mv2.jpg",
+    "source": "https://www.natsiaa.com.au/enter",
+    "added": "2026-12-09"
+  },
+  {
+    "id": "transforming-trash-artist-in-residence-2027",
+    "title": "Transforming Trash Artist-in-Residence 2027 (Rochester, Minnesota)",
+    "organiser": "Transforming Trash with Olmsted County Environmental Resources",
+    "type": "Residency",
+    "disciplines": [
+      "Any medium",
+      "Sculpture",
+      "Mixed media"
+    ],
+    "format": "In person",
+    "timezone": "America/Chicago",
+    "city": "Rochester",
+    "country": "United States",
+    "region": "North America",
+    "venue": "Rochester, Minnesota (Olmsted County Recycling Center and partner studios)",
+    "lat": 44.0121,
+    "lng": -92.4802,
+    "deadline": "2026-12-31",
+    "start_date": "2027-05-01",
+    "end_date": "2027-09-30",
+    "eligibility": "Artists making original work from at least 90% reclaimed materials from Olmsted County waste streams; two artists chosen for one-month full-time residencies between May and September 2027",
+    "open_to": "Worldwide",
+    "entry_fee": "Unknown",
+    "fee_details": "Neither the official page nor the application PDF mentions an application fee; the form itself needs a Google login, so it could not be checked",
+    "selected_fee": "None",
+    "selected_fee_details": "Funded: US$2,500 stipend, up to US$500 materials, four weeks of lodging and studio. Artist must leave one piece with the programme for a year",
+    "prizes": [
+      "US$2,500 stipend",
+      "Up to US$500 materials funding",
+      "Four weeks' lodging and studio space"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Residency"
+    ],
+    "prize_value": 2500,
+    "currency": "USD",
+    "apply_url": "https://www.transformingtrash.org/residency",
+    "image_url": "https://images.squarespace-cdn.com/content/v1/68f9146108f16f4fe1eb4333/6f3b1d7d-17e1-4066-9dae-e9c6dd7490de/Artist+in+Residence+Header.png",
+    "source": "https://www.transformingtrash.org/residency",
+    "added": "2026-12-09"
+  },
+  {
+    "id": "ian-potter-emerging-artist-grants-round-1-2027",
+    "title": "Ian Potter Cultural Trust Emerging Artist Grants, Round 1 2027",
+    "organiser": "The Ian Potter Cultural Trust",
+    "type": "Grant",
+    "disciplines": [
+      "Any medium",
+      "Music",
+      "Performance",
+      "Writing",
+      "Film & video"
+    ],
+    "format": "Online",
+    "timezone": "Australia/Melbourne",
+    "city": "",
+    "country": "Australia",
+    "region": "Oceania",
+    "deadline": "2027-01-19",
+    "eligibility": "Australian citizens or permanent residents, 18+, emerging or early-career artists (generally within 10 years of first formal arts qualification) in any art form; for professional development such as residencies, mentorships and masterclasses, mainly overseas",
+    "open_to": "Restricted",
+    "open_to_where": "Australia only",
+    "entry_fee": "Unknown",
+    "fee_details": "The official page does not mention an application fee (apply via an online GivingData account)",
+    "selected_fee": "None",
+    "selected_fee_details": "Grant recipients must make a reasonable personal financial contribution to their own project",
+    "prizes": [
+      "Grants of up to A$15,000"
+    ],
+    "prize_kinds": [
+      "Cash"
+    ],
+    "prize_value": 15000,
+    "currency": "AUD",
+    "apply_url": "https://ipct.givingdata.com/portal/campaign/IPCT2027Round1Application",
+    "image_url": "https://ipct.sfo2.cdn.digitaloceanspaces.com/public/Grantees/Please-Leave-Publicity__ResizedImageWzEyMDAsODAwXQ.jpg",
+    "source": "https://www.ianpotterculturaltrust.org.au/opportunities/emerging-artist-grants/how-to-apply",
+    "added": "2026-12-09"
+  },
+  {
+    "id": "lord-family-foundation-short-documentary-grant-2027",
+    "title": "Lord Family Foundation Short Documentary Grant 2027",
+    "organiser": "The Lord Family Foundation / From the Heart Productions",
+    "type": "Grant",
+    "disciplines": [
+      "Film & video"
+    ],
+    "format": "Online",
+    "timezone": "America/Los_Angeles",
+    "city": "",
+    "country": "United States",
+    "region": "North America",
+    "deadline": "2027-02-28",
+    "eligibility": "Emerging documentary filmmakers (not established feature documentary directors); original short documentary of 40 minutes or less, principal photography not yet begun; no age limit",
+    "entry_fee": "Paid",
+    "fee_amount": 28,
+    "currency": "USD",
+    "fee_details": "US$28 application fee (card or cheque)",
+    "selected_fee": "None",
+    "prizes": [
+      "US$10,000 grant for one filmmaker, plus resources and mentorship"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Mentoring"
+    ],
+    "prize_value": 10000,
+    "apply_url": "https://form.jotform.com/263266212862053",
+    "source": "https://form.jotform.com/263266212862053",
+    "added": "2026-12-09"
   }
 ]
