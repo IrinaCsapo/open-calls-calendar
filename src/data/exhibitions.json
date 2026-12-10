@@ -1415,7 +1415,7 @@
     "venue": "Gasworks, 155 Vauxhall Street",
     "lat": 51.4856,
     "lng": -0.1226,
-    "start_date": "2026-10-01",
+    "start_date": "2026-07-15",
     "end_date": "2026-12-13",
     "eligibility": "A Gasworks-commissioned solo show of paintings, ceramics and video exploring representations of Mexico and its historic and contemporary violence.",
     "entry_fee": "Free",
@@ -1945,5 +1945,39 @@
     "fee_details": "Adult A$45 (A$47 peak); concession A$42; youth 12-17 A$15; under 12 free",
     "apply_url": "https://www.artgallery.nsw.gov.au/whats-on/exhibitions/takashi-murakami",
     "source": "https://www.artgallery.nsw.gov.au/whats-on/exhibitions/takashi-murakami"
+  },
+  {
+    "type": "Exhibition",
+    "format": "In person",
+    "selected_fee": "None",
+    "prizes": [],
+    "prize_kinds": [],
+    "added": "2026-12-10",
+    "id": "ana-mendieta-tate-modern",
+    "title": "Ana Mendieta",
+    "organiser": "Tate Modern",
+    "disciplines": [
+      "Performance",
+      "Photography",
+      "Film & video",
+      "Sculpture"
+    ],
+    "timezone": "Europe/London",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "UK",
+    "venue": "Tate Modern",
+    "lat": 51.5076,
+    "lng": -0.0994,
+    "start_date": "2026-07-15",
+    "end_date": "2027-01-17",
+    "eligibility": "The first in-depth UK show in over ten years of Cuban-born American artist Ana Mendieta, with her Silueta Series, remastered films, early paintings and late sculptural pieces.",
+    "entry_fee": "Paid",
+    "fee_amount": 18,
+    "currency": "GBP",
+    "fee_details": "Standard ticket £18 (£17 concessions; free for Tate Members); Tate Modern itself is free to enter",
+    "apply_url": "https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta",
+    "source": "https://www.tate.org.uk/whats-on/tate-modern/ana-mendieta",
+    "image_url": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Ana_Mendieta_lead_img.width-600.jpg"
   }
 ]

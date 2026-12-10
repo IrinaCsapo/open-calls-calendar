@@ -6331,5 +6331,118 @@
     "apply_url": "https://form.jotform.com/263266212862053",
     "source": "https://form.jotform.com/263266212862053",
     "added": "2026-12-09"
+  },
+  {
+    "type": "Residency",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "In person",
+    "timezone": "Europe/London",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "UK",
+    "venue": "Delfina Foundation",
+    "lat": 51.4964,
+    "lng": -0.1379,
+    "entry_fee": "Free",
+    "fee_details": "No application fee mentioned in the guidance notes; online application form has no payment step",
+    "selected_fee": "None",
+    "prize_kinds": [
+      "Residency"
+    ],
+    "added": "2026-12-10",
+    "organiser": "Delfina Foundation",
+    "open_to": "Restricted",
+    "id": "delfina-lithuania-collecting-as-practice-residency-2027",
+    "title": "Delfina Foundation x Lithuanian Culture Institute Residency (Collecting as Practice)",
+    "deadline": "2027-01-04",
+    "start_date": "2027-03-29",
+    "end_date": "2027-06-18",
+    "open_to_where": "Lithuania only",
+    "eligibility": "Artists living and working in Lithuania, or Lithuanian citizens living abroad, active in the Lithuanian art scene for 3+ years; practice exploring collecting, preservation and archiving",
+    "selected_fee_details": "Fully funded: return economy flight, UK airport transfers, visa fee reimbursement, £40/day per diem, £1,000 materials and research budget, travel pass, accommodation",
+    "prizes": [
+      "Fully funded 12-week London residency (spring 2027) with £40/day per diem and £1,000 materials budget"
+    ],
+    "apply_url": "https://www.delfinafoundation.com/open-calls/current/open-call-delfina-foundation-x-lithuanian-culture-institute/",
+    "image_url": "https://www.delfinafoundation.com/wp-content/uploads/media/Lithuania-Open-Call-Website.jpg",
+    "source": "https://www.delfinafoundation.com/open-calls/current/open-call-delfina-foundation-x-lithuanian-culture-institute/"
+  },
+  {
+    "type": "Residency",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "In person",
+    "timezone": "Europe/London",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "UK",
+    "venue": "Delfina Foundation",
+    "lat": 51.4964,
+    "lng": -0.1379,
+    "entry_fee": "Free",
+    "fee_details": "No application fee mentioned in the guidance notes; online application form has no payment step",
+    "selected_fee": "None",
+    "prize_kinds": [
+      "Residency"
+    ],
+    "added": "2026-12-10",
+    "organiser": "Delfina Foundation",
+    "open_to": "Restricted",
+    "id": "delfina-el-espacio-23-latin-america-caribbean-residency-2027",
+    "title": "Delfina Foundation x El Espacio 23 Residency for Latin American & Caribbean Artists (2027–28)",
+    "deadline": "2027-02-12",
+    "start_date": "2027-09-27",
+    "end_date": "2028-03-01",
+    "open_to_where": "Latin America & Caribbean (and US diaspora) only",
+    "eligibility": "Artists based in Latin America and the Caribbean or related diasporic communities in the US; not open to residents of Chile, Peru, Ecuador, Brazil, Bolivia and Argentina",
+    "selected_fee_details": "Fully funded: return economy flight, UK airport transfers, visa fee reimbursement, £40/day living allowance, £800 materials budget, travel pass, accommodation",
+    "prizes": [
+      "Two fully funded 8-week London residencies (Sep–Nov 2027 and Jan–Mar 2028) with £40/day living allowance and £800 materials budget"
+    ],
+    "apply_url": "https://www.delfinafoundation.com/open-calls/current/open-call-for-artists-living-in-latin-america-the-caribbean-and-related-diasporic-communities-11/",
+    "image_url": "https://www.delfinafoundation.com/wp-content/uploads/media/Perez-Open-Call-Website.jpg",
+    "source": "https://www.delfinafoundation.com/open-calls/current/open-call-for-artists-living-in-latin-america-the-caribbean-and-related-diasporic-communities-11/"
+  },
+  {
+    "type": "Residency",
+    "disciplines": [
+      "Digital art",
+      "Film & video",
+      "Sound"
+    ],
+    "format": "In person",
+    "timezone": "Europe/London",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "UK",
+    "venue": "Delfina Foundation",
+    "lat": 51.4964,
+    "lng": -0.1379,
+    "entry_fee": "Free",
+    "fee_details": "No application fee mentioned in the guidance notes; online application form has no payment step",
+    "selected_fee": "None",
+    "prize_kinds": [
+      "Residency"
+    ],
+    "added": "2026-12-10",
+    "organiser": "Delfina Foundation",
+    "open_to": "Restricted",
+    "id": "delfina-new-media-artists-us-canada-residency-2028",
+    "title": "Delfina Foundation Residency for New Media Artists in the US and Canada (2028)",
+    "deadline": "2027-02-18",
+    "start_date": "2028-01-06",
+    "end_date": "2028-03-29",
+    "open_to_where": "USA and Canada only",
+    "eligibility": "Artists based in the United States and Canada whose practice centres on new media (digital technologies, internet, software, interactive systems, video, audio)",
+    "selected_fee_details": "Fully funded: return economy flight, UK airport transfers, visa fee reimbursement, £40/day living allowance, £1,200 materials allowance, travel card, accommodation",
+    "prizes": [
+      "Fully funded 12-week London residency (winter 2028) with £40/day living allowance and £1,200 materials allowance"
+    ],
+    "apply_url": "https://www.delfinafoundation.com/open-calls/current/open-call-for-new-media-artists-in-the-united-states-and-canada/",
+    "image_url": "https://www.delfinafoundation.com/wp-content/uploads/media/Copy-of-North-America-Open-Call-Website.jpg",
+    "source": "https://www.delfinafoundation.com/open-calls/current/open-call-for-new-media-artists-in-the-united-states-and-canada/"
   }
 ]
