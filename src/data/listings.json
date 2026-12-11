@@ -6444,5 +6444,114 @@
     "apply_url": "https://www.delfinafoundation.com/open-calls/current/open-call-for-new-media-artists-in-the-united-states-and-canada/",
     "image_url": "https://www.delfinafoundation.com/wp-content/uploads/media/Copy-of-North-America-Open-Call-Website.jpg",
     "source": "https://www.delfinafoundation.com/open-calls/current/open-call-for-new-media-artists-in-the-united-states-and-canada/"
+  },
+  {
+    "id": "ox-bow-summer-fellowship-2027",
+    "title": "Ox-Bow Summer Fellowship 2027",
+    "organiser": "Ox-Bow School of Art and Artists' Residency",
+    "type": "Fellowship",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "In person",
+    "timezone": "America/Detroit",
+    "city": "Saugatuck",
+    "country": "United States",
+    "region": "North America",
+    "venue": "Ox-Bow campus",
+    "lat": 42.6553,
+    "lng": -86.2095,
+    "deadline": "2027-01-03",
+    "start_date": "2027-06-03",
+    "end_date": "2027-08-28",
+    "eligibility": "Senior BFA students, MFA students, postgraduates and artists with comparable professional experience; no degree or enrolment required",
+    "entry_fee": "Unknown",
+    "fee_details": "No application fee stated on the fellowship page or FAQ; the Submittable form was not checked for a payment step",
+    "selected_fee": "None",
+    "selected_fee_details": "Described as fully funded: room and board, studio, $300 weekly stipend and travel stipend. Fellows contribute time to kitchen, grounds and administrative tasks",
+    "prizes": [
+      "12-week fully funded summer fellowship: studio, room and board, $300 weekly stipend, travel stipend, week-long professional practice intensive, exhibition opportunities in the following year"
+    ],
+    "prize_kinds": [
+      "Residency",
+      "Exhibition",
+      "Cash"
+    ],
+    "apply_url": "https://ox-bow.submittable.com/submit/365231/ox-bow-2027-summer-fellowship",
+    "image_url": "https://images.squarespace-cdn.com/content/v1/54889e73e4b0a2c1f9891289/1789155895551-6JJ02I07HRICBWVQ9WDD/SUM25_Fellows+Group+Photo_websize_001_Nolan-Zunk.jpg",
+    "source": "https://www.ox-bow.org/fellowship-program",
+    "added": "2026-12-11"
+  },
+  {
+    "id": "kucku-residence-loviisa-2027-2028",
+    "title": "Kucku Residence Open Call 2027–2028 (Kucku Sapiens)",
+    "organiser": "Kucku (Stödföreningen för Lovisa konst / Loviisa Contemporary)",
+    "type": "Residency",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "In person",
+    "timezone": "Europe/Helsinki",
+    "city": "Loviisa",
+    "country": "Finland",
+    "region": "Europe",
+    "venue": "Kucku House",
+    "lat": 60.4566,
+    "lng": 26.227,
+    "deadline": "2027-01-11",
+    "start_date": "2027-03-01",
+    "end_date": "2028-09-30",
+    "eligibility": "Artists of all disciplines from Finland and abroad; fluent English expected; residency of 1–3 months; building not wheelchair accessible",
+    "open_to": "Worldwide",
+    "entry_fee": "Unknown",
+    "fee_details": "No application fee mentioned on the call page; apply via online form with CV and portfolio",
+    "selected_fee": "None",
+    "selected_fee_details": "Accommodation free. Residency gives €800/month artist fee, €200 materials budget and up to €400 travel per person. Artists take part in production tasks and local workshops",
+    "prizes": [
+      "€800 per month artist fee, €200 materials budget, up to €400 travel, free accommodation (1–3 months)"
+    ],
+    "prize_kinds": [
+      "Residency",
+      "Cash"
+    ],
+    "apply_url": "https://kucku.fi/english/kucku-residence-open-call-2027-2028/",
+    "image_url": "https://kucku.fi/wp-content/uploads/2026/11/kucku26.11.26.jpg",
+    "source": "https://kucku.fi/english/kucku-residence-open-call-2027-2028/",
+    "added": "2026-12-11"
+  },
+  {
+    "id": "artists-and-mothers-grant-2027",
+    "title": "Artists & Mothers Grant 2027",
+    "organiser": "Artists & Mothers",
+    "type": "Grant",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "In person",
+    "timezone": "America/New_York",
+    "city": "New York",
+    "country": "United States",
+    "region": "North America",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "deadline": "2027-01-04",
+    "eligibility": "Contemporary artists living in the five boroughs of NYC, US citizens or permanent residents, with 5+ years of professional practice, an exhibition history and a child aged 3 or under as of 31 Dec 2027",
+    "open_to": "Restricted",
+    "open_to_where": "New York City only",
+    "open_to_who": "Artist mothers with a child under 3",
+    "entry_fee": "Unknown",
+    "fee_details": "Grant page lists no application fee; not confirmed on the application form",
+    "selected_fee": "None",
+    "prizes": [
+      "$25,000 to subsidise a year of childcare with the provider of the artist's choice"
+    ],
+    "prize_kinds": [
+      "Cash"
+    ],
+    "prize_value": 25000,
+    "currency": "USD",
+    "apply_url": "https://www.artistsandmothers.org/grant",
+    "source": "https://www.artistsandmothers.org/grant",
+    "added": "2026-12-11"
   }
 ]
