@@ -6693,7 +6693,6 @@
     "fee_details": "¥5,000 per work until 17 January 2027, then ¥7,000 until 31 January (deadlines 23:59 GMT). Optional extras: written jury feedback ¥5,000, lyric competition entry ¥2,000. Card or PayPal only",
     "selected_fee": "None",
     "selected_fee_details": "No fee to receive an award and no commission",
-    "commercial": true,
     "prizes": [
       "Grand Prize: ¥100,000 and a certificate (shared if two works win)",
       "About 35 Special Prizes, certificate only",

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { useDocumentTitle } from '../lib/useDocumentTitle';
-import { SUBMIT_FORM_URL, TALLY_FORM_ID } from '../lib/site';
+import { CONTACT_EMAIL, SUBMIT_FORM_URL, TALLY_FORM_ID } from '../lib/site';
 import { wash } from '../components/ListingCard';
 import { IconCheck, IconWarn } from '../components/Icons';
 import bird from '../assets/magpie-bird.png';
@@ -54,6 +54,8 @@ export function SubmitPage() {
         <h1>Send us an open call</h1>
         <p className="about-lede">Know an open call, prize, residency, grant or event for artists that we're missing? Organisers
           and artists are both welcome. We check every submission on the organiser's own page before it goes live.</p>
+        <p className="about-lede">Please allow up to 48 hours for your listing to appear. If it's urgent, say so in the
+          form, or email <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
       </header>
 
       <ul className="submit__rules">
@@ -79,7 +81,7 @@ export function SubmitPage() {
         <div ref={thanks} className="submit-thanks" tabIndex={-1} role="status" style={{ background: wash('submit-thanks', true) }}>
           <img src={bird} alt="" width="160" height="160" />
           <h2>Thank you, the magpie has it!</h2>
-          <p>We'll check the details and fees on the organiser's page and add it, usually within a day or two. If you left
+          <p>We'll check the details and fees on the organiser's page and add it within 48 hours. If you left
             your email, we'll tell you when it's live.</p>
           <p className="about-cta__actions">
             <a className="button" href="/">Browse calls</a>
