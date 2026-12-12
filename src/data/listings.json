@@ -6670,5 +6670,42 @@
     "image_url": "https://contactphoto.com/@media/d2cb6387-0b9c-43e8-a954-e7a7dc420e4e.jpg?width=960",
     "source": "https://contactphoto.com/festival/open-exhibitions",
     "added": "2026-12-12"
+  },
+  {
+    "id": "isac-popular-media-music-composition-competition-2027",
+    "title": "7th ISAC International Popular & Media Music Composition Competition",
+    "organiser": "Ise-Shima Art Company",
+    "type": "Prize",
+    "disciplines": [
+      "Music"
+    ],
+    "format": "Online",
+    "timezone": "Europe/London",
+    "city": "",
+    "country": "Japan",
+    "region": "Global",
+    "deadline": "2027-01-31",
+    "eligibility": "Composers of any age and nationality. Songs, jazz, electronic, instrumental, film and game music. One composer per work (others can write lyrics, perform or produce). Send a link to an audio or video recording; a score is optional",
+    "open_to": "Worldwide",
+    "entry_fee": "Paid",
+    "fee_amount": 5000,
+    "currency": "JPY",
+    "fee_details": "¥5,000 per work until 17 January 2027, then ¥7,000 until 31 January (deadlines 23:59 GMT). Optional extras: written jury feedback ¥5,000, lyric competition entry ¥2,000. Card or PayPal only",
+    "selected_fee": "None",
+    "selected_fee_details": "No fee to receive an award and no commission",
+    "commercial": true,
+    "prizes": [
+      "Grand Prize: ¥100,000 and a certificate (shared if two works win)",
+      "About 35 Special Prizes, certificate only",
+      "Winners featured on the organiser's website and social media. Results 28 February 2027"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Other"
+    ],
+    "apply_url": "https://en.iseshimaart.com/popular-music-composition-competition",
+    "image_url": "https://static.wixstatic.com/media/06233c_64fcdc5f9a704156abf95279904977d7%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/06233c_64fcdc5f9a704156abf95279904977d7%7Emv2.jpg",
+    "source": "https://en.iseshimaart.com/popular-music-composition-competition",
+    "added": "2026-12-12"
   }
 ]
