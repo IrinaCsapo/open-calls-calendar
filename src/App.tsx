@@ -18,7 +18,7 @@ import { findListing, isEvent, isExhibition } from './lib/listings';
 import { CollectionPage, CollectionsHubPage } from './pages/CollectionPage';
 import { findCollection } from './lib/collections';
 import { useHashRoute, useLinkInterceptor } from './lib/useHashRoute';
-import { SITE_NAME, SUPPORT_URL } from './lib/site';
+import { LINKEDIN_PAGE, SITE_NAME, SUPPORT_URL } from './lib/site';
 import { TodayBar } from './components/TodayBar';
 
 import { MagpieLogo } from './components/MagpieLogo';
@@ -124,6 +124,7 @@ export function App() {
           <a href="/start">Tell us what you make</a>
           <a href="/privacy">Privacy</a>
         </nav>
+        <p className="site-footer__follow">New calls every morning: <a href={LINKEDIN_PAGE} target="_blank" rel="noopener noreferrer">follow Magpie on LinkedIn</a>{' · '}<a href={SUPPORT_URL} target="_blank" rel="noopener noreferrer">☕ Buy me a coffee</a></p>
         <p>Fees and dates come from organisers' pages and can change. Always check before you pay.</p>
         <p className="site-footer__credit">
           Project created by <a href="https://irinacsapo.co.uk" target="_blank" rel="noopener noreferrer">designer</a> and{' '}
