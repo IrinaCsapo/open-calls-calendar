@@ -6553,5 +6553,122 @@
     "apply_url": "https://www.artistsandmothers.org/grant",
     "source": "https://www.artistsandmothers.org/grant",
     "added": "2026-12-11"
+  },
+  {
+    "id": "artists-of-tomorrow-award-2026-kosovo",
+    "title": "Artists of Tomorrow Award 2026: Ecologies of the Commons",
+    "organiser": "Shtatëmbëdhjetë (17) with Residency Unlimited",
+    "type": "Prize",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "In person",
+    "timezone": "Europe/Belgrade",
+    "city": "Prishtina",
+    "country": "Kosovo",
+    "region": "Europe",
+    "venue": "Rezidenca 17",
+    "lat": 42.6629,
+    "lng": 21.1655,
+    "deadline": "2027-01-18",
+    "start_date": "2027-10-01",
+    "end_date": "2027-11-30",
+    "eligibility": "Individual visual artists up to age 40 who have been active in Kosovo's art scene for at least three years, with an established practice and prior presentations",
+    "open_to": "Restricted",
+    "open_to_where": "Kosovo art scene only",
+    "open_to_who": "Under 40",
+    "entry_fee": "Free",
+    "fee_details": "No application fee mentioned on the official call page; apply by online form in English (portfolio of 3–5 projects, CV, new project proposal)",
+    "selected_fee": "None",
+    "selected_fee_details": "Winner's New York residency covers flights, visa, accommodation and a $1,600 monthly stipend; applicants need a passport valid to Dec 2028",
+    "prizes": [
+      "Winner: two-month residency at Residency Unlimited, New York (Oct–Nov 2027) with flights, visa, accommodation and $1,600 monthly stipend",
+      "Three finalists: €600 gross artist fee, production support, mentoring and studio access for a group exhibition in Prishtina"
+    ],
+    "prize_kinds": [
+      "Residency",
+      "Cash",
+      "Exhibition",
+      "Mentoring"
+    ],
+    "prize_value": 600,
+    "currency": "EUR",
+    "apply_url": "https://foundation17.org/artists-of-tomorrow-award-2026/",
+    "image_url": "https://foundation17.org/wp-content/uploads/2026/11/FB-Cover.jpg",
+    "source": "https://foundation17.org/artists-of-tomorrow-award-2026/",
+    "added": "2026-12-12"
+  },
+  {
+    "id": "upv-residencia-artistica-biomateriales-2027",
+    "title": "Residencia Artística 2027: Biomaterials and Tissue Engineering (UPV)",
+    "organiser": "Universitat Politècnica de València, Institute of Biomaterials and Tissue Engineering (IBIT)",
+    "type": "Residency",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "In person",
+    "timezone": "Europe/Madrid",
+    "city": "Valencia",
+    "country": "Spain",
+    "region": "Europe",
+    "venue": "Universitat Politècnica de València",
+    "lat": 39.4811,
+    "lng": -0.3411,
+    "deadline": "2027-01-14",
+    "eligibility": "Artists proposing an original interdisciplinary project linked to the research lines of UPV's Institute of Biomaterials and Tissue Engineering; art, science, technology and society",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "fee_details": "No application fee mentioned on the call page. Submit a 1-minute video, project report (max 6 pages), CV, portfolio and signed registration form",
+    "selected_fee": "None",
+    "selected_fee_details": "Funded: €3,000 for the artist plus up to €11,000 for production, travel and subsistence. Residency dates not stated on the call page",
+    "prizes": [
+      "€3,000 for the artist",
+      "Up to €11,000 for production, travel and living costs"
+    ],
+    "prize_kinds": [
+      "Residency",
+      "Cash"
+    ],
+    "prize_value": 3000,
+    "currency": "EUR",
+    "apply_url": "https://www.upv.es/entidades/acu/residencia-artistica-2027/",
+    "image_url": "https://www.upv.es/entidades/acu/wp-content/uploads/2026/12/Convocatoria_Residencia_Artistica_2027Banner-web-1-1024x320.jpg",
+    "source": "https://www.upv.es/entidades/acu/2026/12/09/convocatoria-residencia-artistica-2027-upv-biomateriales-e-ingenieria-tisular/",
+    "added": "2026-12-12"
+  },
+  {
+    "id": "contact-photography-festival-open-call-exhibitions-2027",
+    "title": "CONTACT Photography Festival: Open Call Exhibitions 2027",
+    "organiser": "CONTACT Photography Festival",
+    "type": "Open call",
+    "disciplines": [
+      "Photography"
+    ],
+    "format": "In person",
+    "timezone": "America/Toronto",
+    "city": "Toronto",
+    "country": "Canada",
+    "region": "North America",
+    "lat": 43.6532,
+    "lng": -79.3832,
+    "deadline": "2027-01-18",
+    "start_date": "2027-05-01",
+    "end_date": "2027-05-31",
+    "eligibility": "Lens-based artists or collectives at any career level; you must already have a confirmed public venue in the Greater Toronto Area; exhibition dates must fall in May 2027",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "fee_details": "Registration is free. Non-juried: every fully organised exhibition registered by the deadline joins the Festival",
+    "selected_fee": "None",
+    "selected_fee_details": "No fee to CONTACT, but artists are responsible for finding a venue and for all production and presentation costs of their exhibition",
+    "prizes": [
+      "Inclusion of your exhibition in the 31st CONTACT Festival (May 2027)"
+    ],
+    "prize_kinds": [
+      "Exhibition"
+    ],
+    "apply_url": "https://contactphoto.com/festival/open-exhibitions",
+    "image_url": "https://contactphoto.com/@media/d2cb6387-0b9c-43e8-a954-e7a7dc420e4e.jpg?width=960",
+    "source": "https://contactphoto.com/festival/open-exhibitions",
+    "added": "2026-12-12"
   }
 ]
