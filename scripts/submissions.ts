@@ -72,8 +72,15 @@ export function thankYou(s: Submission, l: Listing) {
       <p style="margin:4px 0 18px">${button(listingUrl(l.id), 'See it on Magpie')}</p>
       ${l.commercial ? p('Because selected artists pay a fee, it’s listed in our Commercial opportunities section, with the fee shown on the listing so artists know the cost up front.') : ''}
       ${p(l.commercial ? 'If anything needs changing, just reply to this email.' : 'If anything needs changing, just reply to this email. New calls also go out in our Monday email to subscribers.')}
-      ${p('I’d love to hear how you’re finding Magpie, and any feedback you have. We’ve only just launched, so it really helps. And you’re always welcome to send future calls and events through <a href="https://magpie.cool/submit" style="color:#1f3456;font-weight:700">magpie.cool/submit</a>.')}
-      ${p('Warm wishes,<br>Irina<br><span style="color:' + MUTED + '">Magpie · magpie.cool</span>')}
+      ${h2('Could you tell me how it went?')}
+      ${p('Magpie has only just launched, and feedback from organisers like you shapes what I build next. Just hit reply, even a line or two helps:')}
+      <ul style="margin:0 0 16px;padding-left:20px;font:400 16px/1.6 'Inter',Helvetica,Arial,sans-serif;color:#1f3456">
+        <li>How did you find submitting your call?</li>
+        <li>Was anything unclear or fiddly, on the form or the site?</li>
+        <li>Is there anything you’d change or add to make Magpie even better?</li>
+      </ul>
+      ${p('And you’re always welcome to send future calls and events through <a href="https://magpie.cool/submit" style="color:#1f3456;font-weight:700">magpie.cool/submit</a>.')}
+      ${p('Warm wishes,<br>Irina<br><span style="color:' + MUTED + '">Magpie Open Calls · magpie.cool</span>')}
     </td></tr>`,
     FOOTER('You’re getting this because you submitted a call on magpie.cool. It’s a one-off.'),
   );
