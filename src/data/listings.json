@@ -6706,5 +6706,115 @@
     "image_url": "https://static.wixstatic.com/media/06233c_64fcdc5f9a704156abf95279904977d7%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/06233c_64fcdc5f9a704156abf95279904977d7%7Emv2.jpg",
     "source": "https://en.iseshimaart.com/popular-music-composition-competition",
     "added": "2026-12-12"
+  },
+  {
+    "id": "prince-claus-seed-awards-2027",
+    "title": "Prince Claus Seed Awards 2027",
+    "organiser": "Prince Claus Fund",
+    "type": "Grant",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "Online",
+    "timezone": "Europe/Amsterdam",
+    "city": "",
+    "country": "Netherlands",
+    "region": "Global",
+    "deadline": "2027-01-11",
+    "eligibility": "Emerging artists and cultural practitioners in their first 1 to 5 years of professional practice, with little institutional recognition, working on socially or politically relevant issues; must be from, live and work in an eligible country in Africa, Asia, Latin America, the Caribbean, the Middle East or Eastern Europe (OECD DAC list). Closes earlier if 2,000 applications are reached",
+    "open_to": "Restricted",
+    "open_to_where": "Eligible countries in Africa, Asia, Latin America, Caribbean, Middle East and Eastern Europe only",
+    "entry_fee": "Free",
+    "fee_details": "No application fee mentioned on the call page",
+    "selected_fee": "None",
+    "selected_fee_details": "Trust-based grant; no fees to receive it",
+    "prizes": [
+      "€5,000 trust-based grant (about 100 awards)"
+    ],
+    "prize_kinds": [
+      "Cash"
+    ],
+    "prize_value": 5000,
+    "currency": "EUR",
+    "apply_url": "https://princeclausfund.nl/awards-and-programmes/seed-award/2027-call-for-applications",
+    "image_url": "https://princeclausfund.nl/img/containers/assets/plano_02_temblor_final_.00_10_08_17.still002.jpg/bad737ca9f9a83259b67691c34be6a29/plano_02_temblor_final_.00_10_08_17.still002.jpg",
+    "source": "https://princeclausfund.nl/awards-and-programmes/seed-award/2027-call-for-applications",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "maja-arte-contemporanea-photography-residency-todi-2027",
+    "title": "Maja Arte Contemporanea Photography Residency for Women Artists 2027",
+    "organiser": "Maja Arte Contemporanea",
+    "type": "Residency",
+    "disciplines": [
+      "Photography"
+    ],
+    "format": "In person",
+    "timezone": "Europe/Rome",
+    "city": "Todi",
+    "country": "Italy",
+    "region": "Europe",
+    "venue": "Rural estate near Todi (Perugia)",
+    "lat": 42.78,
+    "lng": 12.407,
+    "deadline": "2026-12-31",
+    "start_date": "2027-05-01",
+    "end_date": "2027-05-31",
+    "eligibility": "Women artists born on or after 1 January 1988 whose practice centres on photography. Needs an Italian driving licence and a car for the whole stay; working language Italian, English or French. Non-EU citizens arrange their own visa",
+    "open_to": "Worldwide",
+    "open_to_who": "Women born 1988 or later",
+    "entry_fee": "Free",
+    "fee_details": "No application fee stated on the call page",
+    "selected_fee": "None",
+    "selected_fee_details": "Self-contained flat provided. Artist covers own food, travel, car and any visa costs",
+    "prizes": [
+      "One-month residency in May 2027 with a furnished flat and €1,000 paid at the start towards expenses"
+    ],
+    "prize_kinds": [
+      "Residency",
+      "Cash"
+    ],
+    "prize_value": 1000,
+    "currency": "EUR",
+    "apply_url": "https://www.majartecontemporanea.com/en/artists-residency-2027/",
+    "image_url": "https://www.majartecontemporanea.com/content/uploads/2024/10/residenza_2025.jpg",
+    "source": "https://www.majartecontemporanea.com/en/artists-residency-2027/",
+    "added": "2026-12-13"
+  },
+  {
+    "id": "arteles-back-to-basics-residency-finland-2027",
+    "title": "Back to Basics Thematic Residency, Arteles (Summer 2027)",
+    "organiser": "Arteles Creative Center",
+    "type": "Residency",
+    "disciplines": [
+      "Any medium",
+      "Writing",
+      "Design"
+    ],
+    "format": "In person",
+    "timezone": "Europe/Helsinki",
+    "city": "Hämeenkyrö",
+    "country": "Finland",
+    "region": "Europe",
+    "venue": "Arteles Creative Center",
+    "lat": 61.6333,
+    "lng": 23.2,
+    "deadline": "2027-01-07",
+    "start_date": "2027-07-02",
+    "end_date": "2027-09-29",
+    "eligibility": "Emerging and professional artists, writers, designers and other creatives, plus researchers in related fields; minimum age 23 (younger considered if the practice fits the theme). Individual applications only. 29-day periods in July, August or September 2027",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "fee_details": "No application fee",
+    "selected_fee": "Yes",
+    "selected_fee_details": "Residency fee per person: €1,950 regular, €1,350 for limited financially supported places, €2,610 with optional contributor fee. Includes a non-refundable €120 registration fee payable only if selected. Includes private accommodation and studio",
+    "selected_fee_amount": 1950,
+    "currency": "EUR",
+    "prizes": [],
+    "prize_kinds": [],
+    "apply_url": "https://www.arteles.org/back_to_basics_residency.html",
+    "image_url": "https://www.arteles.org/images/back-to-basics-2027_residency.jpg",
+    "source": "https://www.arteles.org/back_to_basics_residency.html",
+    "added": "2026-12-13"
   }
 ]
