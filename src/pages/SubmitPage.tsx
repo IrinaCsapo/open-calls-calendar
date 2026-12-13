@@ -95,6 +95,11 @@ export function SubmitPage() {
       )}
 
       <p className="small muted submit__alt">
+        Image or poster won't upload? Send the form without it, then email the image to{' '}
+        <a href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('Image for my Magpie listing')}`}>{CONTACT_EMAIL}</a>{' '}
+        with the name of your call.
+      </p>
+      <p className="small muted submit__alt">
         No account needed. We only use your email to tell you when your listing is live. Prefer GitHub?{' '}
         <a href={SUBMIT_FORM_URL} target="_blank" rel="noopener noreferrer">Use the GitHub form</a>.
       </p>

@@ -6690,7 +6690,7 @@
     "entry_fee": "Paid",
     "fee_amount": 5000,
     "currency": "JPY",
-    "fee_details": "¥5,000 per work until 17 January 2027, then ¥7,000 until 31 January (deadlines 23:59 GMT). Optional extras: written jury feedback ¥5,000, lyric competition entry ¥2,000. Card or PayPal only",
+    "fee_details": "¥5,000 per work until 17 January 2027, then ¥7,000 until 31 January (deadlines 23:59 GMT). Optional extras: written jury feedback ¥5,000; ¥2,000 to also enter the same song in the separate Lyric Competition, if the composer is also the lyricist and the combined-entry conditions are met. If someone else wrote the lyrics, the lyricist enters through the Lyric Competition's own form (open until 1 March 2027). Card or PayPal only",
     "selected_fee": "None",
     "selected_fee_details": "No fee to receive an award and no commission",
     "prizes": [
