@@ -6816,5 +6816,213 @@
     "image_url": "https://www.arteles.org/images/back-to-basics-2027_residency.jpg",
     "source": "https://www.arteles.org/back_to_basics_residency.html",
     "added": "2026-12-13"
+  },
+  {
+    "id": "zocalo-poetry-prize-2027",
+    "title": "Zócalo Poetry Prize 2027",
+    "organiser": "Zócalo Public Square",
+    "type": "Prize",
+    "disciplines": [
+      "Writing"
+    ],
+    "format": "Online",
+    "timezone": "America/Los_Angeles",
+    "city": "",
+    "country": "United States",
+    "region": "North America",
+    "deadline": "2027-01-31",
+    "eligibility": "U.S. writers; up to three original, previously unpublished poems on the theme of place; simultaneous submissions accepted",
+    "open_to": "Restricted",
+    "open_to_where": "USA only",
+    "entry_fee": "Free",
+    "fee_details": "No entry fee",
+    "selected_fee": "None",
+    "selected_fee_details": "No fees for winners or honorable mentions mentioned on the official page",
+    "prizes": [
+      "$1,000 for the winning poem, plus a published interview and a chance to read at a Zócalo event",
+      "$100 for each honorable mention"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Publication"
+    ],
+    "prize_value": 1000,
+    "currency": "USD",
+    "apply_url": "https://www.zocalopublicsquare.org/zocalo-poetry-prize-2027/",
+    "image_url": "https://www.zocalopublicsquare.org/wp-content/uploads/2026/08/2027-Poetry-Prize-Graphic-lede.png",
+    "source": "https://www.zocalopublicsquare.org/zocalo-poetry-prize-2027/",
+    "added": "2026-12-14"
+  },
+  {
+    "id": "nova-linea-musica-score-call-2027",
+    "title": "Nova Linea Musica Score Call 2027 (piano trio)",
+    "organiser": "Nova Linea Musica",
+    "type": "Prize",
+    "disciplines": [
+      "Music"
+    ],
+    "format": "Online",
+    "timezone": "America/New_York",
+    "city": "",
+    "country": "United States",
+    "region": "North America",
+    "deadline": "2027-01-15",
+    "eligibility": "Composers of all ages and backgrounds across the United States; one original piano trio work (about 5 minutes) as a PDF score",
+    "open_to": "Restricted",
+    "open_to_where": "USA only",
+    "entry_fee": "Free",
+    "fee_details": "Free to submit",
+    "selected_fee": "None",
+    "selected_fee_details": "No costs listed for winners; they take part in virtual coaching and must be available for the rehearsal and performance",
+    "prizes": [
+      "$1,500 cash for each of three winners",
+      "Mentorship with composer Clarice Assad",
+      "Live performance by the NLM Piano Trio on 4 June 2027 plus professional recording"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Mentoring",
+      "Other"
+    ],
+    "prize_value": 1500,
+    "currency": "USD",
+    "apply_url": "https://www.novalineamusica.org/nlm-score-call",
+    "image_url": "https://cdn.prod.website-files.com/6668566c22ed2fa612833eb7/6a9864fe81826781498eabce_NLM%20Splash%20v01_poster.0000000.jpg",
+    "source": "https://www.novalineamusica.org/nlm-score-call",
+    "added": "2026-12-14"
+  },
+  {
+    "id": "scheherazade-music-festival-call-for-scores-2027",
+    "title": "Scheherazade Music Festival Call for Scores 2027",
+    "organiser": "Scheherazade Music Festival",
+    "type": "Open call",
+    "disciplines": [
+      "Music"
+    ],
+    "format": "Online",
+    "timezone": "America/Chicago",
+    "city": "",
+    "country": "United States",
+    "region": "North America",
+    "deadline": "2027-03-15",
+    "eligibility": "Composers; works for voice, flute, saxophone and piano, 5–12 minutes, title relating to cultural threads of America; max two submissions each; BIPOC and underrepresented composers especially encouraged",
+    "entry_fee": "Free",
+    "fee_details": "Free entry",
+    "selected_fee": "Unknown",
+    "selected_fee_details": "The call page doesn't say whether composers cover any costs (such as travel to the Kansas City festival)",
+    "prizes": [
+      "$500, a world premiere at the 2027 festival and a live video recording for the winner",
+      "World-premiere performance at the 2027 festival for up to 2 honorable mentions"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Other"
+    ],
+    "prize_value": 500,
+    "currency": "USD",
+    "apply_url": "https://www.scheherazademusicfestival.com/proposals",
+    "image_url": "https://images.squarespace-cdn.com/content/v1/63162731e243722829b8e5ef/13ae4275-21e9-4c49-8827-60dd6665040e/SMF+2024+Gala_Web+%28Smaller%29-10.jpg",
+    "source": "https://www.scheherazademusicfestival.com/proposals",
+    "added": "2026-12-14"
+  },
+  {
+    "id": "kunstfonds-stipendium-2027",
+    "title": "KUNSTFONDS_Stipendium 2027 (€18,000 for visual artists in Germany)",
+    "organiser": "Stiftung Kunstfonds",
+    "type": "Grant",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "Online",
+    "timezone": "Europe/Berlin",
+    "city": "",
+    "country": "Germany",
+    "region": "Europe",
+    "deadline": "2027-01-15",
+    "start_date": "2027-05-01",
+    "eligibility": "Professional freelance visual artists (any age) with main residence in Germany who are not enrolled or employed during the funding period (mini-jobs allowed); online application",
+    "open_to": "Restricted",
+    "open_to_where": "Germany residents only",
+    "entry_fee": "Free",
+    "fee_details": "No application fee mentioned in the official guidelines",
+    "selected_fee": "None",
+    "selected_fee_details": "Stipend paid to the artist; no fees mentioned",
+    "prizes": [
+      "€18,000 stipend for six months, paid in monthly instalments, from 1 May 2027"
+    ],
+    "prize_kinds": [
+      "Cash"
+    ],
+    "prize_value": 18000,
+    "currency": "EUR",
+    "apply_url": "https://www.kunstfonds.de/foerderung/fuer-kuenstlerinnen/kunstfonds-stipendium/bewerbung-und-vergabe",
+    "source": "https://www.kunstfonds.de/foerderung/fuer-kuenstlerinnen/kunstfonds-stipendium/bewerbung-und-vergabe",
+    "added": "2026-12-14"
+  },
+  {
+    "id": "la-luz-de-jesus-collage-open-call-2027",
+    "title": "Collage Open Call 2027, La Luz de Jesus Gallery",
+    "organiser": "La Luz de Jesus Gallery",
+    "type": "Open call",
+    "disciplines": [
+      "Collage"
+    ],
+    "format": "In person",
+    "timezone": "America/Los_Angeles",
+    "city": "Los Angeles",
+    "country": "United States",
+    "region": "North America",
+    "venue": "La Luz de Jesus Gallery",
+    "lat": 34.0983,
+    "lng": -118.297,
+    "deadline": "2027-02-04",
+    "start_date": "2027-03-05",
+    "end_date": "2027-03-28",
+    "eligibility": "Artists 18+; hand-made physical collage only (no digital collage, mosaics or AI); wall works max 20 inches in any direction and 40 lbs; 1–3 works",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "fee_details": "No submission fee stated on the call page (Google Form submission)",
+    "selected_fee": "None",
+    "selected_fee_details": "Artists outside Los Angeles pay shipping to and from the gallery (including taxes and duties for international artists); work must arrive ready to hang",
+    "commission": "50% on sales (50/50 split)",
+    "prizes": [],
+    "prize_kinds": [],
+    "apply_url": "https://laluzdejesus.com/open-call-for-collage-2027/",
+    "image_url": "https://i0.wp.com/laluzdejesus.com/wp-content/uploads/2026/10/open-call.png",
+    "source": "https://laluzdejesus.com/open-call-for-collage-2027/",
+    "added": "2026-12-14"
+  },
+  {
+    "id": "liberarte-liberation-through-the-arts-grant-2027-cycle-1",
+    "title": "LiberArte Liberation Through the Arts Grant 2027 (Cycle 1)",
+    "organiser": "LiberArte",
+    "type": "Grant",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "Online",
+    "timezone": "America/New_York",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "deadline": "2027-02-28",
+    "eligibility": "Individual artists of any discipline, anywhere in the world, any career stage, whose work advances racial, social and climate justice (all three areas); no nonprofit status needed",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "fee_details": "No application fee",
+    "selected_fee": "None",
+    "selected_fee_details": "Unrestricted grant paid directly to the artist; recipients acknowledge LiberArte publicly and send a short update within nine months",
+    "prizes": [
+      "$500 unrestricted grant"
+    ],
+    "prize_kinds": [
+      "Cash"
+    ],
+    "prize_value": 500,
+    "currency": "USD",
+    "apply_url": "https://liberarteinc.org/grants",
+    "image_url": "https://framerusercontent.com/images/FKr0huNhZCLMhcE81Nt1RAKdQ.png",
+    "source": "https://liberarteinc.org/grants",
+    "added": "2026-12-14"
   }
 ]

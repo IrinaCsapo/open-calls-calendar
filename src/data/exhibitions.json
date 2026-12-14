@@ -2187,5 +2187,63 @@
     "apply_url": "https://thedouglashyde.ie/exhibition/olivia-normile/",
     "source": "https://thedouglashyde.ie/exhibition/olivia-normile/",
     "image_url": "https://thedouglashyde.ie/wp-content/uploads/2026/09/DHG_Olivia_Normile_300DPI-7508-scaled.jpg"
+  },
+  {
+    "id": "robert-pruitt-infinite-camh",
+    "title": "Robert Pruitt: Infinite",
+    "organiser": "Contemporary Arts Museum Houston",
+    "type": "Exhibition",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "In person",
+    "timezone": "America/Chicago",
+    "city": "Houston",
+    "country": "United States",
+    "region": "North America",
+    "venue": "Contemporary Arts Museum Houston",
+    "lat": 29.7258,
+    "lng": -95.3903,
+    "start_date": "2026-12-11",
+    "end_date": "2027-04-04",
+    "eligibility": "A solo exhibition by artist Robert Pruitt in the Brown Foundation Gallery at CAMH.",
+    "entry_fee": "Free",
+    "fee_details": "Admission is always free",
+    "selected_fee": "None",
+    "prizes": [],
+    "prize_kinds": [],
+    "apply_url": "https://camh.org/exhibitions/robert-pruitt-infinite/",
+    "image_url": "https://camh.org/wp-content/uploads/2026/04/Pruitt_Infinite_Header.png",
+    "source": "https://camh.org/exhibitions/robert-pruitt-infinite/",
+    "added": "2026-12-14"
+  },
+  {
+    "id": "divination-beverly-buchanan-dionne-lee-camh",
+    "title": "Divination: Beverly Buchanan & Dionne Lee",
+    "organiser": "Contemporary Arts Museum Houston",
+    "type": "Exhibition",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "In person",
+    "timezone": "America/Chicago",
+    "city": "Houston",
+    "country": "United States",
+    "region": "North America",
+    "venue": "Contemporary Arts Museum Houston",
+    "lat": 29.7258,
+    "lng": -95.3903,
+    "start_date": "2026-09-04",
+    "end_date": "2027-02-14",
+    "eligibility": "A two-artist show pairing Beverly Buchanan and Dionne Lee in the Nina and Michael Zilkha Gallery at CAMH.",
+    "entry_fee": "Free",
+    "fee_details": "Admission is always free",
+    "selected_fee": "None",
+    "prizes": [],
+    "prize_kinds": [],
+    "apply_url": "https://camh.org/exhibitions/divination-beverly-buchanan-dionne-lee/",
+    "image_url": "https://camh.org/wp-content/uploads/2025/10/Divination_Header.png",
+    "source": "https://camh.org/exhibitions/divination-beverly-buchanan-dionne-lee/",
+    "added": "2026-12-14"
   }
 ]
