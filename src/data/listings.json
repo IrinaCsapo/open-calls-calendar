@@ -7024,5 +7024,86 @@
     "image_url": "https://framerusercontent.com/images/FKr0huNhZCLMhcE81Nt1RAKdQ.png",
     "source": "https://liberarteinc.org/grants",
     "added": "2026-12-14"
+  },
+  {
+    "id": "adelaide-perry-prize-for-drawing-2027",
+    "title": "Adelaide Perry Prize for Drawing 2027",
+    "organiser": "Adelaide Perry Gallery, PLC Sydney",
+    "type": "Prize",
+    "disciplines": [
+      "Drawing"
+    ],
+    "format": "In person",
+    "timezone": "Australia/Sydney",
+    "city": "Sydney",
+    "country": "Australia",
+    "region": "Oceania",
+    "venue": "Adelaide Perry Gallery, PLC Sydney, Croydon",
+    "lat": -33.8828,
+    "lng": 151.1134,
+    "deadline": "2027-01-13",
+    "start_date": "2027-02-27",
+    "end_date": "2027-03-25",
+    "eligibility": "Australian citizens and permanent residents of Australia, and NZ citizens permanently living and working in Australia; work completed in the 12 months before the closing date (2D, 3D, animated or moving-image drawing practice)",
+    "open_to": "Restricted",
+    "open_to_where": "Australia only",
+    "entry_fee": "Paid",
+    "fee_amount": 50,
+    "currency": "AUD",
+    "fee_details": "A$50 (GST incl.) per entry, non-refundable, maximum two entries",
+    "selected_fee": "None",
+    "selected_fee_details": "No fee charged to finalists (about 40-45 are chosen), but finalists pay transport to and from the gallery, arrange their own insurance, and must deliver the work framed or ready to hang",
+    "commission": "20% (GST incl.) on works sold at the finalist exhibition",
+    "prizes": [
+      "A$25,000 acquisitive Adelaide Perry Prize for Drawing",
+      "A$2,000 People's Choice Award (non-acquisitive)",
+      "Exhibition of finalists at Adelaide Perry Gallery"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Exhibition"
+    ],
+    "prize_value": 25000,
+    "apply_url": "https://www.plc.nsw.edu.au/2027-perry-prize-entry/",
+    "image_url": "https://d1xn6cf5y2tugm.cloudfront.net/media/cache/18/c4/18c44b6c882f1c8b7ba889a96f372527.jpg",
+    "source": "https://apg.plc.nsw.edu.au/prize-for-drawing/2027-perry-prize/",
+    "added": "2026-12-15"
+  },
+  {
+    "id": "structures-of-wild-grace-architecture-collage-residency-new-orleans-2027",
+    "title": "Structures of Wild Grace: Architecture & Collage In-Person Residency",
+    "organiser": "Kolaj Institute",
+    "type": "Residency",
+    "disciplines": [
+      "Collage"
+    ],
+    "format": "In person",
+    "timezone": "America/Chicago",
+    "city": "New Orleans",
+    "country": "United States",
+    "region": "North America",
+    "lat": 29.9511,
+    "lng": -90.0715,
+    "venue": "Kolaj Institute, 2374 St Claude Ave",
+    "deadline": "2027-01-12",
+    "start_date": "2027-02-02",
+    "end_date": "2027-02-06",
+    "eligibility": "Collage artists, architects, preservationists and advocates over 21, from anywhere in the world; two Zoom sessions on 19 and 26 January 2027 before the in-person week",
+    "open_to": "Worldwide",
+    "open_to_who": "Ages 21+",
+    "entry_fee": "Free",
+    "fee_details": "The call page lists no application fee. Early deadline 29 Dec 2026, final deadline 12 Jan 2027",
+    "selected_fee": "Yes",
+    "selected_fee_details": "Residency costs $750 USD per artist (limited grants available to offset the cost); travel, lodging and meals are the artist's responsibility",
+    "prizes": [
+      "Work considered for exhibition at Kolaj Institute Gallery, 18 Feb-10 Apr 2027"
+    ],
+    "prize_kinds": [
+      "Exhibition"
+    ],
+    "apply_url": "https://kolajmagazine.com/content/content/calls-for-artists/call-to-artists-structures-of-wild-grace-architecture-collage-in-person-residency-in-new-orleans/",
+    "image_url": "https://kolajmagazine.com/content/wp-content/uploads/Structures-of-Wild-Grace-16x9-web.jpeg",
+    "source": "https://kolajmagazine.com/content/content/calls-for-artists/call-to-artists-structures-of-wild-grace-architecture-collage-in-person-residency-in-new-orleans/",
+    "added": "2026-12-15"
   }
 ]
