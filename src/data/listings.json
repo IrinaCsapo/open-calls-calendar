@@ -7105,5 +7105,209 @@
     "image_url": "https://kolajmagazine.com/content/wp-content/uploads/Structures-of-Wild-Grace-16x9-web.jpeg",
     "source": "https://kolajmagazine.com/content/content/calls-for-artists/call-to-artists-structures-of-wild-grace-architecture-collage-in-person-residency-in-new-orleans/",
     "added": "2026-12-15"
+  },
+  {
+    "prizes": [
+      "CHF 10,000 award for the winner",
+      "CHF 1,000 for each of the four other finalists",
+      "Group exhibition at Centre de la photographie Genève, 16 June-21 Aug 2027",
+      "Production and curatorial support"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Exhibition"
+    ],
+    "added": "2026-12-16",
+    "id": "aoyf-human-rights-photography-prize-2027",
+    "title": "7th AOYF Human Rights Photography Prize: Post-Truth, Reality in Question",
+    "organiser": "Act On Your Future Foundation (AOYF) with Centre de la photographie Genève",
+    "type": "Prize",
+    "disciplines": [
+      "Photography",
+      "Film & video"
+    ],
+    "format": "In person",
+    "timezone": "Europe/Zurich",
+    "city": "Geneva",
+    "country": "Switzerland",
+    "region": "Europe",
+    "venue": "Centre de la photographie Genève",
+    "lat": 46.2044,
+    "lng": 6.1432,
+    "deadline": "2026-12-20",
+    "start_date": "2027-06-16",
+    "end_date": "2027-08-21",
+    "eligibility": "Artists aged 18+ working with photography and image-based practices, any nationality or country of residence; individuals or collectives",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "fee_details": "Entry is free of charge (terms: \"Entry is free of charge. No purchase is necessary\"). One project per applicant, 8-25 images, 300-word statement",
+    "selected_fee": "None",
+    "selected_fee_details": "Finalists receive production and curatorial support and help with travel and accommodation to Geneva; each finalist agrees to donate two works made for the Prize to the AOYF Collection",
+    "prize_value": 10000,
+    "currency": "CHF",
+    "apply_url": "https://site.picter.com/aoyf-prize-2027",
+    "image_url": "https://assets.picter.com/common/Poster%20H-D72aBo.jpg",
+    "source": "https://site.picter.com/aoyf-prize-2027/terms"
+  },
+  {
+    "prizes": [
+      "Programme funding: artist fees and/or production costs as budgeted in your proposal",
+      "Travel, accommodation and food covered for selected team",
+      "Presentation at George Town Festival, 6-15 Aug 2027"
+    ],
+    "prize_kinds": [
+      "Exhibition",
+      "Other"
+    ],
+    "added": "2026-12-16",
+    "id": "george-town-festival-2027-international-open-call",
+    "title": "George Town Festival 2027: International Open Call for Programme Proposals",
+    "organiser": "George Town World Heritage Incorporated",
+    "type": "Open call",
+    "disciplines": [
+      "Any medium",
+      "Performance",
+      "Music",
+      "Film & video"
+    ],
+    "format": "In person",
+    "timezone": "Asia/Kuala_Lumpur",
+    "city": "George Town, Penang",
+    "country": "Malaysia",
+    "region": "Asia",
+    "lat": 5.4141,
+    "lng": 100.3288,
+    "deadline": "2026-12-31",
+    "start_date": "2027-08-06",
+    "end_date": "2027-08-15",
+    "eligibility": "Artists, creative practitioners and groups from Malaysia and around the world; any genre or form; theme \"Adanya Bersama\" (Co-existence). Send a 5-page proposal and 3-minute video link by email",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "fee_details": "The call document lists no application fee; proposals are emailed",
+    "selected_fee": "None",
+    "selected_fee_details": "Festival provides local transport, logistics, hotel in Penang, venue, international and domestic travel, food and the foreign-artiste permit for the selected team (per the call document)",
+    "apply_url": "https://gtwhi.com.my/george-town-festival/",
+    "source": "https://gtwhi.com.my/wp-content/uploads/2026/11/CALL-FOR-PROPOSALS_-GEORGE-TOWN-FESTIVAL-2027-PROGRAMMING-2.pdf"
+  },
+  {
+    "prizes": [
+      "Commission budgets of $5,000-$30,000 per artwork (honorarium, materials, fabrication, install)",
+      "Exhibited Aug 28-Oct 23 2027 at Olbrich Botanical Gardens",
+      "Free lodging with a local host available on request"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Commission",
+      "Exhibition"
+    ],
+    "added": "2026-12-16",
+    "id": "olbrich-gleam-light-art-2027",
+    "title": "GLEAM 2027: Call for Large-scale Light-based Artworks",
+    "organiser": "Olbrich Botanical Gardens",
+    "type": "Commission",
+    "disciplines": [
+      "Digital art",
+      "Sculpture",
+      "Mixed media"
+    ],
+    "format": "In person",
+    "timezone": "America/Chicago",
+    "city": "Madison, Wisconsin",
+    "country": "United States",
+    "region": "North America",
+    "venue": "Olbrich Botanical Gardens, 3330 Atwood Avenue",
+    "lat": 43.0866,
+    "lng": -89.3369,
+    "deadline": "2027-01-06",
+    "start_date": "2027-08-28",
+    "end_date": "2027-10-23",
+    "eligibility": "Local, regional and international artists, collectives, architects and lighting designers with experience of illuminated art, projections or lighting design, preferably outdoor",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "fee_details": "Submitted by web form with a combined PDF (max 25MB); the call page and RFP list no application fee",
+    "selected_fee": "None",
+    "selected_fee_details": "Honorarium covers the artist fee and all costs. International artists who cannot travel should budget for local preparators at $50 per person per hour; artists pay travel and any structural assessment for tall works from their budget",
+    "prize_value": 30000,
+    "currency": "USD",
+    "apply_url": "https://www.olbrichgleam.org/submit-a-proposal",
+    "image_url": "https://olbrichgleam.org/images/seo-default.jpg?v=1",
+    "source": "https://www.olbrichgleam.org/submit-a-proposal"
+  },
+  {
+    "prizes": [
+      "£1,000 first, £500 second, £250 third (Open category)",
+      "Winning poems displayed on Guernsey buses, at the airport and harbour",
+      "Reading at Guernsey Literary Festival"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Publication"
+    ],
+    "added": "2026-12-16",
+    "id": "guernsey-international-poetry-competition-2027",
+    "title": "Guernsey International Poetry Competition 2027",
+    "organiser": "Guernsey Literary Festival",
+    "type": "Prize",
+    "disciplines": [
+      "Writing"
+    ],
+    "format": "Online",
+    "timezone": "Europe/London",
+    "city": "",
+    "country": "Guernsey",
+    "region": "Global",
+    "deadline": "2027-01-15",
+    "start_date": "2027-04-23",
+    "end_date": "2027-05-02",
+    "eligibility": "Open category: poets worldwide, 18+, original unpublished poems in English of no more than 14 lines. Judged by Clare Pollard. Channel Islands and Young People (11-17, free) categories also run",
+    "open_to": "Worldwide",
+    "entry_fee": "Paid",
+    "fee_amount": 5,
+    "currency": "GBP",
+    "fee_details": "£5 per poem or 3 poems for £12 (Open category); Young People (11-17) entries free; non-refundable",
+    "selected_fee": "None",
+    "prize_value": 1000,
+    "apply_url": "https://poemsonthemove.com/",
+    "image_url": "https://a.storyblok.com/f/245668/3500x2780/a27c62982c/potm2027-hero.jpg/m/2000x0/filters:format(webp):quality(60)",
+    "source": "https://poemsonthemove.com/rules"
+  },
+  {
+    "prizes": [
+      "Prize fund of at least EUR 7,000 (divisible, shared across the competitions)",
+      "Premiere by the Jenaer Philharmonie at the Weimarer Fruhjahrstage, June 2027"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Exhibition"
+    ],
+    "added": "2026-12-16",
+    "id": "weimar-international-composition-competition-orchestra-2027",
+    "title": "28th International Composition Competition for Orchestra, Weimar 2027",
+    "organiser": "via nova (zeitgenössische Musik in Thüringen e.V.) with Jenaer Philharmonie",
+    "type": "Prize",
+    "disciplines": [
+      "Music"
+    ],
+    "format": "In person",
+    "timezone": "Europe/Berlin",
+    "city": "Weimar",
+    "country": "Germany",
+    "region": "Europe",
+    "lat": 50.9795,
+    "lng": 11.3235,
+    "deadline": "2027-01-30",
+    "start_date": "2027-06-10",
+    "end_date": "2027-06-13",
+    "eligibility": "Composers of any nationality and age; anonymous score for orchestra, max 8 minutes; one composition per category",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "fee_details": "Submitting a score is free (digital by email recommended)",
+    "selected_fee": "Yes",
+    "selected_fee_details": "EUR 100 participation fee for selected finalists only (due 5 May 2027); finalists must attend rehearsals and concerts in Weimar, 10-13 June 2027, and pay their own travel",
+    "selected_fee_amount": 100,
+    "prize_value": 7000,
+    "currency": "EUR",
+    "apply_url": "https://via-nova-ev.de/?p=4999",
+    "source": "https://via-nova-ev.de/?p=4999"
   }
 ]

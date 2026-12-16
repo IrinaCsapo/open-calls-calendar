@@ -24,5 +24,7 @@
     "Are you the organiser?": "I’m the organiser",
     "I’ve included every fee I know about": "Yes, I have included all known fees"
   },
-  "status": "new"
+  "status": "needs-irina",
+  "note": "Not added: organiser page (irrationallight.com) confirms free entry, 31 Jan 2027 deadline and 20% commission, but names no venue or address, shows no past exhibitions by this gallery (site is a photo archive), and exhibition is 2028/29. Too uncertain to promise as live.",
+  "suggested_reply": "Thank you so much for sending this in. We're a small team and only list calls where we can see the venue, address and past shows, so we haven't been able to add this one yet. If you can send a page with the gallery address and previous exhibitions, we'd be glad to look again."
 }
