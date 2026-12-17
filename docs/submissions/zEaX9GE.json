@@ -25,5 +25,7 @@
     "Are you the organiser?": "I’m the organiser",
     "I’ve included every fee I know about": "Yes, I have included all known fees"
   },
-  "status": "new"
+  "status": "needs-irina",
+  "note": "Pay-to-participate dance competition: €50-90 entry plus compulsory €325-578 travel/accommodation packages and extra fees per performance; prizes are trophies/diplomas. Judged from submitted details; commercial, not added.",
+  "suggested_reply": "Thank you so much for sending Global Dance Planet. Magpie focuses on free calls and opportunities where selected artists don't have to pay to take part, and because this one has entry fees plus compulsory travel packages, it isn't a fit for the main list right now. If you ever run a free-to-enter or funded call, we'd love to hear about it."
 }

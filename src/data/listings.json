@@ -7309,5 +7309,85 @@
     "currency": "EUR",
     "apply_url": "https://via-nova-ev.de/?p=4999",
     "source": "https://via-nova-ev.de/?p=4999"
+  },
+  {
+    "id": "teja-emergency-residencies-palestine-2027",
+    "title": "TEJA 2027 Emergency Residencies Programme for visual artists and cultural practitioners living in Palestine",
+    "organiser": "TEJA – Network of Cultural Spaces in Support of Emergency Situations",
+    "type": "Residency",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "In person",
+    "timezone": "Europe/Madrid",
+    "city": "Madrid",
+    "country": "Spain",
+    "region": "Europe",
+    "venue": "Hosting spaces in Madrid, Barcelona or Córdoba",
+    "lat": 40.4168,
+    "lng": -3.7038,
+    "deadline": "2027-01-10",
+    "eligibility": "Visual artists and cultural practitioners residing in Palestine (Gazan artists are selected separately by invitation); English-speaking, 18+",
+    "open_to": "Restricted",
+    "open_to_where": "Palestine residents only",
+    "entry_fee": "Unknown",
+    "fee_details": "The call document lists no application fee, but the registration form was not checked",
+    "selected_fee": "None",
+    "selected_fee_details": "Visa, insurance, round-trip travel, accommodation and workspace are covered by TEJA. Residents must return to their country of origin afterwards.",
+    "prizes": [
+      "Two 3-month residencies (April–June 2027)",
+      "€1,300 per month stipend",
+      "Up to €1,000 production expenses",
+      "Visa, insurance, travel, accommodation and workspace covered"
+    ],
+    "prize_kinds": [
+      "Residency",
+      "Cash"
+    ],
+    "currency": "EUR",
+    "apply_url": "https://redteja.org/en/open-calls/",
+    "source": "https://redteja.org/wp-content/uploads/2025/12/TEJA-2027-Open-Call.pdf",
+    "added": "2026-12-17"
+  },
+  {
+    "id": "video-mapping-awards-2027-lille",
+    "title": "Video Mapping Awards 2027",
+    "organiser": "Rencontres Audiovisuelles (Video Mapping Festival #10)",
+    "type": "Prize",
+    "disciplines": [
+      "Digital art",
+      "Film & video"
+    ],
+    "format": "In person",
+    "timezone": "Europe/Paris",
+    "city": "Lille",
+    "country": "France",
+    "region": "Europe",
+    "venue": "Video Mapping Festival, Lille",
+    "lat": 50.6292,
+    "lng": 3.0573,
+    "deadline": "2027-01-04",
+    "start_date": "2027-04-09",
+    "end_date": "2027-04-10",
+    "eligibility": "Anyone who created or produced a video mapping work (images projected on one or more volumes) shown publicly in 2026; up to 3 works, each max 30 minutes",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "fee_details": "Registration is completely free (Rule art. 5)",
+    "selected_fee": "None",
+    "selected_fee_details": "Selected artists get accommodation in Lille for 9–10 April 2027 for one representative per work, a transport lump sum and IBSIC accreditation. The prizes are honorary: no cash is paid.",
+    "prizes": [
+      "Grand Prize (honorary)",
+      "Best Sound Design (honorary)",
+      "Innovation Prize (honorary)",
+      "Emerging Artist Prize (honorary)",
+      "Best Immersive Work (honorary)"
+    ],
+    "prize_kinds": [
+      "Other"
+    ],
+    "apply_url": "https://videomappingfestival.com/en/video-mapping-festival-2027-call-for-entries/",
+    "image_url": "https://videomappingfestival.com/wp-content/uploads/2026/10/VMF27_Call_global_900-500.jpg",
+    "source": "https://videomappingfestival.com/wp-content/uploads/2018/01/VMF27_Video_Mapping_Awards_EN.pdf",
+    "added": "2026-12-17"
   }
 ]
