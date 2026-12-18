@@ -7389,5 +7389,202 @@
     "image_url": "https://videomappingfestival.com/wp-content/uploads/2026/10/VMF27_Call_global_900-500.jpg",
     "source": "https://videomappingfestival.com/wp-content/uploads/2018/01/VMF27_Video_Mapping_Awards_EN.pdf",
     "added": "2026-12-17"
+  },
+  {
+    "id": "ohio-shorts-2027",
+    "title": "Ohio Shorts 2027 Call for Entries",
+    "organiser": "Wexner Center for the Arts",
+    "type": "Open call",
+    "disciplines": [
+      "Film & video"
+    ],
+    "format": "In person",
+    "timezone": "America/New_York",
+    "city": "Columbus",
+    "country": "United States",
+    "region": "North America",
+    "venue": "Wexner Center for the Arts",
+    "lat": 39.9612,
+    "lng": -82.9988,
+    "deadline": "2027-02-19",
+    "start_date": "2027-04-24",
+    "end_date": "2027-04-24",
+    "eligibility": "Short films and videos (30 seconds to 20 minutes) produced in Ohio between June 2025 and February 2027; all ages and experience levels; one entry per person",
+    "open_to": "Restricted",
+    "open_to_where": "Ohio-made work only",
+    "entry_fee": "Free",
+    "fee_details": "No submission fee (Wexner Center call page)",
+    "selected_fee": "None",
+    "selected_fee_details": "Films included in the programme receive a $50 screening fee (paid to the filmmaker). Screening in person at the Wexner Center, 24 April 2027.",
+    "prizes": [
+      "$500 Jury Award",
+      "$300 Audience Choice Award",
+      "$50 screening fee for every film in the programme"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Exhibition"
+    ],
+    "prize_value": 500,
+    "currency": "USD",
+    "apply_url": "https://wexarts.org/film-video/ohio-shorts-2027-call-entries",
+    "image_url": "https://wexarts.org/sites/default/files/2025-05/fv_web_ohioshorts2026_header_1920x847.jpg",
+    "source": "https://wexarts.org/film-video/ohio-shorts-2027-call-entries",
+    "added": "2026-12-18"
+  },
+  {
+    "id": "the55project-iscp-residency-brazilian-artists-2027",
+    "title": "The55Project Artist Residency 2027 (ISCP, New York)",
+    "organiser": "The55Project Art Foundation",
+    "type": "Residency",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "In person",
+    "timezone": "America/New_York",
+    "city": "New York",
+    "country": "United States",
+    "region": "North America",
+    "venue": "ISCP, Brooklyn",
+    "lat": 40.6782,
+    "lng": -73.9442,
+    "deadline": "2027-01-20",
+    "start_date": "2027-05-01",
+    "eligibility": "Brazilian visual artists, living in Brazil or abroad, 21+; a valid US visa is required",
+    "open_to": "Restricted",
+    "open_to_where": "Brazilian artists only",
+    "open_to_who": "Brazilian artists",
+    "entry_fee": "Free",
+    "fee_details": "No fee to apply (page: 'There is no fee to apply to the Artist Residency Program')",
+    "selected_fee": "None",
+    "selected_fee_details": "Funded by The55Project Art Foundation: studio at ISCP, Brooklyn housing, roundtrip airfare, travel insurance, airport transfers, installation/de-installation and shipping support. Artists pack any artwork they need to ship. Residency lasts 4 weeks in May 2027.",
+    "prizes": [
+      "Fully funded 4-week residency in New York",
+      "US$1,200 stipend for meals and local transport"
+    ],
+    "prize_kinds": [
+      "Residency",
+      "Cash"
+    ],
+    "prize_value": 1200,
+    "currency": "USD",
+    "apply_url": "https://www.the55project.com/opencall2027",
+    "image_url": "https://images.squarespace-cdn.com/content/v1/63b6f798711677228a2bb74d/1773331202890-XEFOEFO896YOOGF4IVMF/1C7A9941.jpg",
+    "source": "https://www.the55project.com/opencall2027",
+    "added": "2026-12-18"
+  },
+  {
+    "id": "kunst-raum-weiherhof-stipendium-2027",
+    "title": "Kunst_Raum Weiherhof Artist-in-Residence Stipend 2027",
+    "organiser": "Bezirk Schwaben, Kunst_Raum Weiherhof",
+    "type": "Residency",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "In person",
+    "timezone": "Europe/Berlin",
+    "city": "Gessertshausen",
+    "country": "Germany",
+    "region": "Europe",
+    "venue": "Kunst_Raum Weiherhof",
+    "lat": 48.37,
+    "lng": 10.65,
+    "deadline": "2027-01-31",
+    "start_date": "2027-09-01",
+    "end_date": "2027-10-31",
+    "eligibility": "Emerging visual artists 18+, no upper age limit, with no more than five years of independent exhibiting; national and international applicants welcome",
+    "open_to": "Worldwide",
+    "entry_fee": "Unknown",
+    "fee_details": "No application fee is mentioned on the official application page or FAQ, which describe an online form only",
+    "selected_fee": "None",
+    "selected_fee_details": "€1,500 per month stipend covers living and material costs; furnished single room with private bath, shared studios and workshop are free. Artists arrange their own insurance and travel; presence on site and a 2-day seminar are required.",
+    "prizes": [
+      "€1,500 per month stipend for two months",
+      "Free furnished accommodation and studio",
+      "Group show opportunity on site"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Residency",
+      "Exhibition"
+    ],
+    "apply_url": "https://kunst-raum.bezirk-schwaben.de/air-programm/bewerbung",
+    "source": "https://kunst-raum.bezirk-schwaben.de/air-programm/faq",
+    "added": "2026-12-18"
+  },
+  {
+    "id": "rcc-sound-studio-residencies-2027",
+    "title": "RCC Sound Studio Residencies 2027",
+    "organiser": "Regional Cultural Centre, Letterkenny",
+    "type": "Residency",
+    "disciplines": [
+      "Music",
+      "Sound"
+    ],
+    "format": "In person",
+    "timezone": "Europe/Dublin",
+    "city": "Letterkenny",
+    "country": "Ireland",
+    "region": "Europe",
+    "venue": "Regional Cultural Centre Sound Studio",
+    "lat": 54.9558,
+    "lng": -7.7342,
+    "deadline": "2027-01-10",
+    "eligibility": "Electronic musicians, composers, producers and sound artists based anywhere",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "fee_details": "Apply by email with work samples, a short bio and a proposal; no fee mentioned",
+    "selected_fee": "None",
+    "selected_fee_details": "Artist fee of €500–€1,000 is paid to you. Artists cover their own travel and accommodation.",
+    "prizes": [
+      "Artist fee of €500–€1,000",
+      "At least 5 days in the RCC Sound Studio",
+      "Free studio access through 2027"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Residency"
+    ],
+    "prize_value": 1000,
+    "currency": "EUR",
+    "apply_url": "https://regionalculturalcentre.com/open-call-rcc-sound-studio-residencies-2027/",
+    "image_url": "https://regionalculturalcentre.com/wp-content/uploads/2026/11/OPEN-ART-COMPETITION-2160-x-1350-px-1-1024x640.jpeg",
+    "source": "https://regionalculturalcentre.com/open-call-rcc-sound-studio-residencies-2027/",
+    "added": "2026-12-18"
+  },
+  {
+    "id": "startstipendien-music-performing-arts-austria-2027",
+    "title": "Startstipendien 2027: Music and Performing Arts (Austria)",
+    "organiser": "Austrian Federal Ministry (BMWKMS)",
+    "type": "Grant",
+    "disciplines": [
+      "Music",
+      "Performance"
+    ],
+    "format": "Online",
+    "timezone": "Europe/Vienna",
+    "city": "",
+    "country": "Austria",
+    "region": "Europe",
+    "deadline": "2027-01-31",
+    "eligibility": "Professional freelance artists with Austrian citizenship or permanent residence in Austria, born after 31 Dec 1991 (one year later in some cases), not enrolled at a university; at least two public productions",
+    "open_to": "Restricted",
+    "open_to_where": "Austria only",
+    "open_to_who": "Born after 1991",
+    "entry_fee": "Free",
+    "fee_details": "Online application; no fee mentioned on the ministry page",
+    "selected_fee": "None",
+    "selected_fee_details": "Six-month stipend to be taken in 2027.",
+    "prizes": [
+      "€9,000 stipend for six months (30 stipends)"
+    ],
+    "prize_kinds": [
+      "Cash"
+    ],
+    "prize_value": 9000,
+    "currency": "EUR",
+    "apply_url": "https://www.bmwkms.gv.at/themen/kunst-und-kultur/service-kunst-und-kultur/kunst-und-kultur-ausschreibungen/startstipendium_musik.html",
+    "source": "https://www.bmwkms.gv.at/themen/kunst-und-kultur/service-kunst-und-kultur/kunst-und-kultur-ausschreibungen/startstipendium_musik.html",
+    "added": "2026-12-18"
   }
 ]

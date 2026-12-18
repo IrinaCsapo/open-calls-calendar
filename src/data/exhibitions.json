@@ -2428,5 +2428,70 @@
     "image_url": "https://www.nationalgallery.org.uk/media/mr5f1vw1/yinka-exhibition-ngc-39849-v2-hero-slideshow-2000x1000.jpg?width=1200",
     "source": "https://www.nationalgallery.org.uk/exhibitions/yinka-shonibare-and-thomas-gainsborough-a-conversation",
     "added": "2026-12-17"
+  },
+  {
+    "type": "Exhibition",
+    "format": "In person",
+    "entry_fee": "Free",
+    "selected_fee": "None",
+    "prizes": [],
+    "prize_kinds": [],
+    "added": "2026-12-18",
+    "id": "angela-ferreira-here-i-stand-mac-ccb",
+    "title": "Ângela Ferreira: Here I Stand",
+    "organiser": "MAC/CCB – Museum of Contemporary Art, Lisbon",
+    "disciplines": [
+      "Mixed media",
+      "Sculpture"
+    ],
+    "timezone": "Europe/Lisbon",
+    "city": "Lisbon",
+    "country": "Portugal",
+    "region": "Europe",
+    "venue": "MAC/CCB, Centro Cultural de Belém",
+    "lat": 38.6959,
+    "lng": -9.2067,
+    "start_date": "2026-10-24",
+    "end_date": "2027-03-07",
+    "eligibility": "Survey of Ângela Ferreira, a central figure in Portuguese contemporary art, spanning installation, video, photography and sculpture and questioning the country's colonial past. Curated by Nuria Enguita.",
+    "fee_details": "Free admission",
+    "apply_url": "https://www.ccb.pt/en/evento/exhibition-angela-ferreira/2026-10-25/",
+    "image_url": "https://www.ccb.pt/wp-content/uploads/2025/11/AngelaFerreira.HereIStand1_MACCCB2026creditoTiagoCasanova.jpg",
+    "source": "https://www.ccb.pt/en/evento/exhibition-angela-ferreira/2026-10-25/",
+    "highlights": [
+      "Free guided tour, Sun 24 Jan 2027, 11am (register by email to servico.educativo.museu@ccb.pt)",
+      "Visit to the artist's studio, Sat 20 Feb 2027, 11am",
+      "Guided tour with Ângela Ferreira and Nuria Enguita, Sat 27 Feb 2027, 3pm"
+    ]
+  },
+  {
+    "type": "Exhibition",
+    "format": "In person",
+    "entry_fee": "Free",
+    "selected_fee": "None",
+    "prizes": [],
+    "prize_kinds": [],
+    "added": "2026-12-18",
+    "id": "ines-zenha-murky-waters-cam-gulbenkian",
+    "title": "Inês Zenha: Murky Waters",
+    "organiser": "Centro de Arte Moderna Gulbenkian",
+    "disciplines": [
+      "Sculpture",
+      "Ceramics"
+    ],
+    "timezone": "Europe/Lisbon",
+    "city": "Lisbon",
+    "country": "Portugal",
+    "region": "Europe",
+    "venue": "Centro de Arte Moderna Gulbenkian, Project Space",
+    "lat": 38.7364,
+    "lng": -9.1556,
+    "start_date": "2026-09-19",
+    "end_date": "2027-02-08",
+    "eligibility": "Sculptures and installations of adobe, ceramics and water by Inês Zenha (b. 1995, Lisbon): a post-human cave exploring identity, desire and the body.",
+    "fee_details": "Free admission, subject to ticket collection on the same day",
+    "apply_url": "https://gulbenkian.pt/cam/en/agenda/ines-zenha-murky-waters/",
+    "image_url": "https://gulbenkian.pt/cam/wp-content/uploads/sites/50/2025/12/Ines-Zenha-4-CARD-1.jpg",
+    "source": "https://gulbenkian.pt/cam/en/agenda/ines-zenha-murky-waters/"
   }
 ]
