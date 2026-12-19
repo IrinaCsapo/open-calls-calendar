@@ -7586,5 +7586,124 @@
     "apply_url": "https://www.bmwkms.gv.at/themen/kunst-und-kultur/service-kunst-und-kultur/kunst-und-kultur-ausschreibungen/startstipendium_musik.html",
     "source": "https://www.bmwkms.gv.at/themen/kunst-und-kultur/service-kunst-und-kultur/kunst-und-kultur-ausschreibungen/startstipendium_musik.html",
     "added": "2026-12-18"
+  },
+  {
+    "id": "exhibily-free-virtual-solo-exhibition-students-2026",
+    "title": "Free virtual solo exhibition for university students (Exhibily)",
+    "organiser": "Exhibily",
+    "type": "Open call",
+    "disciplines": [
+      "Painting",
+      "Drawing",
+      "Illustration",
+      "Photography",
+      "Digital art",
+      "Printmaking"
+    ],
+    "format": "Online",
+    "timezone": "Europe/Vienna",
+    "city": "",
+    "country": "Austria",
+    "region": "Global",
+    "deadline": "2026-12-31",
+    "eligibility": "Students currently enrolled at a university in any country (art and design programmes); must supply 20 original artworks as high-quality images",
+    "open_to": "Worldwide",
+    "open_to_who": "University students",
+    "entry_fee": "Free",
+    "fee_details": "No application or participation fees; no paid subscription or extra services required",
+    "selected_fee": "None",
+    "selected_fee_details": "Selected students get a free solo exhibition of 20 artworks in a 360° virtual gallery; artists keep copyright.",
+    "prizes": [
+      "Free solo exhibition in a 360° virtual gallery on Exhibily"
+    ],
+    "prize_kinds": [
+      "Exhibition"
+    ],
+    "currency": "EUR",
+    "apply_url": "https://www.curatorspace.com/opportunities/detail/free-virtual-exhibition-opportunity-for-university-students/11300",
+    "image_url": "https://s3.eu-west-1.amazonaws.com/curatorspace.com/90670/opportunity/11300/image/3a0ade9dc8a57ab89c8a7b9cadeb6c8b3b1a9da96c7ab822a678.png",
+    "source": "https://www.curatorspace.com/opportunities/detail/free-virtual-exhibition-opportunity-for-university-students/11300",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "paint-lab-2027-great-exhibition-road-festival",
+    "title": "Paint Lab 2027: live painting with an Imperial College researcher",
+    "organiser": "Imperial College London (Great Exhibition Road Festival)",
+    "type": "Commission",
+    "disciplines": [
+      "Painting"
+    ],
+    "format": "In person",
+    "timezone": "Europe/London",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "UK",
+    "venue": "Exhibition Road, South Kensington",
+    "lat": 51.4988,
+    "lng": -0.1749,
+    "deadline": "2027-01-04",
+    "start_date": "2027-06-19",
+    "end_date": "2027-06-20",
+    "eligibility": "London-based artists comfortable working in public and able to paint a large artwork live in two days; 10 artists each paired with a scientist",
+    "open_to": "Restricted",
+    "open_to_where": "London only",
+    "entry_fee": "Free",
+    "fee_details": "No submission fee shown on the CuratorSpace call page",
+    "selected_fee": "None",
+    "selected_fee_details": "Artists are paid a fixed fee; 8' x 8' wood surface provided.",
+    "prizes": [
+      "£1,200 fixed fee (incl. VAT) covering materials, preparation and two days of live painting"
+    ],
+    "prize_kinds": [
+      "Cash"
+    ],
+    "prize_value": 1200,
+    "currency": "GBP",
+    "apply_url": "https://www.curatorspace.com/opportunities/detail/paint-lab---a-weekend-of-live-painting-inspired-by-science/11337",
+    "image_url": "https://s3.eu-west-1.amazonaws.com/curatorspace.com/9733/opportunity/11337/image/e63a60.jpg",
+    "source": "https://www.curatorspace.com/opportunities/detail/paint-lab---a-weekend-of-live-painting-inspired-by-science/11337",
+    "added": "2026-12-19"
+  },
+  {
+    "id": "residencias-centrocentro-madrid-2027",
+    "title": "CentroCentro Madrid residencies 2027 (visual artists in Spain)",
+    "organiser": "CentroCentro (Madrid Destino)",
+    "type": "Residency",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "In person",
+    "timezone": "Europe/Madrid",
+    "city": "Madrid",
+    "country": "Spain",
+    "region": "Europe",
+    "venue": "CentroCentro, Espacio Rafael Canogar",
+    "lat": 40.419,
+    "lng": -3.6931,
+    "deadline": "2027-01-17",
+    "start_date": "2027-03-01",
+    "end_date": "2027-12-12",
+    "eligibility": "Visual artists legally resident in Spain with more than five years of professional career; must propose a specific project (two places per quarter: one Madrid-based, one elsewhere in Spain)",
+    "open_to": "Restricted",
+    "open_to_where": "Spain only",
+    "entry_fee": "Free",
+    "fee_details": "No application fee mentioned in the rules; deadline 17 Jan 2027, 14:00 (GMT+1)",
+    "selected_fee": "None",
+    "selected_fee_details": "Residents receive a production grant; two residencies of three months (1 Mar–30 May and 13 Sep–12 Dec 2027).",
+    "prizes": [
+      "€4,500 production grant (Madrid-based artists)",
+      "€7,150 grant incl. accommodation and travel (artists from elsewhere in Spain)",
+      "Studio in Espacio Rafael Canogar"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Residency"
+    ],
+    "prize_value": 7150,
+    "currency": "EUR",
+    "apply_url": "https://www.centrocentro.org/residencias/residencias-centrocentro-madrid-2027",
+    "image_url": "https://www.centrocentro.org/sites/default/files/activity/image/Boceto_banners%20rrss_Residencias%202027_V5_Madrid_850x450.png",
+    "source": "https://www.centrocentro.org/residencias/residencias-centrocentro-madrid-2027",
+    "added": "2026-12-19"
   }
 ]
