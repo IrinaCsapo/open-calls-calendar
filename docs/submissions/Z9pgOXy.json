@@ -24,5 +24,7 @@
     "Are you the organiser?": "I’m the organiser",
     "I’ve included every fee I know about": "Yes, I have included all known fees"
   },
-  "status": "new"
+  "status": "needs-irina",
+  "note": "Mid Street Lab page shows no application deadline (form says 2027-01-10), proposed dates only to March 2027, and a £200 residency fee plus separate accommodation; terms sit behind the application form.",
+  "suggested_reply": "Thank you so much for sending the Mid Street Lab residency! Magpie only lists calls with a clear, confirmed deadline, and your page doesn't state one yet (only monthly dates and 'register interest'). If you add the application deadline and the full fees to the page, we'd be glad to take another look."
 }
