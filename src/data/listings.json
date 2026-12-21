@@ -7925,5 +7925,107 @@
     "image_url": "https://static.labiennale.org/cdn/ff/RSeAhAil40ER4ZrxsMPRSPoCMqO2wqFOlY3GdFHPk0k/1797438953/public/styles/full_screen_slide/public/musica/2025/1300x600/kamigaku-ensemble.jpg?itok=bfLMl0at",
     "source": "https://www.labiennale.org/en/music/2027/biennale-college-musica-2027-call",
     "added": "2026-12-20"
+  },
+  {
+    "id": "sound-maps-duets-online-2027",
+    "title": "Sound Maps | Duets: make a piece of music with someone across the world",
+    "organiser": "Dyski Access CIC",
+    "type": "Event",
+    "disciplines": [
+      "Music",
+      "Sound"
+    ],
+    "format": "Online",
+    "timezone": "Europe/London",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "start_date": "2027-01-04",
+    "deadline": "2027-01-03",
+    "eligibility": "Anyone 18 or over, anywhere in the world, beginners to experienced musicians and sound artists. No AI-generated music.",
+    "entry_fee": "Free",
+    "fee_details": "Free to take part; sign-up by Sunday 3 January 2027, pairs matched on Monday 4 January, finished pieces due 1 February",
+    "selected_fee": "None",
+    "selected_fee_details": "No fees. The finished album is a free download (pay-what-you-like donations go to Dyski's free residency places). You keep ownership of your piece.",
+    "prizes": [
+      "Paired with a collaborator in another country and a graphic score drawn from maps of your two places",
+      "Piece released on a free album with an online listening party in February 2027"
+    ],
+    "prize_kinds": [
+      "Publication",
+      "Other"
+    ],
+    "apply_url": "https://soundmaps.dyski.co/",
+    "image_url": "https://soundmaps.dyski.co/share.png?v=4",
+    "source": "https://soundmaps.dyski.co/",
+    "added": "2026-12-21"
+  },
+  {
+    "id": "yokna-sculpture-trail-2027",
+    "title": "Yokna Sculpture Trail 2027: call for outdoor sculpture",
+    "organiser": "Yoknapatawpha Arts Council, City of Oxford and University of Mississippi",
+    "type": "Open call",
+    "disciplines": [
+      "Sculpture"
+    ],
+    "format": "In person",
+    "timezone": "America/Chicago",
+    "city": "Oxford, Mississippi",
+    "country": "United States",
+    "region": "North America",
+    "venue": "Pat Lamar Park, Powerhouse Sculpture Garden, UM Sculpture Park and UM Museum",
+    "lat": 34.3665,
+    "lng": -89.5192,
+    "deadline": "2027-01-18",
+    "start_date": "2027-04-15",
+    "end_date": "2029-03-01",
+    "eligibility": "Artists 18+ who are legal residents of the United States; up to three existing outdoor sculptures made in the last five years",
+    "open_to": "Restricted",
+    "open_to_where": "USA only",
+    "entry_fee": "Free",
+    "fee_details": "No entry fee",
+    "selected_fee": "None",
+    "selected_fee_details": "No organiser fees. Selected artists pay their own travel, lodging, shipping and delivery to and from the site, and removal/storage costs after 1 April 2029; work must be outdoor-durable with a steel mounting plate.",
+    "prizes": [
+      "$3,000 stipend per selected sculpture ($1,500 on installation, $1,500 on removal)",
+      "Two-year outdoor exhibition in Oxford, Mississippi, 15 Apr 2027 to 1 Mar 2029"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Exhibition"
+    ],
+    "prize_value": 3000,
+    "currency": "USD",
+    "apply_url": "https://form.jotform.com/263284448119160",
+    "source": "https://www.oxfordarts.com/yst",
+    "added": "2026-12-21"
+  },
+  {
+    "id": "neuk-nd-artist-meet-up-january-2027",
+    "title": "Neuk ND Artist Meet-up: work sharing session (online)",
+    "organiser": "Neuk Collective",
+    "type": "Meetup",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "Online",
+    "timezone": "Europe/London",
+    "city": "",
+    "country": "United Kingdom",
+    "region": "UK",
+    "start_date": "2027-01-31",
+    "eligibility": "Neurodivergent artists across the UK (self-identified, no formal diagnosis needed) who take their practice seriously",
+    "entry_fee": "Free",
+    "fee_details": "Free; booking required on Humanitix to get the private link",
+    "selected_fee": "None",
+    "prizes": [],
+    "prize_kinds": [],
+    "apply_url": "https://events.humanitix.com/neuk-nd-artist-meet-up-january-2027",
+    "image_url": "https://images.humanitix.com/i/NvAwLrLASgGWA0A89ayn@seo-500.jpg",
+    "source": "https://events.humanitix.com/neuk-nd-artist-meet-up-january-2027",
+    "added": "2026-12-21",
+    "highlights": [
+      "Sun 31 Jan 2027, 6pm GMT (10am PST), online, closed captioning provided"
+    ]
   }
 ]
