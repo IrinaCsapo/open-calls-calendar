@@ -2676,5 +2676,71 @@
     "fee_details": "Admission to the museum and all exhibitions is free",
     "apply_url": "https://bronxmuseum.org/exhibition/woodswoman-method/",
     "source": "https://bronxmuseum.org/exhibition/woodswoman-method/"
+  },
+  {
+    "type": "Exhibition",
+    "format": "In person",
+    "selected_fee": "None",
+    "prizes": [],
+    "prize_kinds": [],
+    "added": "2026-12-22",
+    "disciplines": [
+      "Drawing"
+    ],
+    "timezone": "Europe/London",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "UK",
+    "id": "michael-landy-future-ruins-sir-john-soanes-museum",
+    "title": "Michael Landy: Future Ruins",
+    "organiser": "Sir John Soane's Museum",
+    "venue": "Sir John Soane's Museum",
+    "lat": 51.5171,
+    "lng": -0.1175,
+    "start_date": "2026-10-14",
+    "end_date": "2027-01-17",
+    "eligibility": "Drawings of iconic buildings in ruins by Michael Landy, shown for the first time in the museum that first inspired the series, alongside Gandy's 1798 watercolour of the Bank of England as a ruin.",
+    "entry_fee": "Free",
+    "fee_details": "Museum entry is free, no need to pre-book; the museum is closed Mon and Tue, and closed 4 to 12 January 2027 for conservation works",
+    "apply_url": "https://www.soane.org/exhibitions/michael-landy-future-ruins",
+    "source": "https://www.soane.org/exhibitions/michael-landy-future-ruins",
+    "image_url": "https://www.soane.org/sites/default/files/styles/meta_facebook/public/banners/Michael%20Landy%20John%20Soane%20in%20ruins%20web%20banner%20v8.png?itok=lXrkylgF",
+    "highlights": [
+      "Museum closed 4 to 12 Jan 2027, so only 13 to 17 Jan remain after the break"
+    ]
+  },
+  {
+    "type": "Exhibition",
+    "format": "In person",
+    "selected_fee": "None",
+    "prizes": [],
+    "prize_kinds": [],
+    "added": "2026-12-22",
+    "disciplines": [
+      "Painting"
+    ],
+    "timezone": "Europe/Paris",
+    "city": "Paris",
+    "country": "France",
+    "region": "Europe",
+    "id": "kerry-james-marshall-the-histories-mam-paris",
+    "title": "Kerry James Marshall: The Histories",
+    "organiser": "Musée d'Art Moderne de Paris",
+    "venue": "Musée d'Art Moderne de Paris",
+    "lat": 48.8645,
+    "lng": 2.2977,
+    "start_date": "2026-09-18",
+    "end_date": "2027-01-24",
+    "eligibility": "The first major retrospective in France of the American painter Kerry James Marshall, tracing his storytelling paintings of Black life and history.",
+    "entry_fee": "Paid",
+    "fee_amount": 17,
+    "currency": "EUR",
+    "fee_details": "€17 full price, €15 reduced, free under 18; booking required; Thursday late opening to 9:30pm",
+    "apply_url": "https://www.paris.fr/evenements/kerry-james-marshall-the-histories-117747",
+    "source": "https://www.paris.fr/evenements/kerry-james-marshall-the-histories-117747",
+    "image_url": "https://cdn.paris.fr/qfapv4/2026/08/18/huge-0d6e2afcb827e6cc7ccca4e4b7fa2dc7.jpg",
+    "highlights": [
+      "Open Tue to Sun, 10am to 6pm; Thursday until 9:30pm; closed Mondays"
+    ]
   }
 ]
