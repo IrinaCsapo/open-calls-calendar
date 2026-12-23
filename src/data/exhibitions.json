@@ -2742,5 +2742,75 @@
     "highlights": [
       "Open Tue to Sun, 10am to 6pm; Thursday until 9:30pm; closed Mondays"
     ]
+  },
+  {
+    "type": "Exhibition",
+    "format": "In person",
+    "selected_fee": "None",
+    "prizes": [],
+    "prize_kinds": [],
+    "added": "2026-12-23",
+    "disciplines": [
+      "Photography",
+      "Design"
+    ],
+    "timezone": "Europe/London",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "UK",
+    "id": "the-90s-art-and-fashion-tate-britain",
+    "title": "The 90s: Art and Fashion",
+    "organiser": "Tate Britain",
+    "venue": "Tate Britain",
+    "lat": 51.4909,
+    "lng": -0.1276,
+    "start_date": "2026-10-08",
+    "end_date": "2027-02-14",
+    "eligibility": "Curated by Edward Enninful, a look at 1990s British culture where art, design, fashion and photography fused, with images by photographers such as Juergen Teller.",
+    "entry_fee": "Paid",
+    "fee_amount": 22,
+    "currency": "GBP",
+    "fee_details": "£22 standard ticket, £20 concessions, £5 Tate Collective (16–25), free for Members; booking advised",
+    "apply_url": "https://www.tate.org.uk/whats-on/tate-britain/the-90s",
+    "source": "https://www.tate.org.uk/whats-on/tate-britain/the-90s",
+    "image_url": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Juergen_Teller_Young_Pink_Kate_London_1998_Jue.width-600.jpg",
+    "highlights": [
+      "Open daily 10am to 6pm; late opening until 10pm on Fri 12 Feb 2027"
+    ]
+  },
+  {
+    "type": "Exhibition",
+    "format": "In person",
+    "selected_fee": "None",
+    "prizes": [],
+    "prize_kinds": [],
+    "added": "2026-12-23",
+    "disciplines": [
+      "Painting",
+      "Design"
+    ],
+    "timezone": "Europe/London",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "UK",
+    "id": "vanessa-bell-duncan-grant-inside-bloomsbury-tate-britain",
+    "title": "Vanessa Bell & Duncan Grant: Inside Bloomsbury",
+    "organiser": "Tate Britain",
+    "venue": "Tate Britain",
+    "lat": 51.4909,
+    "lng": -0.1276,
+    "start_date": "2026-11-12",
+    "end_date": "2027-04-11",
+    "eligibility": "A major show of the Bloomsbury Group artists and partners, with over 300 works: portraits, still lives, landscapes, ceramics, textiles and decorative furniture.",
+    "entry_fee": "Paid",
+    "fee_amount": 20,
+    "currency": "GBP",
+    "fee_details": "£20 standard ticket, £19 concessions, £5 Tate Collective (16–25), free for Members; booking advised",
+    "apply_url": "https://www.tate.org.uk/whats-on/tate-britain/vanessa-bell-and-duncan-grant",
+    "source": "https://www.tate.org.uk/whats-on/tate-britain/vanessa-bell-and-duncan-grant",
+    "image_url": "https://media.tate.org.uk/aztate-prd-ew-dg-wgtail-st1-ctr-data/images/Tate_Website_-_VBDG_2.width-600.jpg",
+    "highlights": [
+      "Open daily 10am to 6pm; late opening until 10pm on Fri 12 Feb 2027"
+    ]
   }
 ]

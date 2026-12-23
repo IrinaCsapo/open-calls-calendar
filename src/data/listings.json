@@ -8222,5 +8222,158 @@
     "highlights": [
       "Sun 28 Feb 2027, 12pm CST (6pm GMT), on Zoom with closed captioning; drop in for part of the session"
     ]
+  },
+  {
+    "id": "rawground-open-call-2027-28-singapore",
+    "title": "RawGround 2027/28 Open Call: two new short films on movement",
+    "organiser": "RAW Moves",
+    "type": "Open call",
+    "disciplines": [
+      "Film & video",
+      "Performance"
+    ],
+    "format": "In person",
+    "timezone": "Asia/Singapore",
+    "city": "Singapore",
+    "country": "Singapore",
+    "region": "Asia",
+    "lat": 1.3521,
+    "lng": 103.8198,
+    "deadline": "2027-01-31",
+    "eligibility": "Local and international artists willing to experiment with movement through film; proposals for two new short films on the theme (Un)finished Work",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "fee_details": "Submission fee: FREE (RAW Moves open call page)",
+    "selected_fee": "None",
+    "selected_fee_details": "Selected artists receive artist fees (amount not stated on the page) to make two new films over a 12-week creation period; showcase in Singapore, January 2028",
+    "prizes": [
+      "Artist fees to create two new films (amount not stated)",
+      "12-week creation period with six dramaturgy sessions",
+      "Premiere in Singapore: installation exhibition, workshops and 7-day digital showcase"
+    ],
+    "prize_kinds": [
+      "Commission",
+      "Exhibition"
+    ],
+    "apply_url": "http://www.rawground.sg/open-call-27-28",
+    "image_url": "https://cdn.prod.website-files.com/6502874bdf991a8ccaedd6d0/6752f31b70f43248387a5a5f_00_RawGround_upscale%20RM.png",
+    "source": "http://www.rawground.sg/open-call-27-28",
+    "added": "2026-12-23",
+    "highlights": [
+      "ArtRabbit lists 31 Dec 2026; the organiser page says 31 Jan 2027, 23:59 SGT"
+    ]
+  },
+  {
+    "id": "jewish-contemporary-art-prize-2027",
+    "title": "Jewish Contemporary Art Prize 2027",
+    "organiser": "Jewish Culture Month (Board of Deputies of British Jews)",
+    "type": "Prize",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "In person",
+    "timezone": "Europe/London",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "UK",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "deadline": "2027-01-31",
+    "start_date": "2027-06-06",
+    "end_date": "2027-07-05",
+    "eligibility": "Visual artists aged 18+, UK residents, from any background, working in any contemporary visual art discipline; winner contributes a public-facing activity to Jewish Culture Month 2027 (6 Jun to 5 Jul)",
+    "open_to": "Restricted",
+    "open_to_where": "UK only",
+    "entry_fee": "Unknown",
+    "fee_details": "The prize page states no application fee or cost; applicants create a free-to-register account first, but the page does not say \"free\"",
+    "selected_fee": "None",
+    "selected_fee_details": "One £15,000 award; winner agrees a public-facing activity for Jewish Culture Month 2027",
+    "prizes": [
+      "£15,000 award (one winner)"
+    ],
+    "prize_kinds": [
+      "Cash"
+    ],
+    "prize_value": 15000,
+    "currency": "GBP",
+    "apply_url": "https://jewishculturemonth.org.uk/jewish-contemporary-art-prize-application/",
+    "image_url": "https://jewishculturemonth.org.uk/wp-content/uploads/2026/11/shutterstock_2510872187-scaled.jpg",
+    "source": "https://jewishculturemonth.org.uk/jewish-contemporary-art-prize-application/",
+    "added": "2026-12-23"
+  },
+  {
+    "id": "barbican-library-foyer-exhibitions-2027-28",
+    "title": "Barbican Library foyer exhibitions 2027/28: open call for UK artists",
+    "organiser": "Barbican Library (City of London)",
+    "type": "Open call",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "In person",
+    "timezone": "Europe/London",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "UK",
+    "venue": "Barbican Library, Barbican Centre",
+    "lat": 51.5204,
+    "lng": -0.0937,
+    "deadline": "2026-12-31",
+    "eligibility": "Individuals and groups of artists resident in the UK; priority for artists seeking a first exhibition in the City or without regular gallery access. Six month-long slots from May 2027 to March 2028",
+    "open_to": "Restricted",
+    "open_to_where": "UK only",
+    "entry_fee": "Free",
+    "fee_details": "No application fee: paper or email form with up to three A4 examples of work",
+    "selected_fee": "Yes",
+    "selected_fee_details": "£100 administration charge for every exhibition; 20% commission on sales; you mount and take down the show yourself (the library gives no installation help)",
+    "selected_fee_amount": 100,
+    "currency": "GBP",
+    "commercial": true,
+    "commission": "20% on sales",
+    "prizes": [
+      "About one month of free-to-visit exhibition space (the library sees about 800 visitors a day)"
+    ],
+    "prize_kinds": [
+      "Exhibition"
+    ],
+    "apply_url": "https://www.cityoflondon.gov.uk/assets/Services-DCCS/individual-application-2027-28.pdf",
+    "image_url": "https://www.cityoflondon.gov.uk/image-library/banners-1920-x-630/Services-DCCS/barbican-library-picture-fiction.x6be8844a.jpg?w=1200&q=70",
+    "source": "https://www.cityoflondon.gov.uk/assets/Services-DCCS/individual-application-2027-28.pdf",
+    "added": "2026-12-23",
+    "highlights": [
+      "Fewer slots than usual because of a library refurbishment starting November 2026"
+    ]
+  },
+  {
+    "id": "manifest-io-2027-open-call-london-berlin",
+    "title": "MANIFEST:IO 2027 Open Call: Encoding / Decoding (London and Berlin)",
+    "organiser": "MANIFEST:IO (TimeLab and 3AM:ENERGY)",
+    "type": "Open call",
+    "disciplines": [
+      "Sound",
+      "Digital art",
+      "Film & video",
+      "Performance"
+    ],
+    "format": "In person",
+    "timezone": "Europe/London",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "UK",
+    "lat": 51.5074,
+    "lng": -0.1278,
+    "deadline": "2027-01-15",
+    "eligibility": "Artists, designers, researchers and practitioners; spatial sound and sonic work emphasised, plus new media, electronic art, moving image, games and participatory work. Choose London (April 2027) or Berlin (June 2027)",
+    "entry_fee": "Free",
+    "fee_details": "Independent applicants (students included) free; applicants affiliated with a university (PhD, researcher, instructor, professor) pay €25",
+    "selected_fee": "None",
+    "selected_fee_details": "No artist fees (the festival is independent and artist-led). You must be able to travel to your chosen edition and may need your own technical equipment",
+    "prizes": [],
+    "prize_kinds": [],
+    "apply_url": "https://tally.so/r/1WVBQM",
+    "source": "https://tally.so/r/1WVBQM",
+    "added": "2026-12-23",
+    "highlights": [
+      "Berlin edition in June 2027; venues and exact dates still to be confirmed"
+    ]
   }
 ]
