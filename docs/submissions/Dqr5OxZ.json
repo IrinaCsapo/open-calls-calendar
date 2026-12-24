@@ -22,5 +22,7 @@
     "Are you the organiser?": "I’m the organiser",
     "I’ve included every fee I know about": "Yes, I have included all known fees"
   },
-  "status": "new"
+  "status": "added",
+  "listing_id": "galleria-tartaruga-nomadic-gallery-open-call-berlin-2027",
+  "note": "Checked the call PDF: free to apply and take part, shipping covered, no commission. Poster from the form saved to public/images."
 }
