@@ -2812,5 +2812,69 @@
     "highlights": [
       "Open daily 10am to 6pm; late opening until 10pm on Fri 12 Feb 2027"
     ]
+  },
+  {
+    "type": "Exhibition",
+    "format": "In person",
+    "selected_fee": "None",
+    "prizes": [],
+    "prize_kinds": [],
+    "added": "2026-12-24",
+    "disciplines": [
+      "Drawing"
+    ],
+    "timezone": "Europe/London",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "UK",
+    "id": "drawn-on-the-western-front-paul-sarrut-national-army-museum",
+    "title": "Drawn on the Western Front: Paul Sarrut and the Indian Army",
+    "organiser": "National Army Museum",
+    "venue": "National Army Museum, Chelsea",
+    "lat": 51.4875,
+    "lng": -0.1566,
+    "start_date": "2026-07-07",
+    "end_date": "2027-02-21",
+    "eligibility": "The first UK show devoted to French artist Paul Sarrut: over 50 First World War drawings and works on paper of Indian Army soldiers, shown with uniforms, photographs and medals.",
+    "entry_fee": "Free",
+    "fee_details": "Free exhibition",
+    "apply_url": "https://www.nam.ac.uk/whats-on/drawn-western-front-paul-sarrut-and-indian-army",
+    "source": "https://www.nam.ac.uk/whats-on/drawn-western-front-paul-sarrut-and-indian-army",
+    "image_url": "https://www.nam.ac.uk/sites/default/files/2026-05/293648_featured.jpg"
+  },
+  {
+    "type": "Exhibition",
+    "format": "In person",
+    "selected_fee": "None",
+    "prizes": [],
+    "prize_kinds": [],
+    "added": "2026-12-24",
+    "disciplines": [
+      "Sculpture",
+      "Drawing"
+    ],
+    "timezone": "Europe/Zurich",
+    "city": "Riehen (Basel)",
+    "country": "Switzerland",
+    "region": "Europe",
+    "id": "ruth-asawa-fondation-beyeler",
+    "title": "Ruth Asawa",
+    "organiser": "Fondation Beyeler",
+    "venue": "Fondation Beyeler",
+    "lat": 47.5882,
+    "lng": 7.6556,
+    "start_date": "2026-10-18",
+    "end_date": "2027-01-10",
+    "eligibility": "The first European retrospective of Ruth Asawa (1926–2013): wire and bronze sculptures, drawings, prints and paintings by the American artist who studied at Black Mountain College.",
+    "entry_fee": "Paid",
+    "fee_amount": 30,
+    "currency": "CHF",
+    "fee_details": "Adults CHF 30 (prices valid from 18.10.2026); visitors up to and including 25 free",
+    "apply_url": "https://www.fondationbeyeler.ch/en/exhibitions/ruth-asawa",
+    "source": "https://www.fondationbeyeler.ch/en/visit/tickets",
+    "image_url": "https://www.fondationbeyeler.ch/api/og?id=exhibition.3835&locale=en&v=mx2zml6o",
+    "highlights": [
+      "Open Monday–Sunday 10am–6pm, Wednesdays until 8pm"
+    ]
   }
 ]

@@ -8375,5 +8375,132 @@
     "highlights": [
       "Berlin edition in June 2027; venues and exact dates still to be confirmed"
     ]
+  },
+  {
+    "id": "placecraft-artist-in-residence-2027-secerana-croatia",
+    "title": "PlaceCRAFT Artist in Residence 2027 (Šećerana, Croatia)",
+    "organiser": "Baranja Development Agency (BARA) and Nansen Dialogue Centre, Interreg Danube Region",
+    "type": "Residency",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "In person",
+    "timezone": "Europe/Zagreb",
+    "city": "Beli Manastir",
+    "country": "Croatia",
+    "region": "Europe",
+    "venue": "Šećerana, Baranja",
+    "lat": 45.7706,
+    "lng": 18.6067,
+    "deadline": "2027-01-20",
+    "start_date": "2027-04-05",
+    "end_date": "2027-05-03",
+    "eligibility": "Artists, architects, designers, curators, researchers and cultural practitioners from eligible Danube Region countries and territories (Austria, Bosnia and Herzegovina, Bulgaria, Croatia, Czechia, parts of Germany, Hungary, Moldova, Montenegro, Romania, Serbia, Slovakia, Slovenia, parts of Ukraine). Individuals, pairs or collectives",
+    "open_to": "Restricted",
+    "open_to_where": "Danube Region countries only",
+    "entry_fee": "Free",
+    "fee_details": "No application fee is mentioned on the call page; the organiser confirmed it is free to apply",
+    "selected_fee": "None",
+    "selected_fee_details": "Accommodation provided; EUR 30 per day per participant plus EUR 700 production budget. Travel to Croatia is not mentioned on the call page",
+    "prizes": [
+      "Free accommodation for four weeks",
+      "EUR 30 per day per participant",
+      "EUR 700 for workshops, materials and production"
+    ],
+    "prize_kinds": [
+      "Residency",
+      "Cash"
+    ],
+    "apply_url": "https://www.bara-bm.hr/international-open-call-for-artists-placecraft-artist-in-residence-2027/",
+    "image_url": "https://www.bara-bm.hr/wp-content/uploads/2026/12/VIZUAL-S-PC-OZNAKOM.png",
+    "source": "https://www.bara-bm.hr/international-open-call-for-artists-placecraft-artist-in-residence-2027/",
+    "added": "2026-12-24",
+    "highlights": [
+      "Two participants selected; results by 1 February 2027"
+    ]
+  },
+  {
+    "id": "international-meeting-of-naive-artists-trebnje-2027",
+    "title": "60th International Meeting of Naïve Artists Trebnje 2027",
+    "organiser": "Gallery of Naïve Artists Trebnje (Centre for Education and Culture Trebnje)",
+    "type": "Residency",
+    "disciplines": [
+      "Painting",
+      "Sculpture"
+    ],
+    "format": "In person",
+    "timezone": "Europe/Ljubljana",
+    "city": "Trebnje",
+    "country": "Slovenia",
+    "region": "Europe",
+    "venue": "Gallery of Naïve Artists Trebnje",
+    "lat": 45.9078,
+    "lng": 15.0072,
+    "deadline": "2027-02-07",
+    "start_date": "2027-06-08",
+    "end_date": "2027-06-12",
+    "eligibility": "Self-taught painters and sculptors from any country, without an academic degree in painting or sculpture; photographers not eligible",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "fee_details": "No application fee mentioned in the call or rules; apply by email",
+    "selected_fee": "None",
+    "selected_fee_details": "Free accommodation, meals, basic materials and reimbursed travel (with receipts). Each artist must donate at least one work made at the Meeting to the gallery's collection; extra materials and accompanying persons' costs are your own",
+    "prizes": [
+      "EUR 2,000 gross Expert Jury Award",
+      "Solo exhibition at the Gallery of Naïve Artists Trebnje"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Exhibition"
+    ],
+    "prize_value": 2000,
+    "currency": "EUR",
+    "apply_url": "https://galerijatrebnje.si/en/open-call-60th-international-meeting/",
+    "image_url": "https://galerijatrebnje.si/wp-content/uploads/2026/12/GLST_60tabor_Bannerji_internet_12-2026_ArtRabbit_950x534px_EN.jpg",
+    "source": "https://galerijatrebnje.si/en/open-call-60th-international-meeting/",
+    "added": "2026-12-24",
+    "highlights": [
+      "Up to 10 artists selected, notified by 31 March 2027"
+    ]
+  },
+  {
+    "id": "fronteer-meet-the-locals-2027",
+    "title": "Meet the Locals 2027 open call (Fronteer Gallery, Sheffield)",
+    "organiser": "Fronteer Gallery",
+    "type": "Open call",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "In person",
+    "timezone": "Europe/London",
+    "city": "Sheffield",
+    "country": "United Kingdom",
+    "region": "UK",
+    "venue": "Fronteer Gallery, Orchard Square",
+    "lat": 53.3811,
+    "lng": -1.4701,
+    "deadline": "2027-01-09",
+    "start_date": "2027-02-02",
+    "end_date": "2027-02-11",
+    "eligibility": "Artists local to South Yorkshire and surrounding counties; any medium except audio or video; one work each",
+    "open_to": "Restricted",
+    "open_to_where": "South Yorkshire area only",
+    "entry_fee": "Free",
+    "fee_details": "Free to apply",
+    "selected_fee": "Yes",
+    "selected_fee_details": "£35 if selected (covers private view with free drinks, invigilation and promotion). 10% commission on sales. Returning work by post costs £4 handling plus postage",
+    "selected_fee_amount": 35,
+    "commercial": true,
+    "currency": "GBP",
+    "commission": "10% on sales",
+    "prizes": [],
+    "prize_kinds": [],
+    "apply_url": "https://www.curatorspace.com/opportunities/detail/meet-the-locals--exhibition--open-call/11381",
+    "image_url": "https://s3.eu-west-1.amazonaws.com/curatorspace.com/29087/opportunity/11381/image/165a20a23a60.jpg",
+    "source": "https://www.curatorspace.com/opportunities/detail/meet-the-locals--exhibition--open-call/11381",
+    "added": "2026-12-24",
+    "highlights": [
+      "Private view Sat 30 Jan 2027, 4–6pm; selected artists notified by 11 Jan"
+    ]
   }
 ]
