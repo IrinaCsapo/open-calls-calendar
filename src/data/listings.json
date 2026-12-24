@@ -8502,5 +8502,33 @@
     "highlights": [
       "Private view Sat 30 Jan 2027, 4–6pm; selected artists notified by 11 Jan"
     ]
+  },
+  {
+    "added": "2026-12-24",
+    "prize_kinds": [],
+    "prizes": [],
+    "id": "galleria-tartaruga-nomadic-gallery-open-call-berlin-2027",
+    "title": "galleria tartaruga Open Call: a nomadic gallery at Gallery Weekend Berlin",
+    "organiser": "galleria tartaruga (Angela Vareschi)",
+    "type": "Open call",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "In person",
+    "timezone": "Europe/Berlin",
+    "city": "Berlin",
+    "country": "Germany",
+    "region": "Europe",
+    "lat": 52.52,
+    "lng": 13.405,
+    "deadline": "2027-02-28",
+    "eligibility": "Artists in any medium whose work relates to reclaiming space (a voice for marginalised people, a third space to meet without consuming, housing). Work must fit the portable gallery (50 × 30 × 60 cm) and weigh under 2 kg; existing or new work. Apply by emailing one PDF with images or sketches, dimensions, weights and a short text to tartarugagalleria@gmail.com. The curator carries the gallery on her back to a different spot each day during Gallery Weekend Berlin, 30 April–2 May 2027",
+    "entry_fee": "Free",
+    "fee_details": "Free to apply and take part",
+    "selected_fee": "None",
+    "selected_fee_details": "Nothing to pay; shipping of the work is covered. No commission",
+    "apply_url": "https://drive.google.com/file/d/1Tth5tdw9q-1cEWGqlj2nneldVQxO20XK/view",
+    "image_url": "https://magpie.cool/images/galleria-tartaruga-open-call-berlin-2027.jpg",
+    "source": "https://drive.google.com/file/d/1Tth5tdw9q-1cEWGqlj2nneldVQxO20XK/view"
   }
 ]
