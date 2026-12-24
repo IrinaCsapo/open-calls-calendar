@@ -63,12 +63,25 @@ const key = process.env.BREVO_API_KEY;
 const listId = Number((process.env.BREVO_REMINDERS_LIST_ID ?? '').replace(/\D/g, ''));   // "#4" or "4"
 if (!key || !listId) { console.error('BREVO_API_KEY and BREVO_REMINDERS_LIST_ID must be set.'); process.exit(1); }
 
+// Brevo (behind Cloudflare) sometimes can't be reached for a minute or two, e.g. a 522 on 24 Dec 2026.
+// Retry only errors where the request never reached Brevo, so a reminder can't be sent twice.
+const RETRY = new Set([429, 502, 503, 522, 523]);
+const wait = (ms: number) => new Promise((r) => setTimeout(r, ms));
+
 async function brevo(method: string, path: string, body?: unknown) {
-  const res = await fetch(`https://api.brevo.com/v3${path}`, {
-    method,
-    headers: { 'api-key': key!, 'content-type': 'application/json', accept: 'application/json' },
-    body: body ? JSON.stringify(body) : undefined,
-  });
+  let res: Response | undefined;
+  for (const pause of [0, 30_000, 120_000]) {
+    if (pause) { console.log(`Brevo didn't answer, trying again in ${pause / 1000}s…`); await wait(pause); }
+    try {
+      res = await fetch(`https://api.brevo.com/v3${path}`, {
+        method,
+        headers: { 'api-key': key!, 'content-type': 'application/json', accept: 'application/json' },
+        body: body ? JSON.stringify(body) : undefined,
+      });
+    } catch (e) { if (method !== 'GET') throw e; continue; }   // network error: only safe to repeat a read
+    if (!RETRY.has(res.status)) break;
+  }
+  if (!res) throw new Error(`Brevo ${method} ${path.replace(/contacts\/[^/?]+@[^/?]+/, 'contacts/…')} could not be reached`);
   const text = await res.text();
   if (!res.ok) throw new Error(`Brevo ${method} ${path.replace(/contacts\/[^/?]+@[^/?]+/, 'contacts/…')} failed (${res.status}): ${text.replace(/[\w.+-]+@[\w-]+\.[\w.]+/g, '…')}`);
   return text ? JSON.parse(text) : {};
