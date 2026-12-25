@@ -8530,5 +8530,192 @@
     "apply_url": "https://drive.google.com/file/d/1Tth5tdw9q-1cEWGqlj2nneldVQxO20XK/view",
     "image_url": "https://magpie.cool/images/galleria-tartaruga-open-call-berlin-2027.jpg",
     "source": "https://drive.google.com/file/d/1Tth5tdw9q-1cEWGqlj2nneldVQxO20XK/view"
+  },
+  {
+    "id": "kolaj-poetryxcollage-virtual-residency-2027",
+    "title": "PoetryXCollage Virtual Residency: Page to Wall | Wall to Page",
+    "organiser": "Kolaj Institute",
+    "type": "Residency",
+    "disciplines": [
+      "Collage",
+      "Writing"
+    ],
+    "format": "Online",
+    "timezone": "America/Chicago",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "deadline": "2027-01-17",
+    "start_date": "2027-01-27",
+    "end_date": "2027-03-03",
+    "eligibility": "Artists and poets over 21, anywhere in the world, exploring the intersection of poetry and collage. Five weekly online sessions (Wednesdays 7–9pm EST), led by poet and collagist Jennifer Roche",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "fee_details": "No application fee listed. Early deadline applies; final deadline 2027-01-17",
+    "selected_fee": "Yes",
+    "selected_fee_details": "Residency cost is $600 USD per artist; a limited number of $250 grants are available to offset it",
+    "selected_fee_amount": 600,
+    "currency": "USD",
+    "prizes": [
+      "Invitation to submit work to the PoetryXCollage journal and the \"Page to Wall\" exhibition at Kolaj Institute Gallery, New Orleans (April–May 2027)"
+    ],
+    "prize_kinds": [
+      "Publication",
+      "Exhibition"
+    ],
+    "apply_url": "https://kolajmagazine.com/content/content/calls-for-artists/call-to-artists-poetryxcollage-residencies-spring-2027/",
+    "image_url": "https://kolajmagazine.com/content/wp-content/uploads/Poetry-Collage-2027-Mock-Up-3.jpg",
+    "source": "https://kolajmagazine.com/content/content/calls-for-artists/call-to-artists-poetryxcollage-residencies-spring-2027/",
+    "added": "2026-12-25"
+  },
+  {
+    "id": "kolaj-poetryxcollage-in-person-residency-new-orleans-2027",
+    "title": "PoetryXCollage In-Person Residency, New Orleans: Page to Wall | Wall to Page",
+    "organiser": "Kolaj Institute",
+    "type": "Residency",
+    "disciplines": [
+      "Collage",
+      "Writing"
+    ],
+    "format": "In person",
+    "timezone": "America/Chicago",
+    "city": "New Orleans",
+    "country": "USA",
+    "region": "North America",
+    "deadline": "2027-03-07",
+    "start_date": "2027-04-10",
+    "end_date": "2027-04-14",
+    "eligibility": "Artists and poets over 21, anywhere in the world, exploring the intersection of poetry and collage; 24-hour studio access, followed by the New Orleans Poetry Festival (15–18 April 2027). Virtual pre-meeting 31 March 2027",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "fee_details": "No application fee listed. Early deadline applies; final deadline 2027-03-07",
+    "selected_fee": "Yes",
+    "selected_fee_details": "Residency cost is $750 USD per artist; a limited number of $250 grants are available to offset it. Travel, accommodation and meals in New Orleans are paid by the artist",
+    "selected_fee_amount": 750,
+    "currency": "USD",
+    "prizes": [
+      "Invitation to submit work to the PoetryXCollage journal and the \"Page to Wall\" exhibition at Kolaj Institute Gallery, New Orleans (April–May 2027)"
+    ],
+    "prize_kinds": [
+      "Publication",
+      "Exhibition"
+    ],
+    "apply_url": "https://kolajmagazine.com/content/content/calls-for-artists/call-to-artists-poetryxcollage-residencies-spring-2027/#in-person-residency",
+    "image_url": "https://kolajmagazine.com/content/wp-content/uploads/Poetry-Collage-2027-Mock-Up-3.jpg",
+    "source": "https://kolajmagazine.com/content/content/calls-for-artists/call-to-artists-poetryxcollage-residencies-spring-2027/",
+    "added": "2026-12-25",
+    "lat": 29.9511,
+    "lng": -90.0715,
+    "venue": "Kolaj Institute Gallery"
+  },
+  {
+    "id": "arkabia-becas-creacion-investigacion-artistica-2027",
+    "title": "Arkabia Grants for Artistic Creation and Research (Álava)",
+    "organiser": "Arkabia and Fundación Vital Fundazioa",
+    "type": "Grant",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "In person",
+    "timezone": "Europe/Madrid",
+    "city": "Vitoria-Gasteiz",
+    "country": "Spain",
+    "region": "Europe",
+    "lat": 42.8467,
+    "lng": -2.6716,
+    "venue": "Arkabia",
+    "deadline": "2027-01-31",
+    "start_date": "2027-03-01",
+    "end_date": "2027-08-01",
+    "eligibility": "Individual artists or collectives born in, living in or working in Álava (proof required), available for the whole programme in Vitoria-Gasteiz. Three grants for situated artistic creation or research projects; application in Spanish or Basque (CV, project document, summary, budget)",
+    "open_to": "Restricted",
+    "open_to_where": "Álava (Spain) only",
+    "entry_fee": "Free",
+    "fee_details": "No fee on the official page or application form",
+    "selected_fee": "None",
+    "selected_fee_details": "Grant plus five months of professional support (1 March–1 August 2027); no participation fee stated",
+    "prizes": [
+      "Three grants: €10,000 gross for individuals, €15,000 for groups of two or more (amounts per local press, Gasteiz Hoy)",
+      "Five months of professional mentoring and a possible public presentation at Arkabia in late July 2027"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Mentoring",
+      "Exhibition"
+    ],
+    "prize_value": 15000,
+    "currency": "EUR",
+    "apply_url": "https://arkabia.eus/programa/becas-a-la-creacion-e-investigacion-artistica/",
+    "image_url": "https://arkabia.eus/wp-content/uploads/2026/11/IMAGEN-PERFIL-WEB-1920x1080.jpg",
+    "source": "https://arkabia.eus/programa/becas-a-la-creacion-e-investigacion-artistica/",
+    "added": "2026-12-25"
+  },
+  {
+    "id": "cut-me-up-magazine-issue-19-history-2027",
+    "title": "Cut Me Up Magazine Issue 19: History (collage call)",
+    "organiser": "Cut Me Up Magazine (guest curator Dr Freya Gowrley)",
+    "type": "Open call",
+    "disciplines": [
+      "Collage",
+      "Mixed media"
+    ],
+    "format": "Online",
+    "timezone": "America/New_York",
+    "city": "",
+    "country": "",
+    "region": "Global",
+    "deadline": "2027-04-01",
+    "eligibility": "Collage artists responding to the theme \"History\" by cutting up and transforming part of the previous issue (Cut Me Up Issue 18: The Fabric of the Just City). Portrait work, 10.25 × 8.25 in at 600 dpi. Issue 19 publishes 1 July 2027",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "fee_details": "No application fee, but artists are expected to buy the previous issue ($20) to cut up; PDFs only in special circumstances (per FAQ)",
+    "selected_fee": "Unknown",
+    "selected_fee_details": "Not stated on the submissions page or FAQ",
+    "prizes": [
+      "Publication in Cut Me Up Issue 19 (Summer 2027)"
+    ],
+    "prize_kinds": [
+      "Publication"
+    ],
+    "apply_url": "https://www.cutmeupmagazine.com/submissions",
+    "image_url": "https://images.squarespace-cdn.com/content/v1/5a6a59a1f9a61edd7c9b689e/bb3802ed-dfeb-4bc3-bfd2-8336fe251f12/Cut+Me+Up_018_Cover.jpg",
+    "source": "https://www.cutmeupmagazine.com/faq",
+    "added": "2026-12-25"
+  },
+  {
+    "id": "paper-ink-print-festival-artists-fair-2027",
+    "title": "Paper/Ink/Print Festival 2027: artists' fair stalls and programme",
+    "organiser": "Landmark Arts Centre",
+    "type": "Event",
+    "disciplines": [
+      "Printmaking",
+      "Craft",
+      "Collage"
+    ],
+    "format": "In person",
+    "timezone": "Europe/London",
+    "city": "Teddington",
+    "country": "United Kingdom",
+    "region": "UK",
+    "lat": 51.4233,
+    "lng": -0.3293,
+    "venue": "Landmark Arts Centre",
+    "deadline": "2027-01-05",
+    "start_date": "2027-03-20",
+    "end_date": "2027-03-21",
+    "eligibility": "UK-based individual artists, groups, collectives and small independent businesses making printmaking, artists' books, zines, papermaking and bookmaking. Apply for a stall in the artists' fair or to offer workshops, demonstrations or talks",
+    "entry_fee": "Unknown",
+    "fee_details": "No application fee shown on the CuratorSpace page; stall fees are charged if selected",
+    "selected_fee": "Yes",
+    "selected_fee_details": "One-off stall fee (incl. VAT): small table £72, large table £90, small stand £198, large stand £240 (open-ended £180 / £222). Exhibitors staff their own stand",
+    "selected_fee_amount": 72,
+    "currency": "GBP",
+    "commission": "None: stallholders keep 100% of sales",
+    "prizes": [],
+    "prize_kinds": [],
+    "apply_url": "https://www.curatorspace.com/opportunities/detail/paperinkprint-festival/11431",
+    "image_url": "https://s3.eu-west-1.amazonaws.com/curatorspace.com/14085/opportunity/11431/image/527b62b6579d0deb22827d76d63a60.jpg",
+    "source": "https://www.curatorspace.com/opportunities/detail/paperinkprint-festival/11431",
+    "added": "2026-12-25"
   }
 ]

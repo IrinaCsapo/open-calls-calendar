@@ -2876,5 +2876,73 @@
     "highlights": [
       "Open Monday–Sunday 10am–6pm, Wednesdays until 8pm"
     ]
+  },
+  {
+    "type": "Exhibition",
+    "format": "In person",
+    "selected_fee": "None",
+    "prizes": [],
+    "prize_kinds": [],
+    "added": "2026-12-25",
+    "disciplines": [
+      "Painting"
+    ],
+    "timezone": "Europe/London",
+    "city": "Perth",
+    "country": "United Kingdom",
+    "region": "UK",
+    "id": "lys-hansen-a-retrospective-perth-art-gallery",
+    "title": "Lys Hansen: A Retrospective",
+    "organiser": "Culture Perth & Kinross",
+    "venue": "Perth Art Gallery",
+    "lat": 56.3955,
+    "lng": -3.4307,
+    "start_date": "2026-11-27",
+    "end_date": "2027-12-23",
+    "eligibility": "A major retrospective for the 90th birthday year of Scottish figurative expressionist Lys Hansen: over 35 paintings and sculptures on memory, identity and conflict, plus a new work, The Brave and the Fallen (2026).",
+    "entry_fee": "Paid",
+    "fee_amount": 9,
+    "currency": "GBP",
+    "fee_details": "Adult £9, concession £7; booking essential",
+    "apply_url": "https://www.culturepk.org.uk/event/lys-hansen-a-retrospective/",
+    "source": "https://www.culturepk.org.uk/event/lys-hansen-a-retrospective/",
+    "image_url": "https://cdn.culturepk.org.uk/2026/10/lys-hansen-web-3000x3000px-1000x1000.jpg",
+    "highlights": [
+      "Artist tour with Lys Hansen, 18 Feb, 2–3pm (£20, booking essential)"
+    ]
+  },
+  {
+    "type": "Exhibition",
+    "format": "In person",
+    "selected_fee": "None",
+    "prizes": [],
+    "prize_kinds": [],
+    "added": "2026-12-25",
+    "disciplines": [
+      "Painting"
+    ],
+    "timezone": "Europe/London",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "UK",
+    "id": "robert-ryman-the-real-thing-barbican",
+    "title": "Robert Ryman: The Real Thing",
+    "organiser": "Barbican",
+    "venue": "Barbican Art Gallery",
+    "lat": 51.5202,
+    "lng": -0.0937,
+    "start_date": "2026-10-09",
+    "end_date": "2027-02-28",
+    "eligibility": "A major retrospective of the American painter Robert Ryman (1930–2019), showing how his white paintings explore surface, support, light and the physical presence of paint.",
+    "entry_fee": "Paid",
+    "fee_amount": 19,
+    "currency": "GBP",
+    "fee_details": "Standard £19 (+£1.50 transaction fee); Young Barbican (16–29) £6; members free",
+    "apply_url": "https://www.barbican.org.uk/whats-on/2026/event/robert-ryman-the-real-thing",
+    "source": "https://www.barbican.org.uk/whats-on/2026/event/robert-ryman-the-real-thing",
+    "image_url": "https://www.barbican.org.uk/sites/default/files/styles/large/public/images/2026-11/12.%20Robert%20Ryman%20The%20Real%20Thing%2C%20Installation%20view%2C%20Barbican%20Art%20Gallery.%20%28c%29%20Thomas%20Adank%20and%20Barbican%20Centre.jpg.avif?itok=nHRN-BLe",
+    "highlights": [
+      "Closed 24–26 Dec; open Sun 27 Dec 12–6pm"
+    ]
   }
 ]
