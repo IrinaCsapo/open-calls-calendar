@@ -2944,5 +2944,35 @@
     "highlights": [
       "Closed 24–26 Dec; open Sun 27 Dec 12–6pm"
     ]
+  },
+  {
+    "type": "Exhibition",
+    "format": "In person",
+    "selected_fee": "None",
+    "prizes": [],
+    "prize_kinds": [],
+    "added": "2026-12-26",
+    "disciplines": [
+      "Painting",
+      "Sculpture"
+    ],
+    "timezone": "Europe/London",
+    "city": "Margate",
+    "country": "United Kingdom",
+    "region": "UK",
+    "id": "nicole-eisenman-perpetual-motion-machine-turner-contemporary",
+    "title": "Nicole Eisenman: Perpetual Motion Machine with Museum Piece con Gas",
+    "organiser": "Turner Contemporary",
+    "venue": "Turner Contemporary, Rendezvous",
+    "lat": 51.3896,
+    "lng": 1.3779,
+    "start_date": "2026-11-14",
+    "end_date": "2027-04-11",
+    "eligibility": "A display of work by American artist Nicole Eisenman, who draws on figurative art and art history for incisive, often humorous observations on contemporary life.",
+    "entry_fee": "Free",
+    "fee_details": "Free entry, give what you can (gallery open Wed to Sun, 11am to 5pm)",
+    "apply_url": "https://turnercontemporary.org/whats-on/exhibitions/nicole-eisenman-perpetual-motion-machine-with-museum-piece-con-gas",
+    "source": "https://turnercontemporary.org/whats-on/exhibitions/nicole-eisenman-perpetual-motion-machine-with-museum-piece-con-gas",
+    "image_url": "https://turner-contemporary.transforms.svdcdn.com/production/uploads/Exhibitions/Nicole-Eisenman/5.-Installation-view-of-Nicole-Eisenman_-Perpetual-Motion-Machine-with-Museum-Piece-con-Gas-2026.-Courtesy-the-artist-and-Turner-Contemporary.-Photo_-Thierry-Bal.-%C2%A9-Turner-Contemporary.JPG?w=1200&h=630&q=82&auto=format&fit=crop&crop=focalpoint&fp-x=0.7132&fp-y=0.5797&dm=1794660670&s=cc7116486b7edd87af9fe2ec5358763c"
   }
 ]
