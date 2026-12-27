@@ -2974,5 +2974,110 @@
     "apply_url": "https://turnercontemporary.org/whats-on/exhibitions/nicole-eisenman-perpetual-motion-machine-with-museum-piece-con-gas",
     "source": "https://turnercontemporary.org/whats-on/exhibitions/nicole-eisenman-perpetual-motion-machine-with-museum-piece-con-gas",
     "image_url": "https://turner-contemporary.transforms.svdcdn.com/production/uploads/Exhibitions/Nicole-Eisenman/5.-Installation-view-of-Nicole-Eisenman_-Perpetual-Motion-Machine-with-Museum-Piece-con-Gas-2026.-Courtesy-the-artist-and-Turner-Contemporary.-Photo_-Thierry-Bal.-%C2%A9-Turner-Contemporary.JPG?w=1200&h=630&q=82&auto=format&fit=crop&crop=focalpoint&fp-x=0.7132&fp-y=0.5797&dm=1794660670&s=cc7116486b7edd87af9fe2ec5358763c"
+  },
+  {
+    "type": "Exhibition",
+    "format": "In person",
+    "selected_fee": "None",
+    "prizes": [],
+    "prize_kinds": [],
+    "added": "2026-12-27",
+    "entry_fee": "Paid",
+    "id": "monir-shahroudy-farmanfarmaian-tehran-new-york-moderna-museet",
+    "title": "Monir Shahroudy Farmanfarmaian: Tehran/New York",
+    "organiser": "Moderna Museet",
+    "disciplines": [
+      "Sculpture",
+      "Mixed media",
+      "Drawing"
+    ],
+    "timezone": "Europe/Stockholm",
+    "city": "Stockholm",
+    "country": "Sweden",
+    "region": "Europe",
+    "venue": "Moderna Museet, Skeppsholmen",
+    "lat": 59.326,
+    "lng": 18.084,
+    "start_date": "2026-10-03",
+    "end_date": "2027-02-28",
+    "eligibility": "About one hundred works from 1970 to 2015 by the Iranian artist: mirror mosaics, sculptural assemblages, collages, drawings and her 'Heartache Boxes'.",
+    "fee_amount": 170,
+    "currency": "SEK",
+    "fee_details": "Regular 170 SEK, reduced 140 SEK; free for ages 18 and under; free on Fridays 18–20",
+    "highlights": [
+      "Free admission on Fridays, 18–20"
+    ],
+    "apply_url": "https://www.modernamuseet.se/en/stockholm/exhibitions/monir-shahroudy-farmanfarmaian/",
+    "source": "https://www.modernamuseet.se/en/stockholm/exhibitions/monir-shahroudy-farmanfarmaian/",
+    "image_url": "https://www.modernamuseet.se/app/uploads/2026/10/MM_MSF_Portrait-NEW-scaled.jpg"
+  },
+  {
+    "type": "Exhibition",
+    "format": "In person",
+    "selected_fee": "None",
+    "prizes": [],
+    "prize_kinds": [],
+    "added": "2026-12-27",
+    "entry_fee": "Paid",
+    "id": "jan-hafstrom-the-lost-world-moderna-museet",
+    "title": "Jan Håfström: The Lost World",
+    "organiser": "Moderna Museet",
+    "disciplines": [
+      "Any medium"
+    ],
+    "timezone": "Europe/Stockholm",
+    "city": "Stockholm",
+    "country": "Sweden",
+    "region": "Europe",
+    "venue": "Moderna Museet, Skeppsholmen",
+    "lat": 59.326,
+    "lng": 18.084,
+    "start_date": "2026-10-17",
+    "end_date": "2027-03-14",
+    "eligibility": "Works from Jan Håfström's studio practice since the 1960s, where recurring themes link new works with earlier ones, by the Swedish artist (b. 1937).",
+    "fee_amount": 170,
+    "currency": "SEK",
+    "fee_details": "Regular 170 SEK, reduced 140 SEK; free for ages 18 and under; free on Fridays 18–20",
+    "highlights": [
+      "Free admission on Fridays, 18–20"
+    ],
+    "apply_url": "https://www.modernamuseet.se/en/stockholm/exhibitions/jan-hafstrom-2026/",
+    "source": "https://www.modernamuseet.se/en/stockholm/exhibitions/jan-hafstrom-2026/",
+    "image_url": "https://www.modernamuseet.se/app/uploads/2026/10/2026-Jan-Hafstrom_press_17-1.jpg"
+  },
+  {
+    "type": "Exhibition",
+    "format": "In person",
+    "selected_fee": "None",
+    "prizes": [],
+    "prize_kinds": [],
+    "added": "2026-12-27",
+    "entry_fee": "Paid",
+    "id": "remedios-varo-painting-magic-moderna-museet",
+    "title": "Remedios Varo: Painting Magic",
+    "organiser": "Moderna Museet",
+    "disciplines": [
+      "Painting",
+      "Drawing"
+    ],
+    "timezone": "Europe/Stockholm",
+    "city": "Stockholm",
+    "country": "Sweden",
+    "region": "Europe",
+    "venue": "Moderna Museet, Skeppsholmen",
+    "lat": 59.326,
+    "lng": 18.084,
+    "start_date": "2027-02-20",
+    "end_date": "2027-05-09",
+    "eligibility": "The first retrospective in Europe of the Spanish-Mexican artist Remedios Varo (1908–1963): around 70 paintings plus drawings, collages, notebooks and tarot materials.",
+    "fee_amount": 170,
+    "currency": "SEK",
+    "fee_details": "Regular 170 SEK, reduced 140 SEK; free for ages 18 and under; free on Fridays 18–20",
+    "highlights": [
+      "Free admission on Fridays, 18–20"
+    ],
+    "apply_url": "https://www.modernamuseet.se/en/stockholm/exhibitions/remedios-varo/",
+    "source": "https://www.modernamuseet.se/en/stockholm/exhibitions/remedios-varo/",
+    "image_url": "https://www.modernamuseet.se/app/uploads/2026/12/MM_Remedios-Varo_The-Juggler_The-Magician-1.jpg"
   }
 ]
