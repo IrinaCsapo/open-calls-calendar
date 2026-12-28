@@ -23,5 +23,7 @@
     "Are you the organiser?": "I’m the organiser",
     "I’ve included every fee I know about": "Yes, I have included all known fees"
   },
-  "status": "new"
+  "status": "needs-irina",
+  "note": "Botflix submit page (botflix.tv/festival/submit) says 'draft/test mode, live payments are disabled'; US$30 fee, robot-themed AI films only, small commercial TV operation. Not clearly open or a genuine opportunity yet.",
+  "suggested_reply": "Thank you for sending Botflix in! Your submission page currently says it is in test mode with payments disabled, and the festival is limited to robot-themed AI films, so we can't list it on Magpie just yet. If it goes fully live with the rules and fees stated, please send it again and we'll take another look."
 }

@@ -9042,5 +9042,48 @@
     "image_url": "https://static.wixstatic.com/media/8283e0_45d57a77156a44b3b46cf80ffc70e7c1%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/8283e0_45d57a77156a44b3b46cf80ffc70e7c1%7Emv2.jpg",
     "source": "https://www.labrndculture.com/open-call",
     "added": "2026-12-28"
+  },
+  {
+    "id": "design-for-climate-villa-karo-residency-2027",
+    "title": "Design for Climate Residency 2027 (British Council x Villa Karo)",
+    "organiser": "British Council / Villa Karo (Finnish Institute for West Africa)",
+    "type": "Residency",
+    "disciplines": [
+      "Design"
+    ],
+    "format": "In person",
+    "timezone": "Africa/Porto-Novo",
+    "city": "Grand-Popo",
+    "country": "Benin",
+    "region": "Africa",
+    "venue": "Villa Karo",
+    "lat": 6.2833,
+    "lng": 1.8167,
+    "deadline": "2027-01-04",
+    "start_date": "2027-08-16",
+    "end_date": "2027-10-10",
+    "eligibility": "Designers based in the UK, Nigeria or Ghana; early-career and established practitioners welcome. Two residents (one UK, one West Africa) work together for eight weeks",
+    "open_to": "Restricted",
+    "open_to_where": "UK, Nigeria and Ghana only",
+    "open_to_who": "Designers",
+    "entry_fee": "Free",
+    "fee_details": "No application fee",
+    "selected_fee": "None",
+    "selected_fee_details": "Residency free of charge, with return travel to Benin and a £1,000 stipend",
+    "prizes": [
+      "Eight-week residency at Villa Karo, free of charge",
+      "Return travel to Benin",
+      "£1,000 stipend"
+    ],
+    "prize_kinds": [
+      "Residency",
+      "Cash"
+    ],
+    "prize_value": 1000,
+    "currency": "GBP",
+    "apply_url": "https://apply.villakaro.org/apply/design4climate",
+    "image_url": "https://arts.britishcouncil.org/sites/default/files/styles/single_signpost_image/public/banner-images/Opportunity-Design-For-Climate-2560x1290.jpg",
+    "source": "https://arts.britishcouncil.org/node/283",
+    "added": "2026-12-28"
   }
 ]
