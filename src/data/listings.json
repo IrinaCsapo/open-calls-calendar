@@ -9085,5 +9085,88 @@
     "image_url": "https://arts.britishcouncil.org/sites/default/files/styles/single_signpost_image/public/banner-images/Opportunity-Design-For-Climate-2560x1290.jpg",
     "source": "https://arts.britishcouncil.org/node/283",
     "added": "2026-12-28"
+  },
+  {
+    "id": "hari-art-prize-hong-kong-2027",
+    "title": "The Hari Art Prize Hong Kong 2027",
+    "organiser": "The Hari Hong Kong (Harilela Hotels)",
+    "type": "Prize",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "In person",
+    "timezone": "Asia/Hong_Kong",
+    "city": "Hong Kong",
+    "country": "Hong Kong",
+    "region": "Asia",
+    "venue": "The Hari Hong Kong",
+    "lat": 22.2783,
+    "lng": 114.1747,
+    "deadline": "2027-01-15",
+    "eligibility": "Self-taught artists and art school graduates based in Hong Kong. Work that can hang on a wall or sit on a plinth, up to 200 x 200cm (no video or large installations)",
+    "open_to": "Restricted",
+    "open_to_where": "Hong Kong only",
+    "entry_fee": "Free",
+    "fee_details": "The prize page says it is free to enter",
+    "selected_fee": "None",
+    "selected_fee_details": "No fee stated for shortlisted artists; shortlisted work is shown for six months in the hotel lobby. Delivery costs are not stated",
+    "commission": "None: artists keep all proceeds if work sells",
+    "prizes": [
+      "HK$100,000 for the winner",
+      "HK$20,000 for each of two runners-up",
+      "Six-month exhibition at The Hari Hong Kong for shortlisted artists"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Exhibition"
+    ],
+    "prize_value": 100000,
+    "currency": "HKD",
+    "apply_url": "https://thehariartprize.com",
+    "image_url": "https://thehariartprize.com/internal/assets/CVltb3hkvyFYpMUYeTQQwUQbA.png",
+    "source": "https://thehariartprize.com",
+    "added": "2026-12-29"
+  },
+  {
+    "id": "plein-air-at-delamore-commission-2027",
+    "title": "Plein Air at Delamore: paid commission for plein air artists",
+    "organiser": "Delamore Arts (Artizan Gallery)",
+    "type": "Commission",
+    "disciplines": [
+      "Painting",
+      "Drawing",
+      "Printmaking",
+      "Digital art"
+    ],
+    "format": "In person",
+    "timezone": "Europe/London",
+    "city": "Ivybridge",
+    "country": "United Kingdom",
+    "region": "UK",
+    "venue": "Delamore Estate, Devon",
+    "lat": 50.3896,
+    "lng": -3.9189,
+    "deadline": "2027-01-10",
+    "start_date": "2027-05-01",
+    "end_date": "2027-05-02",
+    "eligibility": "Artists with a plein air / open air practice and evidence of painting on location and engaging with audiences",
+    "entry_fee": "Free",
+    "fee_details": "No submission fee shown on the CuratorSpace call",
+    "selected_fee": "None",
+    "selected_fee_details": "Artists are paid £180. Commissioned artists compete free in the Delamore Open (others pay to set up). You must hold your own public liability insurance",
+    "commission": "35% on sales of works displayed commercially or sold during the event",
+    "prizes": [
+      "£180 artist fee (plus a soup lunch on day 1)",
+      "Free entry to the Delamore Open paint-off, which has judged cash prizes"
+    ],
+    "prize_kinds": [
+      "Cash"
+    ],
+    "prize_value": 180,
+    "currency": "GBP",
+    "apply_url": "https://www.curatorspace.com/opportunities/detail/plein-air-at-delamore-call-for-artists/11307",
+    "image_url": "https://s3.eu-west-1.amazonaws.com/curatorspace.com/11546/opportunity/11307/image/033c437a56a6a2b7a3a6.jpg",
+    "source": "https://www.curatorspace.com/opportunities/detail/plein-air-at-delamore-call-for-artists/11307",
+    "added": "2026-12-29"
   }
 ]
