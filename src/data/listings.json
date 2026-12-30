@@ -9247,5 +9247,109 @@
     "highlights": [
       "Entrants keep all publication rights; winners may be asked to appear in the contest anthology"
     ]
+  },
+  {
+    "id": "studies-in-place-casa-kudu-residency-costa-rica-2027",
+    "title": "Studies in Place: Summer 2027 Artist Residency at Casa Kudu",
+    "organiser": "Casa Kudu",
+    "type": "Residency",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "In person",
+    "timezone": "America/Costa_Rica",
+    "city": "Santiago",
+    "country": "Costa Rica",
+    "region": "LatAm",
+    "venue": "Casa Kudu",
+    "lat": 9.6701,
+    "lng": -85.1783,
+    "deadline": "2027-02-15",
+    "eligibility": "Artists, photographers, architects, landscape designers, ecological practitioners, writers and interdisciplinary creatives, emerging or established, alone or as a team. Proposals that engage with the natural or built environment. Three weeks in summer 2027, dates agreed with the selected artists",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "fee_details": "No application fee, per the organiser",
+    "selected_fee": "None",
+    "selected_fee_details": "No residency fee: accommodation, use of the house and cleaning are free. The call doesn't mention help with travel, food or materials costs, so ask before you apply",
+    "prizes": [
+      "Three weeks of free accommodation at Casa Kudu for three artists or teams, with an artist talk and closing reception"
+    ],
+    "prize_kinds": [
+      "Residency"
+    ],
+    "apply_url": "https://casakudu.com/apply/",
+    "image_url": "https://casakudu.com/hillside.webp",
+    "source": "https://casakudu.com/in-residence/",
+    "added": "2026-12-30"
+  },
+  {
+    "organiser": "The Fifth Corner Literary Society",
+    "type": "Prize",
+    "disciplines": [
+      "Writing"
+    ],
+    "format": "Online",
+    "timezone": "America/Vancouver",
+    "city": "",
+    "country": "Canada",
+    "region": "Global",
+    "deadline": "2027-01-31",
+    "open_to": "Worldwide",
+    "entry_fee": "Paid",
+    "currency": "CAD",
+    "selected_fee": "None",
+    "source": "https://thefifthcorner.ca/prizes/",
+    "added": "2026-12-30",
+    "id": "fifth-corner-dark-fiction-prize-spring-2027",
+    "title": "The Fifth Corner Dark Fiction Prize, Spring 2027",
+    "fee_amount": 29,
+    "fee_details": "CA$29 per story",
+    "eligibility": "Writers worldwide. One unpublished story in English of up to 4,000 words per entry: literary horror, dark, speculative or cross-genre fiction. Closes 9 p.m. Pacific time (5 a.m. on 1 February in the UK)",
+    "prizes": [
+      "CA$1,500, publication in The Fifth Corner with commissioned artwork, and an introductory call with literary agent Laura Cameron",
+      "Shortlisted stories: CA$150 and publication with commissioned artwork"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Publication"
+    ],
+    "prize_value": 1500,
+    "apply_url": "https://thefifthcornerliterarysociety.submittable.com/submit/378075/dark-fiction-prize-spring-2027-1-500",
+    "image_url": "https://magpie.cool/images/fifth-corner-dark-fiction-prize-spring-2027.jpg"
+  },
+  {
+    "organiser": "The Fifth Corner Literary Society",
+    "type": "Prize",
+    "disciplines": [
+      "Writing"
+    ],
+    "format": "Online",
+    "timezone": "America/Vancouver",
+    "city": "",
+    "country": "Canada",
+    "region": "Global",
+    "deadline": "2027-01-31",
+    "open_to": "Worldwide",
+    "entry_fee": "Paid",
+    "currency": "CAD",
+    "selected_fee": "None",
+    "source": "https://thefifthcorner.ca/prizes/",
+    "added": "2026-12-30",
+    "id": "fifth-corner-coda-poet-prize-spring-2027",
+    "title": "The Fifth Corner CODA Poet Prize, Spring 2027",
+    "fee_amount": 14,
+    "fee_details": "CA$14 per poem",
+    "eligibility": "Poets worldwide. One unpublished poem in English per entry, no fixed length limit. Guest judge Sean G. Meggeson. Closes 9 p.m. Pacific time (5 a.m. on 1 February in the UK)",
+    "prizes": [
+      "CA$500, publication as the issue's closing poem and in the annual CODA anthology, and a contributor feature",
+      "Shortlisted poets: CA$100 and publication in the annual CODA anthology"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Publication"
+    ],
+    "prize_value": 500,
+    "apply_url": "https://thefifthcornerliterarysociety.submittable.com/submit/378074/coda-poet-prize-spring-2027-500",
+    "image_url": "https://magpie.cool/images/fifth-corner-coda-poet-prize-spring-2027.jpg"
   }
 ]
