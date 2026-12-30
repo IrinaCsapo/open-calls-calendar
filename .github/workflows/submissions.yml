@@ -51,6 +51,8 @@ jobs:
           if [ -n "$TALLY_API_KEY" ] || [ "${{ inputs.test }}" = "true" ] || [ "${{ inputs.send_to != '' && inputs.send_to != null }}" = "true" ]; then echo "ok=1" >> "$GITHUB_OUTPUT"; else echo "Not set up yet: add the TALLY_API_KEY secret (docs/submissions/README.md)."; fi
       - if: steps.ready.outputs.ok == '1'
         uses: actions/checkout@v4
+        with:
+          ref: main   # the latest files, not the commit that started the run: a queued run must see who was already thanked
       - if: steps.ready.outputs.ok == '1'
         uses: actions/setup-node@v4
         with:
