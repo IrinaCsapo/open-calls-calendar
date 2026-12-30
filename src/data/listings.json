@@ -9168,5 +9168,84 @@
     "image_url": "https://s3.eu-west-1.amazonaws.com/curatorspace.com/11546/opportunity/11307/image/033c437a56a6a2b7a3a6.jpg",
     "source": "https://www.curatorspace.com/opportunities/detail/plein-air-at-delamore-call-for-artists/11307",
     "added": "2026-12-29"
+  },
+  {
+    "id": "world-illustration-awards-2027",
+    "title": "World Illustration Awards 2027",
+    "organiser": "Association of Illustrators (AOI) with the Directory of Illustration",
+    "type": "Prize",
+    "disciplines": [
+      "Illustration"
+    ],
+    "format": "Online",
+    "timezone": "Europe/London",
+    "city": "",
+    "country": "United Kingdom",
+    "region": "Global",
+    "deadline": "2027-02-17",
+    "eligibility": "Professional and New Talent illustrators (individuals or collectives), 18+; commissioners, agents and tutors may enter on an illustrator's behalf. Work created or commissioned between 1 Jan 2026 and 17 Feb 2027. Entries from Russia, Belarus and Russian-occupied Ukraine are not accepted (UK sanctions).",
+    "open_to": "Worldwide",
+    "entry_fee": "Paid",
+    "fee_amount": 36,
+    "currency": "GBP",
+    "fee_details": "£36 per single entry, £53 per multiple entry (€43/€63, $47/$70). Early bird 10% off until 15 Jan 2027; AOI members 20% off. 40 free bursary entries for illustrators who can't afford the fee",
+    "selected_fee": "Unknown",
+    "selected_fee_details": "The terms and conditions list no costs for shortlisted or winning entrants, but don't say outright that there are none",
+    "prizes": [
+      "£2,000 Overall Professional Winner",
+      "£1,000 Overall New Talent Winner",
+      "20 Category Winners, 20 Highly Commended, 4 Cross-Category awards (various prizes)",
+      "200 shortlisted and 500 longlisted projects featured; touring exhibition"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Exhibition",
+      "Mentoring"
+    ],
+    "prize_value": 2000,
+    "apply_url": "https://worldillustrationawards.com/",
+    "image_url": "https://imagedelivery.net/02vYSQfLRblc9N7aAcvddQ/2026/01/Yudan_Ding_WARMENG_Picture1.jpg/public",
+    "source": "https://worldillustrationawards.com/",
+    "added": "2026-12-30"
+  },
+  {
+    "id": "illustrators-of-the-future-q1-2027",
+    "title": "Illustrators of the Future Contest (1st quarter 2027)",
+    "organiser": "Writers & Illustrators of the Future (Galaxy Press)",
+    "type": "Prize",
+    "disciplines": [
+      "Illustration",
+      "Digital art",
+      "Drawing",
+      "Painting"
+    ],
+    "format": "Online",
+    "timezone": "America/Los_Angeles",
+    "city": "",
+    "country": "United States",
+    "region": "Global",
+    "deadline": "2026-12-31",
+    "eligibility": "New and amateur science fiction and fantasy artists from any country (written English needed). Generally not for artists already paid for more than three black-and-white story illustrations or one process-colour painting in widely distributed media. No AI art. Submit three original pieces; one entry per quarter.",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "fee_details": "No entry fee. Hardcopy entries need a stamped return envelope; electronic entry has no stated cost",
+    "selected_fee": "None",
+    "selected_fee_details": "Quarterly winners are invited to the awards ceremony with travel and hotel paid by the contest, plus a free illustrator workshop",
+    "prizes": [
+      "Three $500 prizes each quarter, plus trophy",
+      "Annual Grand Prize (Golden Brush Award): additional $5,000"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Publication"
+    ],
+    "prize_value": 5000,
+    "currency": "USD",
+    "apply_url": "https://webportalapp.com/sp/illustrators",
+    "source": "https://writersofthefuture.com/enter-the-illustrator-contest/",
+    "added": "2026-12-30",
+    "highlights": [
+      "Entrants keep all publication rights; winners may be asked to appear in the contest anthology"
+    ]
   }
 ]

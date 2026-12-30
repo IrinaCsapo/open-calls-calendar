@@ -3143,5 +3143,71 @@
     "apply_url": "https://www.mumok.at/en/exhibitions/push-and-pull",
     "source": "https://www.mumok.at/en/exhibitions/push-and-pull",
     "image_url": "https://www.mumok.at/fileadmin/Bibliothek/05_Ausstellungen_Publikationen/EOE_in_2026/2026_Push_and_Pull/PANA4718.jpg"
+  },
+  {
+    "type": "Exhibition",
+    "format": "In person",
+    "selected_fee": "None",
+    "prizes": [],
+    "prize_kinds": [],
+    "added": "2026-12-30",
+    "disciplines": [
+      "Photography"
+    ],
+    "entry_fee": "Paid",
+    "currency": "EUR",
+    "id": "carrie-mae-weems-the-heart-of-the-matter-co-berlin",
+    "title": "Carrie Mae Weems: The Heart of the Matter",
+    "organiser": "C/O Berlin",
+    "timezone": "Europe/Berlin",
+    "city": "Berlin",
+    "country": "Germany",
+    "region": "Europe",
+    "venue": "C/O Berlin, Amerika Haus, Hardenbergstraße 22–24",
+    "lat": 52.5066,
+    "lng": 13.3318,
+    "start_date": "2026-09-12",
+    "end_date": "2027-02-03",
+    "eligibility": "A major survey of the American photographer and artist Carrie Mae Weems, including her Kitchen Table Series.",
+    "fee_amount": 15,
+    "fee_details": "Regular admission €15; free for visitors up to 18",
+    "highlights": [
+      "After-Work Tour + Drink, Thu 7 Jan 2027 (price not stated on the venue page)",
+      "Public guided tours at weekends: 14:00 in German, 15:30 in English, included with admission"
+    ],
+    "apply_url": "https://co-berlin.org/en/programm/ausstellungen/carrie-mae-weems",
+    "source": "https://co-berlin.org/en/programm/ausstellungen/carrie-mae-weems",
+    "image_url": "https://co-berlin.org/sites/default/files/styles/pt_frontpage_slider/public/2026-08/04_Carrie_Mae_Weems_Untitled_Man_Reading_Newspaper_1990_Kitchen_Table_Series_The_Heart_of_the_Matter.jpg"
+  },
+  {
+    "type": "Exhibition",
+    "format": "In person",
+    "selected_fee": "None",
+    "prizes": [],
+    "prize_kinds": [],
+    "added": "2026-12-30",
+    "disciplines": [
+      "Photography"
+    ],
+    "entry_fee": "Paid",
+    "currency": "EUR",
+    "id": "penn-and-fashion-mep-paris",
+    "title": "Penn & Fashion",
+    "organiser": "Maison Européenne de la Photographie (MEP)",
+    "timezone": "Europe/Paris",
+    "city": "Paris",
+    "country": "France",
+    "region": "Europe",
+    "venue": "Maison Européenne de la Photographie, 5/7 rue de Fourcy",
+    "lat": 48.8553,
+    "lng": 2.3615,
+    "start_date": "2026-09-30",
+    "end_date": "2027-01-17",
+    "eligibility": "An exhibition on Irving Penn's fashion photography, shown alongside David Gilbert's Apparitions in the Studio.",
+    "fee_amount": 13,
+    "fee_details": "On-site full price €13 (reduced €8); online full price €14 (reduced €9). Reduced for under 25s, students, teachers and registered artist-authors",
+    "apply_url": "https://www.mep-fr.org/en/event/penn-fashion/",
+    "source": "https://www.mep-fr.org/en/visit/",
+    "image_url": "https://www.mep-fr.org/wp-content/thumbnails/uploads/2026/07/naomi-sims-in-scarf-scaled-tt-width-2534-height-2560-bgcolor-ffffff-lazyload-1.jpeg"
   }
 ]

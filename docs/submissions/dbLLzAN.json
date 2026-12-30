@@ -23,5 +23,7 @@
     "Are you the organiser?": "I’m the organiser",
     "I’ve included every fee I know about": "Yes, I have included all known fees"
   },
-  "status": "new"
+  "status": "needs-irina",
+  "note": "Checked casakudu.com/apply: deadline 15 Feb 2027 confirmed, but the page does not state any fees (application fee, or what selected artists pay for flights, food or other costs) or the number of places; the 'complimentary accommodation' claim is only in the form.",
+  "suggested_reply": "Thank you so much for sending Studies in Place at Casa Kudu, it looks like a lovely residency. Magpie lists only calls where the organiser's own page spells out every cost, and your apply page doesn't yet say whether there is an application fee or what residents cover (flights, food, etc.). If you add a short line like 'No application fee; accommodation is free; residents pay their own travel and meals', we'd be glad to list it."
 }
