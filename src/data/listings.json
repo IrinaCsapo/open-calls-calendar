@@ -9351,5 +9351,42 @@
     "prize_value": 500,
     "apply_url": "https://thefifthcornerliterarysociety.submittable.com/submit/378074/coda-poet-prize-spring-2027-500",
     "image_url": "https://magpie.cool/images/fifth-corner-coda-poet-prize-spring-2027.jpg"
+  },
+  {
+    "id": "artfundme-winter-2027-artist-grant",
+    "title": "ArtFundMe Winter 2027: $1,000 Grant for Artists",
+    "organiser": "ArtFundMe",
+    "type": "Grant",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "Online",
+    "timezone": "Europe/London",
+    "city": "",
+    "country": "United Kingdom",
+    "region": "Global",
+    "deadline": "2027-02-20",
+    "eligibility": "Artists and creatives aged 18+ anywhere in the world, any medium and any career stage. Apply with examples of your work, your story and how the grant would help. Winner announced 25 March 2027",
+    "open_to": "Worldwide",
+    "entry_fee": "Paid",
+    "fee_amount": 35,
+    "currency": "USD",
+    "fee_details": "$35 per application, non-refundable. ArtFundMe is an independent award platform, not a charity or public funder, and says fees help pay for the grant and its running costs",
+    "selected_fee": "Unknown",
+    "selected_fee_details": "The call doesn't mention any cost for the winner, but doesn't say outright that there is none",
+    "commercial": true,
+    "prizes": [
+      "US$1,000 unrestricted grant for one artist",
+      "Honourable Mentions: editorial features on the ArtFundMe website, no funding"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Publication"
+    ],
+    "prize_value": 1000,
+    "apply_url": "https://artfundme.com/",
+    "image_url": "https://magpie.cool/images/artfundme-winter-2027-artist-grant.jpg",
+    "source": "https://artfundme.com/",
+    "added": "2026-12-30"
   }
 ]
