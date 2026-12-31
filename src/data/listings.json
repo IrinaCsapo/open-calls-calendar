@@ -9388,5 +9388,81 @@
     "image_url": "https://magpie.cool/images/artfundme-winter-2027-artist-grant.jpg",
     "source": "https://artfundme.com/",
     "added": "2026-12-30"
+  },
+  {
+    "id": "wergle-flomp-humor-poetry-contest-2027",
+    "title": "Wergle Flomp Humor Poetry Contest 2027",
+    "organiser": "Winning Writers",
+    "type": "Prize",
+    "disciplines": [
+      "Writing"
+    ],
+    "format": "Online",
+    "timezone": "Pacific/Honolulu",
+    "city": "",
+    "country": "United States",
+    "region": "Global",
+    "deadline": "2027-04-01",
+    "eligibility": "Poets of any age from all countries except Iran, North Korea, Crimea, Russia and Belarus (US restrictions). One humor poem of up to 250 lines in English, published or unpublished; cartoons incorporating a humor poem also accepted",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "fee_details": "No fee to enter. Deadline 11:59pm Hawaii Time on 1 April 2027",
+    "selected_fee": "None",
+    "selected_fee_details": "The page mentions no costs for winners",
+    "prizes": [
+      "$2,000 first prize, plus a two-year Duotrope gift certificate and five years of Chill Subs' Best plan",
+      "$750 second prize, plus two years of Chill Subs' Best plan",
+      "$350 third prize, plus two years of Chill Subs' Best plan",
+      "10 honorable mentions of $200 each, plus one year of Chill Subs' Best plan",
+      "Top 13 entries published online"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Publication"
+    ],
+    "prize_value": 2000,
+    "currency": "USD",
+    "apply_url": "https://winningwriters.com/our-contests/wergle-flomp-humor-poetry-contest-free",
+    "source": "https://winningwriters.com/our-contests/wergle-flomp-humor-poetry-contest-free",
+    "added": "2026-12-31"
+  },
+  {
+    "id": "421-artist-residency-program-2027-abu-dhabi",
+    "title": "421 Artist Residency Program 2027",
+    "organiser": "421 Arts Campus",
+    "type": "Residency",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "In person",
+    "timezone": "Asia/Dubai",
+    "city": "Abu Dhabi",
+    "country": "United Arab Emirates",
+    "region": "Middle East",
+    "venue": "421 Arts Campus, MiZa",
+    "lat": 24.519,
+    "lng": 54.373,
+    "deadline": "2027-01-03",
+    "start_date": "2027-01-25",
+    "end_date": "2027-12-05",
+    "eligibility": "Creative practitioners of all disciplines from, based in or working on projects relevant to West Asia, North Africa and South Asia; over 21, not enrolled in a degree programme during the residency; priority to studio-based practices. Cohort 1: 25 Jan to 27 Jun 2027; cohort 2: 5 Jul to 5 Dec 2027",
+    "open_to": "Restricted",
+    "open_to_where": "West Asia, North Africa and South Asia only",
+    "entry_fee": "Unknown",
+    "fee_details": "The official page mentions no application fee, but the application form is a script-based page we could not read, so we can't confirm it is free",
+    "selected_fee": "None",
+    "selected_fee_details": "Includes a private studio, travel and accommodation arranged by 421 for residents based outside the UAE, a stipend/per diem and a production budget",
+    "prizes": [
+      "Private studio for five months",
+      "Travel and accommodation (if based outside the UAE)",
+      "Stipend/per diem and production budget"
+    ],
+    "prize_kinds": [
+      "Residency",
+      "Cash"
+    ],
+    "apply_url": "https://www.421.online/opportunities/residency-program-2026/",
+    "source": "https://www.421.online/opportunities/residency-program-2026/",
+    "added": "2026-12-31"
   }
 ]

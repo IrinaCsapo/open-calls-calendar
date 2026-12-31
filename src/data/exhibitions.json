@@ -3209,5 +3209,63 @@
     "apply_url": "https://www.mep-fr.org/en/event/penn-fashion/",
     "source": "https://www.mep-fr.org/en/visit/",
     "image_url": "https://www.mep-fr.org/wp-content/thumbnails/uploads/2026/07/naomi-sims-in-scarf-scaled-tt-width-2534-height-2560-bgcolor-ffffff-lazyload-1.jpeg"
+  },
+  {
+    "type": "Exhibition",
+    "format": "In person",
+    "selected_fee": "None",
+    "prizes": [],
+    "prize_kinds": [],
+    "added": "2026-12-31",
+    "entry_fee": "Free",
+    "id": "deadly-prey-art-of-ghanas-mobile-cinema-saatchi-gallery",
+    "title": "Deadly Prey: The Art of Ghana's Mobile Cinema",
+    "organiser": "Saatchi Gallery",
+    "disciplines": [
+      "Painting",
+      "Illustration"
+    ],
+    "timezone": "Europe/London",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "UK",
+    "venue": "Saatchi Gallery, Duke of York's HQ, King's Road",
+    "lat": 51.4907,
+    "lng": -0.1587,
+    "start_date": "2026-11-26",
+    "end_date": "2027-01-24",
+    "eligibility": "Hand-painted movie posters from 1980s Ghanaian mobile cinema, painted by local artists on recycled flour sacks.",
+    "fee_details": "Free entry, pre-booking not required",
+    "apply_url": "https://www.saatchigallery.com/exhibition/deadly-prey-the-art-of-ghanas-mobile-cinema",
+    "source": "https://www.saatchigallery.com/exhibition/deadly-prey-the-art-of-ghanas-mobile-cinema"
+  },
+  {
+    "type": "Exhibition",
+    "format": "In person",
+    "selected_fee": "None",
+    "prizes": [],
+    "prize_kinds": [],
+    "added": "2026-12-31",
+    "entry_fee": "Free",
+    "id": "david-bailey-time-after-time-leica-gallery-london",
+    "title": "David Bailey: Time After Time",
+    "organiser": "Leica Gallery London",
+    "disciplines": [
+      "Photography"
+    ],
+    "timezone": "Europe/London",
+    "city": "London",
+    "country": "United Kingdom",
+    "region": "UK",
+    "venue": "Leica Gallery London, 14 Dover Street",
+    "lat": 51.5083,
+    "lng": -0.1427,
+    "start_date": "2026-11-11",
+    "end_date": "2027-01-14",
+    "eligibility": "David Bailey's early London photographs, made before fashion carried his name around the world.",
+    "fee_details": "Admission to Leica Gallery London is free (Mon-Sat, 10am-6pm)",
+    "apply_url": "https://leica-camera.com/en-GB/event/gallery-london-david-bailey-time-after-time",
+    "source": "https://leica-camera.com/en-GB/Leica-Galleries/Leica-Gallery-London",
+    "image_url": "https://leica-camera.com/sites/default/files/styles/meta_tag_image/public/2026-10/uk_gallery_event_david_bailey_jean_shrimpton_man_about_town_1961_3840x2160.jpg?h=8f74817f&itok=XGqWcGD6"
   }
 ]
