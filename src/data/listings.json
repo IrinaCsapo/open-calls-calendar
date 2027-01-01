@@ -9580,5 +9580,42 @@
     "image_url": "https://cdn.prod.website-files.com/6475f0d3384e20516dbe05fb/6a39c5335bc8e19b2b81f478_260612_ACOEarshot-93.jpg",
     "source": "https://www.americancomposers.org/earshot-composer-incubator/call-for-scores-earshot-readings-wisconsin-chamber-orchestra",
     "added": "2027-01-01"
+  },
+  {
+    "id": "buitblanc-exhibition-project-las-cigarreras-2027",
+    "title": "Buitblanc: Exhibition Project Call, Caja Blanca (Las Cigarreras)",
+    "organiser": "Centro Cultural Las Cigarreras, Ayuntamiento de Alicante",
+    "type": "Open call",
+    "disciplines": [
+      "Any medium"
+    ],
+    "format": "In person",
+    "timezone": "Europe/Madrid",
+    "city": "Alicante",
+    "country": "Spain",
+    "region": "Europe",
+    "venue": "Caja Blanca, Centro Cultural Las Cigarreras",
+    "lat": 38.3452,
+    "lng": -0.481,
+    "deadline": "2027-02-01",
+    "eligibility": "Artists and/or curators, individuals or collectives, local, national and international; proposal must engage with the Caja Blanca space and Alicante's art context",
+    "entry_fee": "Free",
+    "fee_details": "Call and bases (PDF) mention no application fee; applications are made online via the concual.es platform",
+    "selected_fee": "None",
+    "selected_fee_details": "The selected project is paid: EUR 8,000 (VAT incl.) for fees, production and accommodation, plus up to EUR 6,000 and up to EUR 1,600 for further budget lines; at least 15% goes to the artist's remuneration",
+    "prizes": [
+      "EUR 8,000 for the selected exhibition project (artist/curator fees and production)",
+      "Solo exhibition at Las Cigarreras, Alicante, in 2027"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Exhibition"
+    ],
+    "prize_value": 8000,
+    "currency": "EUR",
+    "apply_url": "https://www.concual.es/convocatorias/convocatoria/buitblanc-convocatoria-de-proyecto-expositivos-centro-cultural-las-cigarreras-2027-ES/",
+    "image_url": "https://www.alicante.es/sites/default/files/styles/img_general_ampliada/public/imagenes/202612/expo-amb-buit-04.jpg?itok=3N9XKQEx",
+    "source": "https://www.alicante.es/es/node/50558",
+    "added": "2027-01-01"
   }
 ]
