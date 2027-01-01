@@ -9464,5 +9464,121 @@
     "apply_url": "https://www.421.online/opportunities/residency-program-2026/",
     "source": "https://www.421.online/opportunities/residency-program-2026/",
     "added": "2026-12-31"
+  },
+  {
+    "id": "gottlieb-individual-support-grant-2027",
+    "title": "Individual Support Grant 2027",
+    "organiser": "Adolph & Esther Gottlieb Foundation",
+    "type": "Grant",
+    "disciplines": [
+      "Painting",
+      "Sculpture",
+      "Printmaking"
+    ],
+    "format": "Online",
+    "timezone": "America/New_York",
+    "city": "",
+    "country": "",
+    "region": "North America",
+    "deadline": "2027-01-15",
+    "eligibility": "Individual painters, sculptors and printmakers who have worked in a mature phase of their art for 20 years or more; based on financial need. Not students, graphic artists or craft workers; photography/film only if interpretable as painting or sculpture",
+    "entry_fee": "Unknown",
+    "fee_details": "The foundation's grant page does not state an application fee or a country restriction; we could not read the application form",
+    "selected_fee": "None",
+    "selected_fee_details": "Unrestricted grant; the page lists no costs for recipients",
+    "prizes": [
+      "$25,000 grant (20 awarded each year)"
+    ],
+    "prize_kinds": [
+      "Cash"
+    ],
+    "prize_value": 25000,
+    "currency": "USD",
+    "apply_url": "https://www.gottliebfoundation.org/individual-support-grant-1",
+    "image_url": "https://images.squarespace-cdn.com/content/v1/57e2badeb3db2be3f76272dd/1591992158428-041REK56SFUGSK2QKQJA/1960-10_Weill_07+copy.jpeg?format=1000w",
+    "source": "https://www.gottliebfoundation.org/individual-support-grant-1",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "eileen-lewenstein-prize-critical-writing-2027",
+    "title": "Eileen Lewenstein Prize for Critical Writing",
+    "organiser": "British Ceramics Biennial, Ceramic Review and State Ceramics",
+    "type": "Prize",
+    "disciplines": [
+      "Writing",
+      "Ceramics"
+    ],
+    "format": "Online",
+    "timezone": "Europe/London",
+    "city": "",
+    "country": "United Kingdom",
+    "region": "UK",
+    "deadline": "2027-02-28",
+    "eligibility": "Early-stage writers and researchers based in the UK (postgraduates, early-career researchers, museum or collection curators) with limited prior publication in the field; essay of 3,000-5,000 words on studio ceramics",
+    "open_to": "Restricted",
+    "open_to_where": "UK only",
+    "entry_fee": "Free",
+    "fee_details": "British Ceramics Biennial states applications are free",
+    "selected_fee": "None",
+    "selected_fee_details": "No costs listed for winners",
+    "prizes": [
+      "£4,000 first prize",
+      "Paid writing commission from British Ceramics Biennial for BCB 2027",
+      "Publication in Ceramic Review",
+      "One year of mentoring",
+      "Two runners-up: £500 each"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Commission",
+      "Publication",
+      "Mentoring"
+    ],
+    "prize_value": 4000,
+    "currency": "GBP",
+    "apply_url": "https://www.ceramicreview.com/uncategorized/award/eileen-lewenstein-prize-for-critical-writing/",
+    "image_url": "https://www.britishceramicsbiennial.com/app/uploads/2026/05/Image-13-04-2026-at-11.06-am.jpeg",
+    "source": "https://www.britishceramicsbiennial.com/news/british-ceramics-biennial-bcb-partner-with-ceramic-review-and-state-ceramics-for-the-eileen-lewenstein-prize/",
+    "added": "2027-01-01"
+  },
+  {
+    "id": "earshot-readings-american-composers-orchestra-2027",
+    "title": "EarShot Orchestra Readings (Call for Scores)",
+    "organiser": "American Composers Orchestra",
+    "type": "Open call",
+    "disciplines": [
+      "Music"
+    ],
+    "format": "In person",
+    "timezone": "America/New_York",
+    "city": "New York",
+    "country": "United States",
+    "region": "North America",
+    "venue": "New York City",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "deadline": "2027-01-24",
+    "start_date": "2027-06-17",
+    "end_date": "2027-06-18",
+    "eligibility": "Composers with two or fewer professional orchestra performances; US citizens or people lawfully living or studying full-time in the US (DACA eligible); one work under 13 minutes for large orchestra; past EarShot participants excluded",
+    "open_to": "Restricted",
+    "open_to_where": "USA only",
+    "entry_fee": "Free",
+    "fee_details": "Page says there is no application fee",
+    "selected_fee": "None",
+    "selected_fee_details": "Selected composers prepare their own orchestral parts to MOLA guidelines (due 19 Feb 2027); travel reimbursed up to $700 and local accommodation provided",
+    "prizes": [
+      "Rehearsal, performance and recording of your work in New York City",
+      "Mentoring from established orchestral composers",
+      "Travel reimbursement up to $700 and local accommodation"
+    ],
+    "prize_kinds": [
+      "Other",
+      "Mentoring"
+    ],
+    "apply_url": "https://www.americancomposers.org/earshot-composer-incubator/call-for-scores-earshot-readings-wisconsin-chamber-orchestra",
+    "image_url": "https://cdn.prod.website-files.com/6475f0d3384e20516dbe05fb/6a39c5335bc8e19b2b81f478_260612_ACOEarshot-93.jpg",
+    "source": "https://www.americancomposers.org/earshot-composer-incubator/call-for-scores-earshot-readings-wisconsin-chamber-orchestra",
+    "added": "2027-01-01"
   }
 ]
