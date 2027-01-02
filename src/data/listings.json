@@ -2855,7 +2855,7 @@
     "prizes": [],
     "prize_kinds": [],
     "apply_url": "https://thepaaok.org/calendar/building-your-network-w-katelynn-knick",
-    "image_url": "http://static1.squarespace.com/static/63b8936de5e59576f5f2e0ab/63ef88e11819775b96e2dd40/6aecc629625b1f5fb3f38506/1794842424026/Katelynn+Knick+2026.png?format=1500w",
+    "image_url": "https://static1.squarespace.com/static/63b8936de5e59576f5f2e0ab/63ef88e11819775b96e2dd40/6aecc629625b1f5fb3f38506/1794842424026/Katelynn+Knick+2026.png?format=1500w",
     "source": "https://thepaaok.org/calendar/building-your-network-w-katelynn-knick",
     "added": "2026-11-20"
   },
@@ -9617,5 +9617,125 @@
     "image_url": "https://www.alicante.es/sites/default/files/styles/img_general_ampliada/public/imagenes/202612/expo-amb-buit-04.jpg?itok=3N9XKQEx",
     "source": "https://www.alicante.es/es/node/50558",
     "added": "2027-01-01"
+  },
+  {
+    "id": "knockengorroch-festival-site-responsive-performance-2027",
+    "title": "Knockengorroch Festival 2027: Open Call for Site-Responsive Performance",
+    "organiser": "Knockengorroch Festival",
+    "type": "Open call",
+    "disciplines": [
+      "Performance"
+    ],
+    "format": "In person",
+    "timezone": "Europe/London",
+    "city": "Carsphairn",
+    "country": "United Kingdom",
+    "region": "UK",
+    "venue": "Knockengorroch festival site, Glen of the Water of Deugh",
+    "lat": 55.2167,
+    "lng": -4.2333,
+    "deadline": "2027-01-11",
+    "start_date": "2027-05-27",
+    "end_date": "2027-05-30",
+    "eligibility": "Open to all artists at any career stage, solo or group; a track record of work made to a high standard is expected",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "fee_details": "'There is no charge to enter' (call FAQ). One pitch per artist or group, sent by email",
+    "selected_fee": "None",
+    "selected_fee_details": "Selected artists get up to five days' residency including the festival weekend, on-site camping, crew meals, stage-management support, mentoring and some limited help with travel costs. Not a commission: no artist fee is stated",
+    "prizes": [
+      "Residency of up to 5 days with camping and crew meals",
+      "Some small travel bursaries",
+      "Performance to an audience of over 3,000",
+      "Mentoring from Alex Rigg of Oceanallover"
+    ],
+    "prize_kinds": [
+      "Residency",
+      "Mentoring"
+    ],
+    "apply_url": "https://www.curatorspace.com/opportunities/detail/knockengorroch-festival---open-call-for-siteresponsive-performance/11333",
+    "image_url": "https://s3.eu-west-1.amazonaws.com/curatorspace.com/61562/opportunity/11333/image/2a7a1c91e9e0a2bae8721db4db845e0a89a9a2c7b9d368e9.jpg",
+    "source": "https://www.curatorspace.com/opportunities/detail/knockengorroch-festival---open-call-for-siteresponsive-performance/11333",
+    "added": "2027-01-02"
+  },
+  {
+    "id": "shotput-sidekick-residency-cove-park-2027",
+    "title": "Sidekick 2027: Residency for Pairs of Artists (Shotput at Cove Park)",
+    "organiser": "Shotput Dance Theatre",
+    "type": "Residency",
+    "disciplines": [
+      "Performance"
+    ],
+    "format": "In person",
+    "timezone": "Europe/London",
+    "city": "Cove",
+    "country": "United Kingdom",
+    "region": "UK",
+    "venue": "Cove Park, Peaton Hill, Argyll & Bute",
+    "lat": 56.0138,
+    "lng": -4.8386,
+    "deadline": "2027-01-15",
+    "start_date": "2027-03-22",
+    "end_date": "2027-03-28",
+    "eligibility": "Apply as a pair who have not worked together before: one artist in dance/movement, one from another field; at least one based in Scotland, the other from anywhere (no visa sponsorship)",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "fee_details": "Application is a 4-question online form; no application fee is mentioned on the call page",
+    "selected_fee": "None",
+    "selected_fee_details": "Each artist is paid £750; accommodation and all meals provided; travel reimbursed (up to £400 from outside Scotland)",
+    "prizes": [
+      "£750 fee per artist",
+      "Week-long residency at Cove Park with accommodation and meals",
+      "Travel reimbursed up to £400"
+    ],
+    "prize_kinds": [
+      "Cash",
+      "Residency"
+    ],
+    "prize_value": 750,
+    "currency": "GBP",
+    "apply_url": "https://shotput.org/sidekick",
+    "image_url": "https://static1.squarespace.com/static/5b78732ef407b4254381d8a8/t/6b0ff5598bc3c97ced231fc3/1756985633644/000015760001.jpg?format=1500w",
+    "source": "https://shotput.org/sidekick",
+    "added": "2027-01-02"
+  },
+  {
+    "id": "animator-poznan-international-competition-2027",
+    "title": "ANIMATOR 2027 (Poznań): Animated Film Competitions, Free Entry",
+    "organiser": "Animator International Animation Festival",
+    "type": "Prize",
+    "disciplines": [
+      "Film & video"
+    ],
+    "format": "In person",
+    "timezone": "Europe/Warsaw",
+    "city": "Poznań",
+    "country": "Poland",
+    "region": "Europe",
+    "lat": 52.4064,
+    "lng": 16.9252,
+    "deadline": "2027-01-12",
+    "start_date": "2027-07-03",
+    "end_date": "2027-07-11",
+    "eligibility": "Animated films completed after 31 Dec 2024 (at least 51% animation), up to 40 minutes for shorts; submitted by individual makers, schools or producers; no series or ads in the short/feature competitions",
+    "open_to": "Worldwide",
+    "entry_fee": "Free",
+    "fee_details": "Festival page: free submissions to all competitions, made on FilmFreeway",
+    "selected_fee": "Unknown",
+    "selected_fee_details": "The call page says nothing about costs for selected films",
+    "prizes": [
+      "Grand Prix, international short films: EUR 11,000 (Golden Pegasus, short route to Oscar nomination)",
+      "Best feature: EUR 8,000",
+      "Polish competition Grand Prix: PLN 15,000",
+      "Series prizes EUR 1,250 and EUR 650"
+    ],
+    "prize_kinds": [
+      "Cash"
+    ],
+    "prize_value": 11000,
+    "currency": "EUR",
+    "apply_url": "https://animator-festival.com/konkursy/nabor-filmow-2026/",
+    "source": "https://animator-festival.com/konkursy/nabor-filmow-2026/",
+    "added": "2027-01-02"
   }
 ]

@@ -22,5 +22,7 @@
     "Are you the organiser?": "I’m the organiser",
     "I’ve included every fee I know about": "Yes, I have included all known fees"
   },
-  "status": "new"
+  "status": "needs-irina",
+  "note": "Checked shortlisted.art/not-sent-yet: fees match the form (free, no finalist fee), deadline 31 May 2027. But entries only open 1 Feb 2027 (not open now), the organiser is a company promoting its own paid application-prep service, and the prize ($100 to $500) depends on how many works are entered, so it is not a fixed prize.",
+  "suggested_reply": "Thank you for sending Not Sent Yet. Magpie only lists calls that are open for entries now, so we'll hold off until entries open on 1 February, and we'd like to look again then. It would also help to have the prize stated as a fixed amount, as the amounts that grow with entries are hard for artists to compare."
 }
